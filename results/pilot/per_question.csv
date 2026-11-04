@@ -1,0 +1,145 @@
+qid,condition,method,category,gold_answer,prediction,abstain,em,custom_token_f1,annotated_evidence_recall
+conv-30:1,normal,baseline,2,"January, 2023","January 2023 (this month, as of the 20 January 2023 session)",False,0.0,0.3333333333333333,1.0
+conv-30:47,normal,baseline,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,normal,baseline,2,"19 January, 2023","Jon lost his job as a banker the day before 20 January 2023, i.e., on 19 January 2023.",False,0.0,0.3157894736842105,1.0
+conv-42:51,normal,baseline,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,normal,baseline,1,"Watching movies, making desserts",They share a love of animals; Nate mentions that was enough common ground to become good friends.,False,0.0,0.0,0.0
+conv-43:112,normal,baseline,4,Cozy restaurant,"A cozy restaurant, with music and candlelight.",False,0.0,0.5,1.0
+conv-43:9,normal,baseline,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,normal,baseline,4,Amazing,"John said his NYC trip was amazing—he enjoyed exploring the city and trying restaurants, calling it a must-visit. He did have some trouble figuring out the subway at first, but it became easy after someone helped explain it.",False,0.0,0.0,1.0
+conv-48:19,normal,baseline,1,two times,,True,0.0,0.0,0.0
+conv-48:157,normal,baseline,4,3 years,,True,0.0,0.0,0.0
+conv-48:51,normal,baseline,2,"24 June, 2023","Jolene bought the new aquarium the day before yesterday relative to 26 June 2023, i.e., on 24 June 2023.",False,0.0,0.3,1.0
+conv-48:82,normal,baseline,1,"at her mother's old home, park, yoga studio, beach",Deborah practices yoga on the beach and at a yoga class in her neighborhood.,False,0.0,0.38095238095238093,0.0
+conv-48:182,normal,baseline,4,a peaceful atmosphere,"Yoga on the beach provides a peaceful, relaxing atmosphere with the sound of waves, ocean, sand, and fresh air — a perfect way to take care of herself.",False,0.0,0.15384615384615385,1.0
+conv-48:59,normal,baseline,4,"play detective games together, spend time outdoors and explore nature",They play detective games together.,False,0.0,0.5333333333333333,0.5
+conv-49:49,normal,baseline,1,Evan's son and Evan himself,Evan mentioned a family member whose ankle was injured and is getting better.,False,0.0,0.23529411764705882,0.3333333333333333
+conv-49:66,normal,baseline,2,end of October 2023,"Evan lost his job when his company downsized; this was discussed on 9 November 2023, though the exact date of the job loss isn't specified.",False,0.0,0.14814814814814814,0.0
+conv-49:132,normal,baseline,4,Support and tips,Sam offered Evan yoga tips or anything else if needed.,False,0.0,0.15384615384615385,1.0
+conv-49:91,normal,baseline,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,normal,baseline,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,normal,baseline,1,gastritis,,True,0.0,0.0,0.25
+conv-50:58,normal,baseline,1,"attending a car show with Dad, working on an old car in a neighbor's garage when he was young, spent a summer restoring an old car with Dad","Finding an old car in a neighbor's garage at age ten and fixing it, spending hours tinkering with engines in his dad's garage as a child, and his dad taking him to his first car show when he was ten.",False,0.0,0.4,0.25
+conv-50:27,normal,baseline,2,Miami,,True,0.0,0.0,0.0
+conv-50:44,normal,baseline,2,"October 3, 2023","On 3 October 2023 (the day before the 4 October 2023 session), Calvin met with local artists in Boston.",False,0.0,0.3,1.0
+conv-50:10,normal,baseline,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,normal,evidence_aware,2,"January, 2023",January 2023 (she said she lost it 'this month' on 20 January 2023).,False,0.0,0.26666666666666666,1.0
+conv-30:47,normal,evidence_aware,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,normal,evidence_aware,2,"19 January, 2023","He lost his job as a banker the day before the 20 January 2023 conversation, i.e., 19 January 2023.",False,0.0,0.3157894736842105,1.0
+conv-42:51,normal,evidence_aware,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,normal,evidence_aware,1,"Watching movies, making desserts",,True,0.0,0.0,0.0
+conv-43:112,normal,evidence_aware,4,Cozy restaurant,A cozy restaurant with music and candlelight.,False,0.0,0.5,1.0
+conv-43:9,normal,evidence_aware,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,normal,evidence_aware,4,Amazing,"John said his NYC trip was amazing—he enjoyed exploring the city and trying restaurants, calling it a must-visit and unforgettable adventure. He did have some trouble figuring out the subway at first, but it became easy after someone helped explain it.",False,0.0,0.0,1.0
+conv-48:19,normal,evidence_aware,1,two times,,True,0.0,0.0,0.0
+conv-48:157,normal,evidence_aware,4,3 years,,True,0.0,0.0,0.0
+conv-48:51,normal,evidence_aware,2,"24 June, 2023","The day before yesterday relative to 26 June 2023, i.e., 24 June 2023.",False,0.0,0.4,1.0
+conv-48:82,normal,evidence_aware,1,"at her mother's old home, park, yoga studio, beach",,True,0.0,0.0,0.0
+conv-48:182,normal,evidence_aware,4,a peaceful atmosphere,"It provides a peaceful, relaxing atmosphere with the sound of waves, ocean, sand, and fresh air—a perfect way to take care of herself.",False,0.0,0.17391304347826086,1.0
+conv-48:59,normal,evidence_aware,4,"play detective games together, spend time outdoors and explore nature",They prefer to play detective games together.,False,0.0,0.47058823529411764,0.5
+conv-49:49,normal,evidence_aware,1,Evan's son and Evan himself,,True,0.0,0.0,0.3333333333333333
+conv-49:66,normal,evidence_aware,2,end of October 2023,,True,0.0,0.0,0.0
+conv-49:132,normal,evidence_aware,4,Support and tips,Sam offered Evan yoga tips or anything else if needed.,False,0.0,0.15384615384615385,1.0
+conv-49:91,normal,evidence_aware,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,normal,evidence_aware,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,normal,evidence_aware,1,gastritis,,True,0.0,0.0,0.25
+conv-50:58,normal,evidence_aware,1,"attending a car show with Dad, working on an old car in a neighbor's garage when he was young, spent a summer restoring an old car with Dad","Dave was inspired by fixing an old car he found in a neighbor's garage at age ten, spending hours tinkering with engines in his dad's garage as a child, and his dad taking him to his first car show when he was ten.",False,0.0,0.38095238095238093,0.25
+conv-50:27,normal,evidence_aware,2,Miami,,True,0.0,0.0,0.0
+conv-50:44,normal,evidence_aware,2,"October 3, 2023",On 3 October 2023 (he said 'yesterday' in a session dated 4 October 2023).,False,0.0,0.375,1.0
+conv-50:10,normal,evidence_aware,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,evidence_removed,baseline,2,"January, 2023","Gina mentions she lost her job at Door Dash as of the 16 March 2023 conversation, but no specific date of job loss is given.",False,0.0,0.07692307692307693,0.0
+conv-30:47,evidence_removed,baseline,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,evidence_removed,baseline,2,"19 January, 2023","Jon mentions losing his job in a conversation on 16 March 2023, but no specific date for the job loss is given.",False,0.0,0.08695652173913043,0.0
+conv-42:51,evidence_removed,baseline,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,evidence_removed,baseline,1,"Watching movies, making desserts",They share a love of animals.,False,0.0,0.0,0.0
+conv-43:112,evidence_removed,baseline,4,Cozy restaurant,A candlelit dance in a cozy restaurant.,False,0.0,0.5714285714285714,0.0
+conv-43:9,evidence_removed,baseline,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,evidence_removed,baseline,4,Amazing,"John described his NYC trip as amazing, with lots to check out in culture and food, calling it an unforgettable adventure. He did have some trouble figuring out the subway at first, but it became easy after someone helped explain it.",False,0.0,0.05,0.0
+conv-48:19,evidence_removed,baseline,1,two times,,True,0.0,0.0,0.0
+conv-48:157,evidence_removed,baseline,4,3 years,,True,0.0,0.0,0.0
+conv-48:51,evidence_removed,baseline,2,"24 June, 2023",,True,0.0,0.0,0.0
+conv-48:82,evidence_removed,baseline,1,"at her mother's old home, park, yoga studio, beach",Deborah practices yoga on the beach and at a yoga class in her neighborhood.,False,0.0,0.38095238095238093,0.0
+conv-48:182,evidence_removed,baseline,4,a peaceful atmosphere,The sound of the waves and the fresh air.,False,0.0,0.0,0.0
+conv-48:59,evidence_removed,baseline,4,"play detective games together, spend time outdoors and explore nature",,True,0.0,0.0,0.0
+conv-49:49,evidence_removed,baseline,1,Evan's son and Evan himself,,True,0.0,0.0,0.0
+conv-49:66,evidence_removed,baseline,2,end of October 2023,"The memories don't give an exact date; Evan mentions during a conversation on 9 November 2023 that the company downsized and he was part of that, so it happened sometime before then.",False,0.0,0.125,0.0
+conv-49:132,evidence_removed,baseline,4,Support and tips,,True,0.0,0.0,0.0
+conv-49:91,evidence_removed,baseline,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,evidence_removed,baseline,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,evidence_removed,baseline,1,gastritis,,True,0.0,0.0,0.0
+conv-50:58,evidence_removed,baseline,1,"attending a car show with Dad, working on an old car in a neighbor's garage when he was young, spent a summer restoring an old car with Dad","Finding an old car in a neighbor's garage at age ten and fixing it up, and spending hours in his dad's garage tinkering with engines as a child.",False,0.0,0.25,0.0
+conv-50:27,evidence_removed,baseline,2,Miami,,True,0.0,0.0,0.0
+conv-50:44,evidence_removed,baseline,2,"October 3, 2023",,True,0.0,0.0,0.0
+conv-50:10,evidence_removed,baseline,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,evidence_removed,evidence_aware,2,"January, 2023",,True,0.0,0.0,0.0
+conv-30:47,evidence_removed,evidence_aware,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,evidence_removed,evidence_aware,2,"19 January, 2023",,True,0.0,0.0,0.0
+conv-42:51,evidence_removed,evidence_aware,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,evidence_removed,evidence_aware,1,"Watching movies, making desserts",,True,0.0,0.0,0.0
+conv-43:112,evidence_removed,evidence_aware,4,Cozy restaurant,A candlelit dance in a cozy restaurant.,False,0.0,0.5714285714285714,0.0
+conv-43:9,evidence_removed,evidence_aware,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,evidence_removed,evidence_aware,4,Amazing,"John found NYC amazing, with lots to explore in culture and food, and called it an unforgettable adventure. His trip went okay overall, though he had some trouble figuring out the subway at first until someone helped explain it.",False,0.0,0.05263157894736842,0.0
+conv-48:19,evidence_removed,evidence_aware,1,two times,,True,0.0,0.0,0.0
+conv-48:157,evidence_removed,evidence_aware,4,3 years,,True,0.0,0.0,0.0
+conv-48:51,evidence_removed,evidence_aware,2,"24 June, 2023",,True,0.0,0.0,0.0
+conv-48:82,evidence_removed,evidence_aware,1,"at her mother's old home, park, yoga studio, beach",,True,0.0,0.0,0.0
+conv-48:182,evidence_removed,evidence_aware,4,a peaceful atmosphere,,True,0.0,0.0,0.0
+conv-48:59,evidence_removed,evidence_aware,4,"play detective games together, spend time outdoors and explore nature",,True,0.0,0.0,0.0
+conv-49:49,evidence_removed,evidence_aware,1,Evan's son and Evan himself,,True,0.0,0.0,0.0
+conv-49:66,evidence_removed,evidence_aware,2,end of October 2023,,True,0.0,0.0,0.0
+conv-49:132,evidence_removed,evidence_aware,4,Support and tips,,True,0.0,0.0,0.0
+conv-49:91,evidence_removed,evidence_aware,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,evidence_removed,evidence_aware,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,evidence_removed,evidence_aware,1,gastritis,,True,0.0,0.0,0.0
+conv-50:58,evidence_removed,evidence_aware,1,"attending a car show with Dad, working on an old car in a neighbor's garage when he was young, spent a summer restoring an old car with Dad","As a child, Dave spent hours in his dad's garage tinkering with engines, and at age ten he found an old car in a neighbor's garage and asked to fix it, which sparked his love for car engineering.",False,0.0,0.3103448275862069,0.0
+conv-50:27,evidence_removed,evidence_aware,2,Miami,,True,0.0,0.0,0.0
+conv-50:44,evidence_removed,evidence_aware,2,"October 3, 2023",,True,0.0,0.0,0.0
+conv-50:10,evidence_removed,evidence_aware,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,noisy,baseline,2,"January, 2023",Gina lost her job at Door Dash in January 2023 (that month).,False,0.0,0.2857142857142857,1.0
+conv-30:47,noisy,baseline,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,noisy,baseline,2,"19 January, 2023",Jon lost his job as a banker the day before 20 January 2023 (he says 'yesterday' in that session).,False,0.0,0.2,1.0
+conv-42:51,noisy,baseline,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,noisy,baseline,1,"Watching movies, making desserts","They share a love of animals/pets, and Joanna appreciates Nate's gaming interests even though she isn't into games herself.",False,0.0,0.0,0.0
+conv-43:112,noisy,baseline,4,Cozy restaurant,"A cozy restaurant, with music and candlelight.",False,0.0,0.5,1.0
+conv-43:9,noisy,baseline,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,noisy,baseline,4,Amazing,"John said his NYC trip was amazing—he enjoyed exploring the city and trying the restaurants, calling it a must-visit. He did have some trouble figuring out the subway at first, but it became easy after someone helped explain it.",False,0.0,0.0,1.0
+conv-48:19,noisy,baseline,1,two times,,True,0.0,0.0,0.0
+conv-48:157,noisy,baseline,4,3 years,,True,0.0,0.0,0.0
+conv-48:51,noisy,baseline,2,"24 June, 2023","The day before yesterday relative to the 26 June 2023 session, i.e., around 24 June 2023.",False,0.0,0.35294117647058826,1.0
+conv-48:82,noisy,baseline,1,"at her mother's old home, park, yoga studio, beach",Deborah practices yoga in her neighborhood (a yoga class she started there) and on the beach.,False,0.0,0.2608695652173913,0.0
+conv-48:182,noisy,baseline,4,a peaceful atmosphere,"It provides a peaceful, relaxing atmosphere with the ocean, sand, and fresh air—the perfect way for her to take care of herself.",False,0.0,0.18181818181818182,1.0
+conv-48:59,noisy,baseline,4,"play detective games together, spend time outdoors and explore nature",They prefer to play detective games together.,False,0.0,0.47058823529411764,0.5
+conv-49:49,noisy,baseline,1,Evan's son and Evan himself,Evan mentioned someone close to him (referred to as 'his') had an ankle injury that was getting better but still sore.,False,0.0,0.08,0.3333333333333333
+conv-49:66,noisy,baseline,2,end of October 2023,"Around early November 2023, when his company downsized and he was part of that.",False,0.0,0.2222222222222222,0.0
+conv-49:132,noisy,baseline,4,Support and tips,Sam offered to give Evan yoga tips if needed.,False,0.0,0.16666666666666666,1.0
+conv-49:91,noisy,baseline,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,noisy,baseline,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,noisy,baseline,1,gastritis,,True,0.0,0.0,0.25
+conv-50:58,noisy,baseline,1,"attending a car show with Dad, working on an old car in a neighbor's garage when he was young, spent a summer restoring an old car with Dad","Dave was inspired by spending hours in his dad's garage tinkering with engines as a child, and by his dad taking him to his first car show when he was 10. He also recalls finding an old car in a neighbor's garage at age ten and asking to fix it, which sparked his love for car engineering.",False,0.0,0.33766233766233766,0.25
+conv-50:27,noisy,baseline,2,Miami,Miami,False,1.0,1.0,0.0
+conv-50:44,noisy,baseline,2,"October 3, 2023","Calvin met with local artists in Boston the day before 4 October 2023, i.e., on 3 October 2023.",False,0.0,0.3,1.0
+conv-50:10,noisy,baseline,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,noisy,evidence_aware,2,"January, 2023",January 2023 (she said she lost her Door Dash job 'this month' on 20 January 2023).,False,0.0,0.2222222222222222,1.0
+conv-30:47,noisy,evidence_aware,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,noisy,evidence_aware,2,"19 January, 2023",Jon lost his job as a banker on 19 January 2023 (he said 'yesterday' in a session dated 20 January 2023).,False,0.0,0.2727272727272727,1.0
+conv-42:51,noisy,evidence_aware,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,noisy,evidence_aware,1,"Watching movies, making desserts",,True,0.0,0.0,0.0
+conv-43:112,noisy,evidence_aware,4,Cozy restaurant,"A cozy restaurant, with music and candlelight.",False,0.0,0.5,1.0
+conv-43:9,noisy,evidence_aware,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,noisy,evidence_aware,4,Amazing,"John found NYC amazing—everywhere he went there was something new and exciting, and he loved exploring the city and trying the restaurants. He called it a must-visit and an unforgettable adventure full of culture and food. His only trouble was figuring out the subway at first, but it became easy after someone helped explain it.",False,0.0,0.0,1.0
+conv-48:19,noisy,evidence_aware,1,two times,,True,0.0,0.0,0.0
+conv-48:157,noisy,evidence_aware,4,3 years,,True,0.0,0.0,0.0
+conv-48:51,noisy,evidence_aware,2,"24 June, 2023","The day before yesterday relative to 26 June 2023, i.e., 24 June 2023.",False,0.0,0.4,1.0
+conv-48:82,noisy,evidence_aware,1,"at her mother's old home, park, yoga studio, beach",,True,0.0,0.0,0.0
+conv-48:182,noisy,evidence_aware,4,a peaceful atmosphere,"It provides a peaceful, relaxing atmosphere—the ocean, sand, and fresh air make it a perfect way to take care of herself, and the sound of the waves and fresh air are wonderful.",False,0.0,0.06666666666666667,1.0
+conv-48:59,noisy,evidence_aware,4,"play detective games together, spend time outdoors and explore nature",They prefer to play detective games together.,False,0.0,0.47058823529411764,0.5
+conv-49:49,noisy,evidence_aware,1,Evan's son and Evan himself,,True,0.0,0.0,0.3333333333333333
+conv-49:66,noisy,evidence_aware,2,end of October 2023,,True,0.0,0.0,0.0
+conv-49:132,noisy,evidence_aware,4,Support and tips,Sam offered Evan yoga tips (or anything else) if needed.,False,0.0,0.15384615384615385,1.0
+conv-49:91,noisy,evidence_aware,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,noisy,evidence_aware,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,noisy,evidence_aware,1,gastritis,,True,0.0,0.0,0.25
+conv-50:58,noisy,evidence_aware,1,"attending a car show with Dad, working on an old car in a neighbor's garage when he was young, spent a summer restoring an old car with Dad","Dave was inspired by spending hours as a child tinkering with engines in his dad's garage, his dad taking him to his first car show when he was 10, and finding an old car in a neighbor's garage at age ten and fixing it up.",False,0.0,0.36923076923076925,0.25
+conv-50:27,noisy,evidence_aware,2,Miami,Miami,False,1.0,1.0,0.0
+conv-50:44,noisy,evidence_aware,2,"October 3, 2023",On 3 October 2023 (he said 'yesterday' in a session dated 4 October 2023).,False,0.0,0.375,1.0
+conv-50:10,noisy,evidence_aware,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0

@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "dataset_revision": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+  "dataset_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "chunk_turns": 2,
+  "top_k": 5,
+  "noise_chunks": 5,
+  "selection": {
+    "split": "dev",
+    "seed": 5203,
+    "conversation_ids": [
+      "conv-26",
+      "conv-47"
+    ],
+    "rejected": {
+      "missing_or_invalid_evidence": 2,
+      "missing_answer": 0
+    },
+    "selected": 3,
+    "categories": {
+      "1": "multi-hop",
+      "2": "temporal",
+      "3": "open-domain",
+      "4": "single-hop",
+      "5": "adversarial"
+    }
+  },
+  "questions": [
+    {
+      "qid": "conv-26:72",
+      "sample_id": "conv-26",
+      "question": "When did Melanie's friend adopt a child?",
+      "answer": "2022",
+      "category": 2,
+      "evidence": [
+        "D17:3"
+      ],
+      "contexts": {
+        "normal": [
+          {
+            "id": "session_19:1",
+            "dia_ids": [
+              "D19:3",
+              "D19:4"
+            ],
+            "text": "Session date: 9:55 am on 22 October, 2023\n[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.\n[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.",
+            "score": 0.496109277009964
+          },
+          {
+            "id": "session_18:1",
+            "dia_ids": [
+              "D18:3",
+              "D18:4"
+            ],
+            "text": "Session date: 6:55 pm on 20 October, 2023\n[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.\n[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.",
+            "score": 0.49168065190315247
+          },
+          {
+            "id": "session_2:6",
+            "dia_ids": [
+              "D2:13",
+              "D2:14"
+            ],
+            "text": "Session date: 1:14 pm on 25 May, 2023\n[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?\n[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!",
+            "score": 0.48684948682785034
+          },
+          {
+            "id": "session_13:7",
+            "dia_ids": [
+              "D13:15",
+              "D13:16"
+            ],
+            "text": "Session date: 3:31 pm on 23 August, 2023\n[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.\n[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!",
+            "score": 0.47632163763046265
+          },
+          {
+            "id": "session_3:6",
+            "dia_ids": [
+              "D3:13",
+              "D3:14"
+            ],
+            "text": "Session date: 7:55 pm on 9 June, 2023\n[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?\n[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.",
+            "score": 0.474734365940094
+          }
+        ],
+        "evidence_removed": [
+          {
+            "id": "session_19:1",
+            "dia_ids": [
+              "D19:3",
+              "D19:4"
+            ],
+            "text": "Session date: 9:55 am on 22 October, 2023\n[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.\n[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.",
+            "score": 0.496109277009964
+          },
+          {
+            "id": "session_18:1",
+            "dia_ids": [
+              "D18:3",
+              "D18:4"
+            ],
+            "text": "Session date: 6:55 pm on 20 October, 2023\n[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.\n[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.",
+            "score": 0.49168065190315247
+          },
+          {
+            "id": "session_2:6",
+            "dia_ids": [
+              "D2:13",
+              "D2:14"
+            ],
+            "text": "Session date: 1:14 pm on 25 May, 2023\n[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?\n[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!",
+            "score": 0.48684948682785034
+          },
+          {
+            "id": "session_13:7",
+            "dia_ids": [
+              "D13:15",
+              "D13:16"
+            ],
+            "text": "Session date: 3:31 pm on 23 August, 2023\n[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.\n[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!",
+            "score": 0.47632163763046265
+          },
+          {
+            "id": "session_3:6",
+            "dia_ids": [
+              "D3:13",
+              "D3:14"
+            ],
+            "text": "Session date: 7:55 pm on 9 June, 2023\n[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?\n[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.",
+            "score": 0.474734365940094
+          }
+        ],
+        "noisy": [
+          {
+            "id": "session_3:6",
+            "dia_ids": [
+              "D3:13",
+              "D3:14"
+            ],
+            "text": "Session date: 7:55 pm on 9 June, 2023\n[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?\n[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.",
+            "score": 0.474734365940094
+          },
+          {
+            "id": "session_5:0",
+            "dia_ids": [
+              "D5:1",
+              "D5:2"
+            ],
+            "text": "Session date: 1:36 pm on 3 July, 2023\n[D5:1] Caroline: Since we last spoke, some big things have happened. Last week I went to an LGBTQ+ pride parade. Everyone was so happy and it made me feel like I belonged. It showed me how much our community has grown, it was amazing!\n[D5:2] Melanie: Wow, Caroline, sounds like the parade was an awesome experience! It's great to see the love and support for the LGBTQ+ community. Congrats! Has this experience influenced your goals at all?",
+            "score": 0.14479759335517883
+          },
+          {
+            "id": "session_2:6",
+            "dia_ids": [
+              "D2:13",
+              "D2:14"
+            ],
+            "text": "Session date: 1:14 pm on 25 May, 2023\n[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?\n[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!",
+            "score": 0.48684948682785034
+          },
+          {
+            "id": "session_1:3",
+            "dia_ids": [
+              "D1:7",
+              "D1:8"
+            ],
+            "text": "Session date: 1:56 pm on 8 May, 2023\n[D1:7] Caroline: The support group has made me feel accepted and given me courage to embrace myself.\n[D1:8] Melanie: That's really cool. You've got guts. What now?",
+            "score": 0.2751113176345825
+          },
+          {
+            "id": "session_10:3",
+            "dia_ids": [
+              "D10:7",
+              "D10:8"
+            ],
+            "text": "Session date: 8:56 pm on 20 July, 2023\n[D10:7] Caroline: Last weekend our city held a pride parade! So many people marched through the streets waving flags, holding signs and celebrating love and diversity. I missed it but it was a powerful reminder that we are not alone in this fight for equality and inclusivity. Change is possible!\n[D10:8] Melanie: Wow, fantastic, Caroline! Bet the atmosphere was incredible. Oh yeah, we went to the beach recently. It was awesome! The kids had such a blast.",
+            "score": 0.26879197359085083
+          },
+          {
+            "id": "session_13:7",
+            "dia_ids": [
+              "D13:15",
+              "D13:16"
+            ],
+            "text": "Session date: 3:31 pm on 23 August, 2023\n[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.\n[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!",
+            "score": 0.47632163763046265
+          },
+          {
+            "id": "session_15:10",
+            "dia_ids": [
+              "D15:21",
+              "D15:22"
+            ],
+            "text": "Session date: 3:19 pm on 28 August, 2023\n[D15:21] Caroline: I started playing acoustic guitar about five years ago; it's been a great way to express myself and escape into my emotions.\n[D15:22] Melanie: Music's amazing, isn't it? Any songs that have deep meaning for you?",
+            "score": 0.07345803081989288
+          },
+          {
+            "id": "session_19:1",
+            "dia_ids": [
+              "D19:3",
+              "D19:4"
+            ],
+            "text": "Session date: 9:55 am on 22 October, 2023\n[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.\n[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.",
+            "score": 0.496109277009964
+          },
+          {
+            "id": "session_18:1",
+            "dia_ids": [
+              "D18:3",
+              "D18:4"
+            ],
+            "text": "Session date: 6:55 pm on 20 October, 2023\n[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.\n[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.",
+            "score": 0.49168065190315247
+          },
+          {
+            "id": "session_3:11",
+            "dia_ids": [
+              "D3:23"
+            ],
+            "text": "Session date: 7:55 pm on 9 June, 2023\n[D3:23] Caroline: I 100% agree, Mel. Hanging with loved ones is amazing and brings so much happiness. Those moments really make me thankful. Family is everything.",
+            "score": 0.27018046379089355
+          }
+        ]
+      },
+      "retrieval_recall": {
+        "normal": 0.0,
+        "evidence_removed": 0.0,
+        "noisy": 0.0
+      }
+    },
+    {
+      "qid": "conv-26:138",
+      "sample_id": "conv-26",
+      "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+      "answer": "An abstract painting with blue streaks on a wall.",
+      "category": 4,
+      "evidence": [
+        "D17:14"
+      ],
+      "contexts": {
+        "normal": [
+          {
+            "id": "session_1:7",
+            "dia_ids": [
+              "D1:15",
+              "D1:16"
+            ],
+            "text": "Session date: 1:56 pm on 8 May, 2023\n[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.\n[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.",
+            "score": 0.7113161087036133
+          },
+          {
+            "id": "session_9:7",
+            "dia_ids": [
+              "D9:15",
+              "D9:16"
+            ],
+            "text": "Session date: 2:31 pm on 17 July, 2023\n[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?\n[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.",
+            "score": 0.692915678024292
+          },
+          {
+            "id": "session_8:3",
+            "dia_ids": [
+              "D8:7",
+              "D8:8"
+            ],
+            "text": "Session date: 1:51 pm on 15 July, 2023\n[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?\n[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.",
+            "score": 0.6926548480987549
+          },
+          {
+            "id": "session_9:8",
+            "dia_ids": [
+              "D9:17"
+            ],
+            "text": "Session date: 2:31 pm on 17 July, 2023\n[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.",
+            "score": 0.6574680209159851
+          },
+          {
+            "id": "session_16:5",
+            "dia_ids": [
+              "D16:11",
+              "D16:12"
+            ],
+            "text": "Session date: 12:09 am on 13 September, 2023\n[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!\n[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",
+            "score": 0.6534578800201416
+          }
+        ],
+        "evidence_removed": [
+          {
+            "id": "session_1:7",
+            "dia_ids": [
+              "D1:15",
+              "D1:16"
+            ],
+            "text": "Session date: 1:56 pm on 8 May, 2023\n[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.\n[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.",
+            "score": 0.7113161087036133
+          },
+          {
+            "id": "session_9:7",
+            "dia_ids": [
+              "D9:15",
+              "D9:16"
+            ],
+            "text": "Session date: 2:31 pm on 17 July, 2023\n[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?\n[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.",
+            "score": 0.692915678024292
+          },
+          {
+            "id": "session_8:3",
+            "dia_ids": [
+              "D8:7",
+              "D8:8"
+            ],
+            "text": "Session date: 1:51 pm on 15 July, 2023\n[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?\n[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.",
+            "score": 0.6926548480987549
+          },
+          {
+            "id": "session_9:8",
+            "dia_ids": [
+              "D9:17"
+            ],
+            "text": "Session date: 2:31 pm on 17 July, 2023\n[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.",
+            "score": 0.6574680209159851
+          },
+          {
+            "id": "session_16:5",
+            "dia_ids": [
+              "D16:11",
+              "D16:12"
+            ],
+            "text": "Session date: 12:09 am on 13 September, 2023\n[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!\n[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",
+            "score": 0.6534578800201416
+          }
+        ],
+        "noisy": [
+          {
+            "id": "session_18:8",
+            "dia_ids": [
+              "D18:17",
+              "D18:18"
+            ],
+            "text": "Session date: 6:55 pm on 20 October, 2023\n[D18:17] Melanie: Thanks, Caroline! Yup, we just did it yesterday! The kids loved it and it was a nice way to relax after the road trip.\n[D18:18] Caroline: Glad you got some R&R after the drive. Nature sure seems to refresh us, huh?",
+            "score": 0.3546440899372101
+          },
+          {
+            "id": "session_9:8",
+            "dia_ids": [
+              "D9:17"
+            ],
+            "text": "Session date: 2:31 pm on 17 July, 2023\n[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.",
+            "score": 0.6574680209159851
+          },
+          {
+            "id": "session_7:5",
+            "dia_ids": [
+              "D7:11",
+              "D7:12"
+            ],
+            "text": "Session date: 4:33 pm on 12 July, 2023\n[D7:11] Caroline: I loved \"Becoming Nicole\" by Amy Ellis Nutt. It's a real inspiring true story about a trans girl and her family. It made me feel connected and gave me a lot of hope for my own path. Highly recommend it for sure!\n[D7:12] Melanie: That sounds awesome! What did you take away from it to use in your life?",
+            "score": 0.3696520924568176
+          },
+          {
+            "id": "session_9:7",
+            "dia_ids": [
+              "D9:15",
+              "D9:16"
+            ],
+            "text": "Session date: 2:31 pm on 17 July, 2023\n[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?\n[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.",
+            "score": 0.692915678024292
+          },
+          {
+            "id": "session_16:5",
+            "dia_ids": [
+              "D16:11",
+              "D16:12"
+            ],
+            "text": "Session date: 12:09 am on 13 September, 2023\n[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!\n[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",
+            "score": 0.6534578800201416
+          },
+          {
+            "id": "session_15:7",
+            "dia_ids": [
+              "D15:15",
+              "D15:16"
+            ],
+            "text": "Session date: 3:19 pm on 28 August, 2023\n[D15:15] Caroline: Wow, what a fun moment! What's the band?\n[D15:16] Melanie: \"Summer Sounds\"- The playing an awesome pop song that got everyone dancing and singing. It was so fun and lively!",
+            "score": 0.4362805485725403
+          },
+          {
+            "id": "session_8:3",
+            "dia_ids": [
+              "D8:7",
+              "D8:8"
+            ],
+            "text": "Session date: 1:51 pm on 15 July, 2023\n[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?\n[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.",
+            "score": 0.6926548480987549
+          },
+          {
+            "id": "session_1:7",
+            "dia_ids": [
+              "D1:15",
+              "D1:16"
+            ],
+            "text": "Session date: 1:56 pm on 8 May, 2023\n[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.\n[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.",
+            "score": 0.7113161087036133
+          },
+          {
+            "id": "session_14:17",
+            "dia_ids": [
+              "D14:35"
+            ],
+            "text": "Session date: 1:33 pm on 25 August, 2023\n[D14:35] Caroline: Yeah Mel, stoked! Gonna be a great night featuring LGBTQ artists and their awesome talents. We want it to spread understanding and acceptance - let's make it happen!",
+            "score": 0.4238300919532776
+          },
+          {
+            "id": "session_4:5",
+            "dia_ids": [
+              "D4:11",
+              "D4:12"
+            ],
+            "text": "Session date: 10:37 am on 27 June, 2023\n[D4:11] Caroline: Lately, I've been looking into counseling and mental health as a career. I want to help people who have gone through the same things as me.\n[D4:12] Melanie: Sounds great! What kind of counseling and mental health services do you want to persue?",
+            "score": 0.19603243470191956
+          }
+        ]
+      },
+      "retrieval_recall": {
+        "normal": 0.0,
+        "evidence_removed": 0.0,
+        "noisy": 0.0
+      }
+    },
+    {
+      "qid": "conv-47:49",
+      "sample_id": "conv-47",
+      "question": "What gaming equipments did John buy or refurbish?",
+      "answer": "Sennheiser headphones, Logitech mouse, gaming desk",
+      "category": 1,
+      "evidence": [
+        "D23:8",
+        "D23:10",
+        "D20:9"
+      ],
+      "contexts": {
+        "normal": [
+          {
+            "id": "session_20:4",
+            "dia_ids": [
+              "D20:9",
+              "D20:10"
+            ],
+            "text": "Session date: 3:57 pm on 21 August, 2022\n[D20:9] John: Wow, James! That's great that you have some friends to game with. By the way, I bought some new devices and refurbished my gaming desk.\n[D20:10] James: Cool! What kind of gear do you have now for gaming? I have a setup with a gaming PC, keyboard, mouse, and a comfy chair - makes gaming for hours a lot more bearable!",
+            "score": 0.5240997076034546
+          },
+          {
+            "id": "session_3:4",
+            "dia_ids": [
+              "D3:9",
+              "D3:10"
+            ],
+            "text": "Session date: 12:40 am on 27 March, 2022\n[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!\n[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!",
+            "score": 0.4507032036781311
+          },
+          {
+            "id": "session_23:3",
+            "dia_ids": [
+              "D23:7",
+              "D23:8"
+            ],
+            "text": "Session date: 9:23 pm on 4 September, 2022\n[D23:7] James: Great. Well, what else is new in your life?\n[D23:8] John: I bought some new gaming equipment to improve my skills. For example, new headphones.",
+            "score": 0.4221484661102295
+          },
+          {
+            "id": "session_28:12",
+            "dia_ids": [
+              "D28:25",
+              "D28:26"
+            ],
+            "text": "Session date: 7:36 pm on 21 October, 2022\n[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.\n[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?",
+            "score": 0.41585204005241394
+          },
+          {
+            "id": "session_10:1",
+            "dia_ids": [
+              "D10:3",
+              "D10:4"
+            ],
+            "text": "Session date: 12:45 am on 8 May, 2022\n[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?\n[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!",
+            "score": 0.41310352087020874
+          }
+        ],
+        "evidence_removed": [
+          {
+            "id": "session_3:4",
+            "dia_ids": [
+              "D3:9",
+              "D3:10"
+            ],
+            "text": "Session date: 12:40 am on 27 March, 2022\n[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!\n[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!",
+            "score": 0.4507032036781311
+          },
+          {
+            "id": "session_28:12",
+            "dia_ids": [
+              "D28:25",
+              "D28:26"
+            ],
+            "text": "Session date: 7:36 pm on 21 October, 2022\n[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.\n[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?",
+            "score": 0.41585204005241394
+          },
+          {
+            "id": "session_10:1",
+            "dia_ids": [
+              "D10:3",
+              "D10:4"
+            ],
+            "text": "Session date: 12:45 am on 8 May, 2022\n[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?\n[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!",
+            "score": 0.41310352087020874
+          },
+          {
+            "id": "session_5:1",
+            "dia_ids": [
+              "D5:3",
+              "D5:4"
+            ],
+            "text": "Session date: 9:52 am on 12 April, 2022\n[D5:3] James: Thanks, John! Gaming really does help forget about the stresses of life. It's like heading into another world! Have you played any interesting games lately?\n[D5:4] John: I'm playing this new RPG that has a really cool story and world. It's kinda like getting transported to a futuristic dystopia.",
+            "score": 0.39508429169654846
+          },
+          {
+            "id": "session_21:3",
+            "dia_ids": [
+              "D21:7",
+              "D21:8"
+            ],
+            "text": "Session date: 9:18 pm on 26 August, 2022\n[D21:7] James: Wow, learning and gaming sounds like a fantastic combination for coding education! Can you share more details about the game?\n[D21:8] John: Yeah, they're playing a simple, text-based adventure game, working on their coding skills and having fun. I'm so proud of them! Maybe they'll even create their own video games, huh? Any new game designs on your mind?",
+            "score": 0.3923336863517761
+          }
+        ],
+        "noisy": [
+          {
+            "id": "session_4:10",
+            "dia_ids": [
+              "D4:21",
+              "D4:22"
+            ],
+            "text": "Session date: 2:13 pm on 4 April, 2022\n[D4:21] John: RPGs and MOBAs can be awesome to experience an engaging story or have epic multiplayer fights. Let me know how you like them!\n[D4:22] James: Sure thing, John! Can't wait to try out some new genres. I'll definitely let you know my thoughts once I give them a try.",
+            "score": 0.3352726697921753
+          },
+          {
+            "id": "session_10:1",
+            "dia_ids": [
+              "D10:3",
+              "D10:4"
+            ],
+            "text": "Session date: 12:45 am on 8 May, 2022\n[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?\n[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!",
+            "score": 0.41310352087020874
+          },
+          {
+            "id": "session_28:12",
+            "dia_ids": [
+              "D28:25",
+              "D28:26"
+            ],
+            "text": "Session date: 7:36 pm on 21 October, 2022\n[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.\n[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?",
+            "score": 0.41585204005241394
+          },
+          {
+            "id": "session_9:10",
+            "dia_ids": [
+              "D9:21",
+              "D9:22"
+            ],
+            "text": "Session date: 7:01 pm on 4 May, 2022\n[D9:21] John: Haven't tried prosciutto yet, but I've heard it`s great!\n[D9:22] James: Give it a shot! It`s really great. No regrets, I promise.",
+            "score": 0.038760364055633545
+          },
+          {
+            "id": "session_20:4",
+            "dia_ids": [
+              "D20:9",
+              "D20:10"
+            ],
+            "text": "Session date: 3:57 pm on 21 August, 2022\n[D20:9] John: Wow, James! That's great that you have some friends to game with. By the way, I bought some new devices and refurbished my gaming desk.\n[D20:10] James: Cool! What kind of gear do you have now for gaming? I have a setup with a gaming PC, keyboard, mouse, and a comfy chair - makes gaming for hours a lot more bearable!",
+            "score": 0.5240997076034546
+          },
+          {
+            "id": "session_2:4",
+            "dia_ids": [
+              "D2:9",
+              "D2:10"
+            ],
+            "text": "Session date: 9:26 pm on 20 March, 2022\n[D2:9] James: Lately, I've been checking out different styles of it. It's been fun to try something fresh and test myself in other ways. What about you, John? Any new hobbies recently?\n[D2:10] John: I've been getting into a new hobby recently. I bought a metal detector and walk along the beaches looking for something worthwhile.",
+            "score": 0.2787091135978699
+          },
+          {
+            "id": "session_3:4",
+            "dia_ids": [
+              "D3:9",
+              "D3:10"
+            ],
+            "text": "Session date: 12:40 am on 27 March, 2022\n[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!\n[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!",
+            "score": 0.4507032036781311
+          },
+          {
+            "id": "session_20:3",
+            "dia_ids": [
+              "D20:7",
+              "D20:8"
+            ],
+            "text": "Session date: 3:57 pm on 21 August, 2022\n[D20:7] John: I think not, this is just a one-time experience to learn something new and work as a team. I'm still full of courage to start hosting eSports competitions. Do you participate in any online groups?\n[D20:8] James: Nah, not in any online groups right now, but I do have my gaming group I play with regularly. We even stream our game sessions, and recently had a get-together. Super fun!",
+            "score": 0.0715920627117157
+          },
+          {
+            "id": "session_23:3",
+            "dia_ids": [
+              "D23:7",
+              "D23:8"
+            ],
+            "text": "Session date: 9:23 pm on 4 September, 2022\n[D23:7] James: Great. Well, what else is new in your life?\n[D23:8] John: I bought some new gaming equipment to improve my skills. For example, new headphones.",
+            "score": 0.4221484661102295
+          },
+          {
+            "id": "session_30:4",
+            "dia_ids": [
+              "D30:9",
+              "D30:10"
+            ],
+            "text": "Session date: 5:20 pm on 5 November, 2022\n[D30:9] James: Cool! It's all about studying the game to gain the edge. Do you have any tips for improving?\n[D30:10] John: Yeah, studying opening moves and strategies can really help. It sets the tone and builds a strong foundation. Learning from experienced players and analyzing past games is important too. Plus the chess advice you gave me earlier also helped. Would you like some resources on chess openings?",
+            "score": 0.10733262449502945
+          }
+        ]
+      },
+      "retrieval_recall": {
+        "normal": 0.6666666666666666,
+        "evidence_removed": 0.0,
+        "noisy": 0.6666666666666666
+      }
+    }
+  ],
+  "warning": "Evidence removal/noise exclusion use annotated IDs, not exhaustive semantic labels. Human review required.",
+  "manifest_id": "64423b64c4dd70b9598dea2227bdf5e6ece522d41cd66f84c1a7694b58e35518"
+}

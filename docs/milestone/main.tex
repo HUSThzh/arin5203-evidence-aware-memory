@@ -1,0 +1,113 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\title{Evidence-Aware Long-Term Memory for LLM Conversational Agents\\
+\large ARIN5203 Project Milestone: Pilot Draft}
+\author{Hu Zhanhao \qquad Wang YaoSheng\\ARIN5203 Course Project}
+\begin{document}
+\maketitle
+\begin{abstract}
+We investigate whether an explicit evidence-sufficiency check improves question answering over long conversational histories. Our implemented pipeline uses fixed semantic retrieval and compares direct answering with a two-stage evidence-aware procedure using the same foundation model and retrieved memories. A pilot evaluates 24 LoCoMo questions under three memory conditions, producing 144 valid outputs. Removing annotated evidence reduces answer coverage from 41.7\% to 16.7\% when adding the check, but normal-condition coverage also decreases from 62.5\% to 45.8\%, and token F1 declines. These results establish an executable baseline and expose a reliability--coverage trade-off; they do not yet demonstrate reduced hallucination.
+\end{abstract}
+\section{Introduction}
+External conversational memory lets an LLM agent use information from earlier sessions without including the entire history in every request. However, semantically related retrieval results need not contain enough information to answer a question. An agent may confuse people, infer an unsupported date, or answer only part of a multi-part question. We study a lightweight intervention between retrieval and generation: explicitly assess whether the memories support the requested answer.
+
+The project is motivated by agents with persistent memory, including Generative Agents~\cite{park} and MemGPT~\cite{packer}. We use LoCoMo~\cite{maharana} as an existing benchmark. Our contribution at this milestone is an implemented, reproducible comparison of how a fixed model uses the same retrieved evidence. We do not train a new LLM or reproduce the full systems in those papers.
+
+We ask whether checking evidence reduces unsupported answering, how much useful answer coverage is lost, and whether behavior is robust to distracting memories. The pilot measures answer behavior and answer-string overlap; semantic support still requires independent annotation.
+
+\section{Problem Statement and Data}
+Given a question $q$ and retrieved memories $M_k(q)$, a system returns an answer with dialogue references or an abstention. The desired behavior is to answer accurately when the supplied memories are sufficient and abstain otherwise. Correctness against a reference and support by the actual input memories are separate dimensions.
+
+We use the official LoCoMo release with 10 conversations and 1,986 QA annotations, pinned to commit \texttt{3eb6f2c} and verified by a stored SHA-256 checksum. Dialogue turns retain speakers, IDs and session dates. Dates are necessary for interpreting relative time expressions. The current pipeline is text-only; images and their captions are excluded.
+
+We shuffle conversation IDs with seed 5203, allocate two complete conversations to development and eight to an evaluation pool, and then sample questions. A three-question development smoke test verifies execution and is excluded from the pilot table. The evaluation pilot contains 24 questions, eight each from single-hop, multi-hop and temporal categories, spanning six conversations. We exclude open-domain and adversarial categories, and entries without valid annotated evidence IDs or a reference answer. This small balanced subset does not represent the full benchmark.
+
+Gold answers and evidence annotations never enter model prompts. Gold evidence is used only for offline diagnostics and controlled interventions. Since the pilot has now been inspected, it is exploratory data rather than an untouched final test set.
+
+\section{Technical Approach}
+\subsection{Fixed retrieval}
+Each session is split into non-overlapping chunks of two turns, preserving IDs, speakers and dates. We encode chunks and questions using a pinned revision of \texttt{all-MiniLM-L6-v2}~\cite{minilm}. Normalized embeddings are ranked by cosine similarity, with $k=5$. Queries search only their own conversation. A saved manifest fixes the exact inputs supplied to both methods.
+
+\subsection{Compared systems}
+\textbf{Direct baseline.} The model receives the question and retrieved memories and returns JSON with an answer, dialogue citations and an abstention flag. It is explicitly allowed to abstain when evidence is insufficient.
+
+\textbf{Evidence-aware method.} A first call identifies supporting dialogue IDs, determines whether all requested information is available, and supplies a short evidence assessment. If evidence is judged insufficient, the pipeline abstains. Otherwise, a second call receives the original memories plus the assessment and generates the answer. Keeping the original memory set avoids conflating the comparison with a different retrieval algorithm.
+
+Both methods use DeepSeek \texttt{deepseek-flash}, temperature zero, disabled thinking mode, the same answer instructions, and a 768-token output limit per call. Official documentation checked on 4 November 2026 identifies the service as V4.1 Flash; the retired V4 Flash alias is routed to the updated model~\cite{deepseek}. The API returns \texttt{deepseek-flash}, recorded with request IDs and token usage. This hosted alias is not an immutable checkpoint.
+
+We validate boolean fields and require citations to reference supplied dialogue IDs. These checks establish syntax and identifier membership, not semantic entailment. Requests are retried on transient errors; invalid final outputs are recorded as errors, never counted as successful abstentions.
+
+\subsection{Memory conditions}
+Each question has three conditions paired across methods:
+\begin{enumerate}
+\item \textbf{Normal:} the original top-five chunks.
+\item \textbf{Evidence removed:} exclude every chunk containing any gold evidence ID, then take five eligible chunks from the same ranking.
+\item \textbf{Distractors:} retain normal retrieval, add five randomly sampled chunks without annotated evidence IDs, and shuffle with a fixed seed.
+\end{enumerate}
+Removing annotated evidence does not prove unanswerability: other turns may repeat the facts. A distractor might contain unannotated useful information. The last condition also changes length and order, so it is a stress test rather than an isolated estimate of noise alone.
+
+\section{Intermediate Results}
+All 144 pilot outputs completed successfully, giving 24 paired observations per condition. Table~\ref{tab:pilot} presents descriptive results. Custom token F1 lowercases answers, removes punctuation and English articles, and measures token overlap. It is not LoCoMo's official category-specific stemmed scorer. Exact match uses equality after the same normalization. Abstentions score zero against these answerable QA references. Coverage is the proportion returning a non-abstaining answer.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{llrrr}
+\toprule
+Condition & Method & EM & F1 & Coverage\\
+\midrule
+Normal & Direct & 0.0 & 17.6 & 62.5\\
+ & Evidence & 0.0 & 14.6 & 45.8\\
+Removed & Direct & 0.0 & 8.3 & 41.7\\
+ & Evidence & 0.0 & 5.8 & 16.7\\
+Distractors & Direct & 4.2 & 20.1 & 66.7\\
+ & Evidence & 4.2 & 17.9 & 50.0\\
+\bottomrule
+\end{tabular}
+\caption{Pilot results (\%, 24 paired questions per condition). All-question metrics include abstentions. Removed refers to annotated evidence, not independently confirmed insufficiency.}
+\label{tab:pilot}
+\end{table}
+
+The check decreases coverage by 16.7 percentage points under normal retrieval and 25.0 points after annotated evidence removal. Normal-condition F1 decreases by 3.0 points. This supports a change in answering behavior, but does not establish an overall reliability improvement. The baseline already permits abstention, so the comparison is against a cautious baseline.
+
+Normal retrieval obtains mean annotated-evidence recall of 38.9\%; only 8 of 24 questions contain all annotated evidence IDs in the input. Retrieval coverage is thus a likely bottleneck, although ID recall does not equal semantic sufficiency. Distractors leave annotated-evidence recall unchanged by construction, yet F1 rises slightly for both systems. Small sample size, changed ordering and potentially useful unannotated context prevent interpreting this as a general benefit of noise.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{images/coverage.png}
+\caption{Evidence-aware answering has lower coverage throughout. Lower coverage alone does not demonstrate fewer unsupported answers.}
+\end{figure}
+
+\paragraph{Concrete example and scoring limitation.}
+Question \texttt{conv-30:1} asks when Gina lost her Door Dash job. In normal retrieval, \texttt{D1:3}, dated 20 January 2023, says she lost it that month. Both systems answer January 2023 with that citation, but add explanations, giving zero strict exact match despite identifying the correct month. This demonstrates why low EM needs semantic auditing.
+
+After evidence removal, the baseline says Gina mentions the loss as of 16 March, while explicitly noting that no specific loss date is provided. Its structured flag still marks this as an answer. The evidence-aware system abstains. This difference in caution is informative, but the baseline's caveat means it should not automatically be labeled a fabricated date.
+
+\paragraph{Cost and implementation checks.}
+The pilot records 171 successful logical model stages, including 11 local-cache replays. The 160 new API responses account for 136,217 input tokens and 7,246 output tokens. Direct answering uses 72 logical stages (64 new calls); the evidence-aware procedure uses 99 (96 new calls), skipping generation after insufficient-evidence decisions. Local replay is excluded from API usage accounting. Twelve local tests cover conversation separation, gold-label exclusion, intervention integrity, citation validity, abstention scoring and paired evaluation.
+
+\section{Limitations and Next Steps}
+The main outstanding task is an independent evidence audit. We export exact input memories, answers and citations to a review sheet with separate fields for context sufficiency, answer support and citation support. Team members will label a preselected paired subset, record disagreements and report sample sizes. Until then, unsupported-answer rate and false-abstention rate on sufficient contexts remain unmeasured, rather than zero.
+
+Next we will enlarge the sample, compare $k=3,5,10$, vary distractor counts, and preserve ordering for a cleaner noise comparison. Prompt and scoring changes will be developed on development data and documented before a fresh evaluation. We will separate concise answer spans from explanations, retain raw text scores alongside independently checked correctness, and compare a simple refusal reminder with the explicit check. No statistical significance claim is made from this pilot.
+
+The milestone establishes an executable pipeline and concrete limitations. A final improvement claim requires evidence that fewer unsupported answers justify the loss of useful coverage and the extra model calls.
+
+\paragraph{Implementation assistance.}
+The initial code and draft were prepared with an AI coding assistant. The team should inspect and explain the code, complete independent evidence review, and follow applicable course disclosure rules.
+
+{\small
+\begin{thebibliography}{9}
+\bibitem{maharana} A. Maharana et al. Evaluating Very Long-Term Conversational Memory of LLM Agents. ACL, 2024. \url{https://aclanthology.org/2024.acl-long.747/}.
+\bibitem{park} J. S. Park et al. Generative Agents: Interactive Simulacra of Human Behavior. UIST, 2023.
+\bibitem{packer} C. Packer et al. MemGPT: Towards LLMs as Operating Systems. arXiv:2310.08560, 2023.
+\bibitem{minilm} Sentence Transformers. all-MiniLM-L6-v2 model card. \url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}. Revision recorded in the manifest.
+\bibitem{deepseek} DeepSeek. API documentation and model list, accessed 4 November 2026. \url{https://api-docs.deepseek.com/}.
+\end{thebibliography}
+}
+\end{document}

@@ -1,0 +1,16 @@
+# Sources and attribution
+
+- LoCoMo: Maharana et al., **Evaluating Very Long-Term Conversational Memory of LLM Agents**, ACL 2024. https://aclanthology.org/2024.acl-long.747/
+- Official data and evaluation reference: https://github.com/snap-research/locomo , revision `3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376`. LoCoMo data and derived excerpts retain **CC BY-NC 4.0**; see `docs/LOCOMO_LICENSE.txt`. Raw data is downloaded rather than committed. Pilot manifests/review sheets contain attributed benchmark excerpts.
+- Embeddings: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 , revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`; model card lists Apache-2.0.
+- Sentence Transformers: https://sbert.net/ . Used for local normalized embeddings and cosine retrieval.
+- DeepSeek API: https://api-docs.deepseek.com/ and https://api-docs.deepseek.com/guides/json_mode . API model IDs checked on 2026-11-04. `deepseek-flash` currently serves V4.1 Flash; the retired V4 Flash alias does not pin an old model.
+- Course requirements: https://cqf.io/ARIN5203/project.html . Check Canvas for the current cohort's dates.
+
+The pipeline code is newly implemented for this course project. Its normalized token F1 is deliberately labeled **custom**, not a reproduction of LoCoMo's category-specific stemmed F1 scorer. Category mapping is 1 multi-hop, 2 temporal, 3 open-domain, 4 single-hop, 5 adversarial; do not infer IDs from their order in the paper.
+
+Proposal background reading (not reproduced implementations):
+- Park et al., Generative Agents: https://arxiv.org/abs/2304.03442
+- Packer et al., MemGPT: https://arxiv.org/abs/2310.08560
+
+Development assistance: this initial implementation and its documentation were prepared with an AI coding assistant. The team should inspect the code, independently review the evidence labels, and follow its course's disclosure rules.

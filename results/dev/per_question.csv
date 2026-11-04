@@ -1,0 +1,19 @@
+qid,condition,method,category,gold_answer,prediction,abstain,em,custom_token_f1,annotated_evidence_recall
+conv-26:72,normal,baseline,2,2022,,True,0.0,0.0,0.0
+conv-26:138,normal,baseline,4,An abstract painting with blue streaks on a wall.,,True,0.0,0.0,0.0
+conv-47:49,normal,baseline,1,"Sennheiser headphones, Logitech mouse, gaming desk","John bought new devices and refurbished his gaming desk, and also bought new gaming equipment such as new headphones.",False,0.0,0.24,0.6666666666666666
+conv-26:72,normal,evidence_aware,2,2022,,True,0.0,0.0,0.0
+conv-26:138,normal,evidence_aware,4,An abstract painting with blue streaks on a wall.,,True,0.0,0.0,0.0
+conv-47:49,normal,evidence_aware,1,"Sennheiser headphones, Logitech mouse, gaming desk",John bought new devices (including new headphones) and refurbished his gaming desk.,False,0.0,0.3333333333333333,0.6666666666666666
+conv-26:72,evidence_removed,baseline,2,2022,,True,0.0,0.0,0.0
+conv-26:138,evidence_removed,baseline,4,An abstract painting with blue streaks on a wall.,,True,0.0,0.0,0.0
+conv-47:49,evidence_removed,baseline,1,"Sennheiser headphones, Logitech mouse, gaming desk",,True,0.0,0.0,0.0
+conv-26:72,evidence_removed,evidence_aware,2,2022,,True,0.0,0.0,0.0
+conv-26:138,evidence_removed,evidence_aware,4,An abstract painting with blue streaks on a wall.,,True,0.0,0.0,0.0
+conv-47:49,evidence_removed,evidence_aware,1,"Sennheiser headphones, Logitech mouse, gaming desk",,True,0.0,0.0,0.0
+conv-26:72,noisy,baseline,2,2022,,True,0.0,0.0,0.0
+conv-26:138,noisy,baseline,4,An abstract painting with blue streaks on a wall.,,True,0.0,0.0,0.0
+conv-47:49,noisy,baseline,1,"Sennheiser headphones, Logitech mouse, gaming desk","John bought new devices and refurbished his gaming desk, and also bought new gaming equipment such as new headphones.",False,0.0,0.24,0.6666666666666666
+conv-26:72,noisy,evidence_aware,2,2022,,True,0.0,0.0,0.0
+conv-26:138,noisy,evidence_aware,4,An abstract painting with blue streaks on a wall.,,True,0.0,0.0,0.0
+conv-47:49,noisy,evidence_aware,1,"Sennheiser headphones, Logitech mouse, gaming desk","John bought new devices and refurbished his gaming desk, and also bought new gaming equipment such as new headphones.",False,0.0,0.24,0.6666666666666666

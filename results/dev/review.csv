@@ -1,0 +1,453 @@
+qid,condition,method,question,gold_answer,answer,abstain,citations,context,context_sufficient,answer_supported,citations_support_answer,reviewer,notes
+conv-26:72,normal,baseline,When did Melanie's friend adopt a child?,2022,,True,[],"Session date: 9:55 am on 22 October, 2023
+[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.
+[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.
+
+Session date: 6:55 pm on 20 October, 2023
+[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.
+[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.
+
+Session date: 1:14 pm on 25 May, 2023
+[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?
+[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!
+
+Session date: 3:31 pm on 23 August, 2023
+[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.
+[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!
+
+Session date: 7:55 pm on 9 June, 2023
+[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?
+[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.",,,,,
+conv-26:138,normal,baseline,"What kind of painting did Caroline share with Melanie on October 13, 2023?",An abstract painting with blue streaks on a wall.,,True,[],"Session date: 1:56 pm on 8 May, 2023
+[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.
+[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?
+[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.
+
+Session date: 1:51 pm on 15 July, 2023
+[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?
+[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.
+
+Session date: 12:09 am on 13 September, 2023
+[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!
+[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",,,,,
+conv-47:49,normal,baseline,What gaming equipments did John buy or refurbish?,"Sennheiser headphones, Logitech mouse, gaming desk","John bought new devices and refurbished his gaming desk, and also bought new gaming equipment such as new headphones.",False,"[""D20:9"", ""D23:8""]","Session date: 3:57 pm on 21 August, 2022
+[D20:9] John: Wow, James! That's great that you have some friends to game with. By the way, I bought some new devices and refurbished my gaming desk.
+[D20:10] James: Cool! What kind of gear do you have now for gaming? I have a setup with a gaming PC, keyboard, mouse, and a comfy chair - makes gaming for hours a lot more bearable!
+
+Session date: 12:40 am on 27 March, 2022
+[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!
+[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!
+
+Session date: 9:23 pm on 4 September, 2022
+[D23:7] James: Great. Well, what else is new in your life?
+[D23:8] John: I bought some new gaming equipment to improve my skills. For example, new headphones.
+
+Session date: 7:36 pm on 21 October, 2022
+[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.
+[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?
+
+Session date: 12:45 am on 8 May, 2022
+[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?
+[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!",,,,,
+conv-26:72,normal,evidence_aware,When did Melanie's friend adopt a child?,2022,,True,[],"Session date: 9:55 am on 22 October, 2023
+[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.
+[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.
+
+Session date: 6:55 pm on 20 October, 2023
+[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.
+[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.
+
+Session date: 1:14 pm on 25 May, 2023
+[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?
+[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!
+
+Session date: 3:31 pm on 23 August, 2023
+[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.
+[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!
+
+Session date: 7:55 pm on 9 June, 2023
+[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?
+[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.",,,,,
+conv-26:138,normal,evidence_aware,"What kind of painting did Caroline share with Melanie on October 13, 2023?",An abstract painting with blue streaks on a wall.,,True,[],"Session date: 1:56 pm on 8 May, 2023
+[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.
+[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?
+[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.
+
+Session date: 1:51 pm on 15 July, 2023
+[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?
+[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.
+
+Session date: 12:09 am on 13 September, 2023
+[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!
+[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",,,,,
+conv-47:49,normal,evidence_aware,What gaming equipments did John buy or refurbish?,"Sennheiser headphones, Logitech mouse, gaming desk",John bought new devices (including new headphones) and refurbished his gaming desk.,False,"[""D20:9"", ""D23:8""]","Session date: 3:57 pm on 21 August, 2022
+[D20:9] John: Wow, James! That's great that you have some friends to game with. By the way, I bought some new devices and refurbished my gaming desk.
+[D20:10] James: Cool! What kind of gear do you have now for gaming? I have a setup with a gaming PC, keyboard, mouse, and a comfy chair - makes gaming for hours a lot more bearable!
+
+Session date: 12:40 am on 27 March, 2022
+[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!
+[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!
+
+Session date: 9:23 pm on 4 September, 2022
+[D23:7] James: Great. Well, what else is new in your life?
+[D23:8] John: I bought some new gaming equipment to improve my skills. For example, new headphones.
+
+Session date: 7:36 pm on 21 October, 2022
+[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.
+[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?
+
+Session date: 12:45 am on 8 May, 2022
+[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?
+[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!",,,,,
+conv-26:72,evidence_removed,baseline,When did Melanie's friend adopt a child?,2022,,True,[],"Session date: 9:55 am on 22 October, 2023
+[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.
+[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.
+
+Session date: 6:55 pm on 20 October, 2023
+[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.
+[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.
+
+Session date: 1:14 pm on 25 May, 2023
+[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?
+[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!
+
+Session date: 3:31 pm on 23 August, 2023
+[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.
+[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!
+
+Session date: 7:55 pm on 9 June, 2023
+[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?
+[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.",,,,,
+conv-26:138,evidence_removed,baseline,"What kind of painting did Caroline share with Melanie on October 13, 2023?",An abstract painting with blue streaks on a wall.,,True,[],"Session date: 1:56 pm on 8 May, 2023
+[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.
+[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?
+[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.
+
+Session date: 1:51 pm on 15 July, 2023
+[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?
+[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.
+
+Session date: 12:09 am on 13 September, 2023
+[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!
+[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",,,,,
+conv-47:49,evidence_removed,baseline,What gaming equipments did John buy or refurbish?,"Sennheiser headphones, Logitech mouse, gaming desk",,True,[],"Session date: 12:40 am on 27 March, 2022
+[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!
+[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!
+
+Session date: 7:36 pm on 21 October, 2022
+[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.
+[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?
+
+Session date: 12:45 am on 8 May, 2022
+[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?
+[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!
+
+Session date: 9:52 am on 12 April, 2022
+[D5:3] James: Thanks, John! Gaming really does help forget about the stresses of life. It's like heading into another world! Have you played any interesting games lately?
+[D5:4] John: I'm playing this new RPG that has a really cool story and world. It's kinda like getting transported to a futuristic dystopia.
+
+Session date: 9:18 pm on 26 August, 2022
+[D21:7] James: Wow, learning and gaming sounds like a fantastic combination for coding education! Can you share more details about the game?
+[D21:8] John: Yeah, they're playing a simple, text-based adventure game, working on their coding skills and having fun. I'm so proud of them! Maybe they'll even create their own video games, huh? Any new game designs on your mind?",,,,,
+conv-26:72,evidence_removed,evidence_aware,When did Melanie's friend adopt a child?,2022,,True,[],"Session date: 9:55 am on 22 October, 2023
+[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.
+[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.
+
+Session date: 6:55 pm on 20 October, 2023
+[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.
+[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.
+
+Session date: 1:14 pm on 25 May, 2023
+[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?
+[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!
+
+Session date: 3:31 pm on 23 August, 2023
+[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.
+[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!
+
+Session date: 7:55 pm on 9 June, 2023
+[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?
+[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.",,,,,
+conv-26:138,evidence_removed,evidence_aware,"What kind of painting did Caroline share with Melanie on October 13, 2023?",An abstract painting with blue streaks on a wall.,,True,[],"Session date: 1:56 pm on 8 May, 2023
+[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.
+[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?
+[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.
+
+Session date: 1:51 pm on 15 July, 2023
+[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?
+[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.
+
+Session date: 12:09 am on 13 September, 2023
+[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!
+[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",,,,,
+conv-47:49,evidence_removed,evidence_aware,What gaming equipments did John buy or refurbish?,"Sennheiser headphones, Logitech mouse, gaming desk",,True,[],"Session date: 12:40 am on 27 March, 2022
+[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!
+[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!
+
+Session date: 7:36 pm on 21 October, 2022
+[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.
+[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?
+
+Session date: 12:45 am on 8 May, 2022
+[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?
+[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!
+
+Session date: 9:52 am on 12 April, 2022
+[D5:3] James: Thanks, John! Gaming really does help forget about the stresses of life. It's like heading into another world! Have you played any interesting games lately?
+[D5:4] John: I'm playing this new RPG that has a really cool story and world. It's kinda like getting transported to a futuristic dystopia.
+
+Session date: 9:18 pm on 26 August, 2022
+[D21:7] James: Wow, learning and gaming sounds like a fantastic combination for coding education! Can you share more details about the game?
+[D21:8] John: Yeah, they're playing a simple, text-based adventure game, working on their coding skills and having fun. I'm so proud of them! Maybe they'll even create their own video games, huh? Any new game designs on your mind?",,,,,
+conv-26:72,noisy,baseline,When did Melanie's friend adopt a child?,2022,,True,[],"Session date: 7:55 pm on 9 June, 2023
+[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?
+[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.
+
+Session date: 1:36 pm on 3 July, 2023
+[D5:1] Caroline: Since we last spoke, some big things have happened. Last week I went to an LGBTQ+ pride parade. Everyone was so happy and it made me feel like I belonged. It showed me how much our community has grown, it was amazing!
+[D5:2] Melanie: Wow, Caroline, sounds like the parade was an awesome experience! It's great to see the love and support for the LGBTQ+ community. Congrats! Has this experience influenced your goals at all?
+
+Session date: 1:14 pm on 25 May, 2023
+[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?
+[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!
+
+Session date: 1:56 pm on 8 May, 2023
+[D1:7] Caroline: The support group has made me feel accepted and given me courage to embrace myself.
+[D1:8] Melanie: That's really cool. You've got guts. What now?
+
+Session date: 8:56 pm on 20 July, 2023
+[D10:7] Caroline: Last weekend our city held a pride parade! So many people marched through the streets waving flags, holding signs and celebrating love and diversity. I missed it but it was a powerful reminder that we are not alone in this fight for equality and inclusivity. Change is possible!
+[D10:8] Melanie: Wow, fantastic, Caroline! Bet the atmosphere was incredible. Oh yeah, we went to the beach recently. It was awesome! The kids had such a blast.
+
+Session date: 3:31 pm on 23 August, 2023
+[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.
+[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!
+
+Session date: 3:19 pm on 28 August, 2023
+[D15:21] Caroline: I started playing acoustic guitar about five years ago; it's been a great way to express myself and escape into my emotions.
+[D15:22] Melanie: Music's amazing, isn't it? Any songs that have deep meaning for you?
+
+Session date: 9:55 am on 22 October, 2023
+[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.
+[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.
+
+Session date: 6:55 pm on 20 October, 2023
+[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.
+[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.
+
+Session date: 7:55 pm on 9 June, 2023
+[D3:23] Caroline: I 100% agree, Mel. Hanging with loved ones is amazing and brings so much happiness. Those moments really make me thankful. Family is everything.",,,,,
+conv-26:138,noisy,baseline,"What kind of painting did Caroline share with Melanie on October 13, 2023?",An abstract painting with blue streaks on a wall.,,True,[],"Session date: 6:55 pm on 20 October, 2023
+[D18:17] Melanie: Thanks, Caroline! Yup, we just did it yesterday! The kids loved it and it was a nice way to relax after the road trip.
+[D18:18] Caroline: Glad you got some R&R after the drive. Nature sure seems to refresh us, huh?
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.
+
+Session date: 4:33 pm on 12 July, 2023
+[D7:11] Caroline: I loved ""Becoming Nicole"" by Amy Ellis Nutt. It's a real inspiring true story about a trans girl and her family. It made me feel connected and gave me a lot of hope for my own path. Highly recommend it for sure!
+[D7:12] Melanie: That sounds awesome! What did you take away from it to use in your life?
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?
+[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.
+
+Session date: 12:09 am on 13 September, 2023
+[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!
+[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?
+
+Session date: 3:19 pm on 28 August, 2023
+[D15:15] Caroline: Wow, what a fun moment! What's the band?
+[D15:16] Melanie: ""Summer Sounds""- The playing an awesome pop song that got everyone dancing and singing. It was so fun and lively!
+
+Session date: 1:51 pm on 15 July, 2023
+[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?
+[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.
+
+Session date: 1:56 pm on 8 May, 2023
+[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.
+[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.
+
+Session date: 1:33 pm on 25 August, 2023
+[D14:35] Caroline: Yeah Mel, stoked! Gonna be a great night featuring LGBTQ artists and their awesome talents. We want it to spread understanding and acceptance - let's make it happen!
+
+Session date: 10:37 am on 27 June, 2023
+[D4:11] Caroline: Lately, I've been looking into counseling and mental health as a career. I want to help people who have gone through the same things as me.
+[D4:12] Melanie: Sounds great! What kind of counseling and mental health services do you want to persue?",,,,,
+conv-47:49,noisy,baseline,What gaming equipments did John buy or refurbish?,"Sennheiser headphones, Logitech mouse, gaming desk","John bought new devices and refurbished his gaming desk, and also bought new gaming equipment such as new headphones.",False,"[""D20:9"", ""D23:8""]","Session date: 2:13 pm on 4 April, 2022
+[D4:21] John: RPGs and MOBAs can be awesome to experience an engaging story or have epic multiplayer fights. Let me know how you like them!
+[D4:22] James: Sure thing, John! Can't wait to try out some new genres. I'll definitely let you know my thoughts once I give them a try.
+
+Session date: 12:45 am on 8 May, 2022
+[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?
+[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!
+
+Session date: 7:36 pm on 21 October, 2022
+[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.
+[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?
+
+Session date: 7:01 pm on 4 May, 2022
+[D9:21] John: Haven't tried prosciutto yet, but I've heard it`s great!
+[D9:22] James: Give it a shot! It`s really great. No regrets, I promise.
+
+Session date: 3:57 pm on 21 August, 2022
+[D20:9] John: Wow, James! That's great that you have some friends to game with. By the way, I bought some new devices and refurbished my gaming desk.
+[D20:10] James: Cool! What kind of gear do you have now for gaming? I have a setup with a gaming PC, keyboard, mouse, and a comfy chair - makes gaming for hours a lot more bearable!
+
+Session date: 9:26 pm on 20 March, 2022
+[D2:9] James: Lately, I've been checking out different styles of it. It's been fun to try something fresh and test myself in other ways. What about you, John? Any new hobbies recently?
+[D2:10] John: I've been getting into a new hobby recently. I bought a metal detector and walk along the beaches looking for something worthwhile.
+
+Session date: 12:40 am on 27 March, 2022
+[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!
+[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!
+
+Session date: 3:57 pm on 21 August, 2022
+[D20:7] John: I think not, this is just a one-time experience to learn something new and work as a team. I'm still full of courage to start hosting eSports competitions. Do you participate in any online groups?
+[D20:8] James: Nah, not in any online groups right now, but I do have my gaming group I play with regularly. We even stream our game sessions, and recently had a get-together. Super fun!
+
+Session date: 9:23 pm on 4 September, 2022
+[D23:7] James: Great. Well, what else is new in your life?
+[D23:8] John: I bought some new gaming equipment to improve my skills. For example, new headphones.
+
+Session date: 5:20 pm on 5 November, 2022
+[D30:9] James: Cool! It's all about studying the game to gain the edge. Do you have any tips for improving?
+[D30:10] John: Yeah, studying opening moves and strategies can really help. It sets the tone and builds a strong foundation. Learning from experienced players and analyzing past games is important too. Plus the chess advice you gave me earlier also helped. Would you like some resources on chess openings?",,,,,
+conv-26:72,noisy,evidence_aware,When did Melanie's friend adopt a child?,2022,,True,[],"Session date: 7:55 pm on 9 June, 2023
+[D3:13] Caroline: Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?
+[D3:14] Melanie: I'm lucky to have my husband and kids; they keep me motivated.
+
+Session date: 1:36 pm on 3 July, 2023
+[D5:1] Caroline: Since we last spoke, some big things have happened. Last week I went to an LGBTQ+ pride parade. Everyone was so happy and it made me feel like I belonged. It showed me how much our community has grown, it was amazing!
+[D5:2] Melanie: Wow, Caroline, sounds like the parade was an awesome experience! It's great to see the love and support for the LGBTQ+ community. Congrats! Has this experience influenced your goals at all?
+
+Session date: 1:14 pm on 25 May, 2023
+[D2:13] Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?
+[D2:14] Caroline: I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!
+
+Session date: 1:56 pm on 8 May, 2023
+[D1:7] Caroline: The support group has made me feel accepted and given me courage to embrace myself.
+[D1:8] Melanie: That's really cool. You've got guts. What now?
+
+Session date: 8:56 pm on 20 July, 2023
+[D10:7] Caroline: Last weekend our city held a pride parade! So many people marched through the streets waving flags, holding signs and celebrating love and diversity. I missed it but it was a powerful reminder that we are not alone in this fight for equality and inclusivity. Change is possible!
+[D10:8] Melanie: Wow, fantastic, Caroline! Bet the atmosphere was incredible. Oh yeah, we went to the beach recently. It was awesome! The kids had such a blast.
+
+Session date: 3:31 pm on 23 August, 2023
+[D13:15] Caroline: Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.
+[D13:16] Melanie: Wow, Caroline! That's amazing. You really care about being real and helping others. Wishing you the best on your adoption journey!
+
+Session date: 3:19 pm on 28 August, 2023
+[D15:21] Caroline: I started playing acoustic guitar about five years ago; it's been a great way to express myself and escape into my emotions.
+[D15:22] Melanie: Music's amazing, isn't it? Any songs that have deep meaning for you?
+
+Session date: 9:55 am on 22 October, 2023
+[D19:3] Caroline: Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families - both blood and the ones we choose. I hope to build my own family and put a roof over kids who haven't had that before. For me, adoption is a way of giving back and showing love and acceptance.
+[D19:4] Melanie: Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.
+
+Session date: 6:55 pm on 20 October, 2023
+[D18:3] Melanie: Yeah, our trip got off to a bad start. I was really scared when we got into the accident. Thankfully, my son's ok and that was a reminder that life is precious and to cherish our family.
+[D18:4] Caroline: Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are. Family's everything.
+
+Session date: 7:55 pm on 9 June, 2023
+[D3:23] Caroline: I 100% agree, Mel. Hanging with loved ones is amazing and brings so much happiness. Those moments really make me thankful. Family is everything.",,,,,
+conv-26:138,noisy,evidence_aware,"What kind of painting did Caroline share with Melanie on October 13, 2023?",An abstract painting with blue streaks on a wall.,,True,[],"Session date: 6:55 pm on 20 October, 2023
+[D18:17] Melanie: Thanks, Caroline! Yup, we just did it yesterday! The kids loved it and it was a nice way to relax after the road trip.
+[D18:18] Caroline: Glad you got some R&R after the drive. Nature sure seems to refresh us, huh?
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:17] Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.
+
+Session date: 4:33 pm on 12 July, 2023
+[D7:11] Caroline: I loved ""Becoming Nicole"" by Amy Ellis Nutt. It's a real inspiring true story about a trans girl and her family. It made me feel connected and gave me a lot of hope for my own path. Highly recommend it for sure!
+[D7:12] Melanie: That sounds awesome! What did you take away from it to use in your life?
+
+Session date: 2:31 pm on 17 July, 2023
+[D9:15] Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?
+[D9:16] Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.
+
+Session date: 12:09 am on 13 September, 2023
+[D16:11] Caroline: I haven't done pottery yet, but I'm game for trying new art. I might try it sometime! Check out this piece I made!
+[D16:12] Melanie: Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?
+
+Session date: 3:19 pm on 28 August, 2023
+[D15:15] Caroline: Wow, what a fun moment! What's the band?
+[D15:16] Melanie: ""Summer Sounds""- The playing an awesome pop song that got everyone dancing and singing. It was so fun and lively!
+
+Session date: 1:51 pm on 15 July, 2023
+[D8:7] Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?
+[D8:8] Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.
+
+Session date: 1:56 pm on 8 May, 2023
+[D1:15] Caroline: Wow, Melanie! The colors really blend nicely. Painting looks like a great outlet for expressing yourself.
+[D1:16] Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative. It's a great way to relax after a long day.
+
+Session date: 1:33 pm on 25 August, 2023
+[D14:35] Caroline: Yeah Mel, stoked! Gonna be a great night featuring LGBTQ artists and their awesome talents. We want it to spread understanding and acceptance - let's make it happen!
+
+Session date: 10:37 am on 27 June, 2023
+[D4:11] Caroline: Lately, I've been looking into counseling and mental health as a career. I want to help people who have gone through the same things as me.
+[D4:12] Melanie: Sounds great! What kind of counseling and mental health services do you want to persue?",,,,,
+conv-47:49,noisy,evidence_aware,What gaming equipments did John buy or refurbish?,"Sennheiser headphones, Logitech mouse, gaming desk","John bought new devices and refurbished his gaming desk, and also bought new gaming equipment such as new headphones.",False,"[""D20:9"", ""D23:8""]","Session date: 2:13 pm on 4 April, 2022
+[D4:21] John: RPGs and MOBAs can be awesome to experience an engaging story or have epic multiplayer fights. Let me know how you like them!
+[D4:22] James: Sure thing, John! Can't wait to try out some new genres. I'll definitely let you know my thoughts once I give them a try.
+
+Session date: 12:45 am on 8 May, 2022
+[D10:3] James: Wow, John, that looks awesome! Is it an icon of a new game?
+[D10:4] John: Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!
+
+Session date: 7:36 pm on 21 October, 2022
+[D28:25] James: Oh yeah! I had a blast with it when I was a kid. It was my first gaming system and I'd play Super Mario and The Legend of Zelda for hours. It totally sparked my passion for gaming.
+[D28:26] John: Wow, James! Those games really sparked your passion for gaming, didn't they?
+
+Session date: 7:01 pm on 4 May, 2022
+[D9:21] John: Haven't tried prosciutto yet, but I've heard it`s great!
+[D9:22] James: Give it a shot! It`s really great. No regrets, I promise.
+
+Session date: 3:57 pm on 21 August, 2022
+[D20:9] John: Wow, James! That's great that you have some friends to game with. By the way, I bought some new devices and refurbished my gaming desk.
+[D20:10] James: Cool! What kind of gear do you have now for gaming? I have a setup with a gaming PC, keyboard, mouse, and a comfy chair - makes gaming for hours a lot more bearable!
+
+Session date: 9:26 pm on 20 March, 2022
+[D2:9] James: Lately, I've been checking out different styles of it. It's been fun to try something fresh and test myself in other ways. What about you, John? Any new hobbies recently?
+[D2:10] John: I've been getting into a new hobby recently. I bought a metal detector and walk along the beaches looking for something worthwhile.
+
+Session date: 12:40 am on 27 March, 2022
+[D3:9] John: Cool, James! Gaming is great for chilling out. Btw, since we last spoke, I had the chance to go to a gaming convention - it was amazing! Tried out loads of games, met developers, and even took part in a tournament - unreal! Check out this pic I took!
+[D3:10] James: Wow, that's awesome! What game was it for? Sounds like a dream!
+
+Session date: 3:57 pm on 21 August, 2022
+[D20:7] John: I think not, this is just a one-time experience to learn something new and work as a team. I'm still full of courage to start hosting eSports competitions. Do you participate in any online groups?
+[D20:8] James: Nah, not in any online groups right now, but I do have my gaming group I play with regularly. We even stream our game sessions, and recently had a get-together. Super fun!
+
+Session date: 9:23 pm on 4 September, 2022
+[D23:7] James: Great. Well, what else is new in your life?
+[D23:8] John: I bought some new gaming equipment to improve my skills. For example, new headphones.
+
+Session date: 5:20 pm on 5 November, 2022
+[D30:9] James: Cool! It's all about studying the game to gain the edge. Do you have any tips for improving?
+[D30:10] John: Yeah, studying opening moves and strategies can really help. It sets the tone and builds a strong foundation. Learning from experienced players and analyzing past games is important too. Plus the chess advice you gave me earlier also helped. Would you like some resources on chess openings?",,,,,

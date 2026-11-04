@@ -1,0 +1,7 @@
+condition,method,n_paired,n_expected,em_all,custom_token_f1_all,coverage,abstention_rate,em_answered,annotated_evidence_recall,all_annotated_evidence_present,successful_stage_calls,cached_stage_calls,api_responses_this_run,prompt_tokens,completion_tokens,n_uncached_outputs,mean_uncached_generation_seconds
+normal,baseline,3,3,0.0,0.08,0.3333333333333333,0.6666666666666667,0.0,0.2222222222222222,0.0,3,0,3,2044,84,3,1.3468176246666796
+normal,evidence_aware,3,3,0.0,0.1111111111111111,0.3333333333333333,0.6666666666666667,0.0,0.2222222222222222,0.0,4,0,4,2879,195,3,2.0295391389998563
+evidence_removed,baseline,3,3,0.0,0.0,0.0,1.0,,0.0,0.0,3,0,3,2071,51,3,1.32768927766665
+evidence_removed,evidence_aware,3,3,0.0,0.0,0.0,1.0,,0.0,0.0,3,0,3,2170,131,3,1.2077509719999096
+noisy,baseline,3,3,0.0,0.08,0.3333333333333333,0.6666666666666667,0.0,0.2222222222222222,0.0,3,0,3,3349,84,3,1.2581606110000696
+noisy,evidence_aware,3,3,0.0,0.08,0.3333333333333333,0.6666666666666667,0.0,0.2222222222222222,0.0,4,0,4,4661,192,3,1.6155292359997777

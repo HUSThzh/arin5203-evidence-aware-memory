@@ -1,0 +1,9 @@
+[project]
+name = "arin5203-memorylab"
+version = "0.1.0"
+description = "Paired evidence-aware conversational memory experiments on LoCoMo"
+requires-python = ">=3.12"
+dependencies = ["sentence-transformers==6.2.0", "matplotlib==3.11.2"]
+
+[tool.uv]
+package = false

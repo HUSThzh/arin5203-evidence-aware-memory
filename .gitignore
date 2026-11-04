@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Benchmark downloads, embeddings and API request caches stay local.
+data/raw/
+data/processed/
+.env.*
+!.env.example
+.DS_Store
