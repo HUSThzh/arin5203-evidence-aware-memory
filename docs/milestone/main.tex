@@ -7,7 +7,7 @@
 \usepackage{amsmath}
 \usepackage[hidelinks]{hyperref}
 \title{Evidence-Aware Long-Term Memory for LLM Conversational Agents\\
-\large ARIN5203 Project Milestone: Pilot Draft}
+\large ARIN5203 Project Milestone Report}
 \author{Hu Zhanhao \qquad Wang YaoSheng\\ARIN5203 Course Project}
 \begin{document}
 \maketitle
@@ -91,14 +91,14 @@ After evidence removal, the baseline says Gina mentions the loss as of 16 March,
 \paragraph{Cost and implementation checks.}
 Evidence-aware answering adds a checking stage but skips generation after an insufficient-evidence decision. Usage accounting excludes cache replay. Saved usage for successful stages does not capture all costs of failed outputs, so it is not a complete run bill. Twenty-five local tests cover data separation, gold-label exclusion, interventions, validation, paired scoring, API configuration and spreadsheet-exported review labels.
 \section{Limitations and Next Steps}
-The main outstanding task is an independent evidence audit. We export exact input memories, answers and citations to a review sheet with separate fields for context sufficiency, answer support and citation support. The tutorial fixes six questions (two per category) sampled with recorded seeds from the 14 questions whose six outputs all succeeded. Team members will review 36 rows, retain initial judgments, discuss disagreements and report denominators. This is a small, selected and non-blind audit, not an independent test set. Until then, unsupported-answer rate and false-abstention rate on sufficient contexts remain unmeasured, rather than zero.
+The main outstanding task is an independent evidence audit. We export exact input memories, answers and citations to a review sheet with separate fields for context sufficiency, answer support and citation support. For the planned audit, we selected six questions (two per category) using recorded random seeds from the 14 questions whose six outputs all succeeded. Team members will review 36 rows, retain initial judgments, discuss disagreements and report denominators. This is a small, selected and non-blind audit, not an independent test set. Until then, unsupported-answer rate and false-abstention rate on sufficient contexts remain unmeasured, rather than zero.
 
 Next we will diagnose and reduce API failures, recording any parameter change as a new run. We will then enlarge the sample, compare $k=3,5,10$, vary distractor counts, and preserve ordering for a cleaner noise comparison. Prompt and scoring changes will be developed on development data and documented before a fresh evaluation. We will separate concise answer spans from explanations, retain raw text scores alongside independently checked correctness, and compare a simple refusal reminder with the explicit check. No statistical significance claim is made from this pilot.
 
 The milestone establishes an executable pipeline and concrete limitations. A final improvement claim requires evidence that fewer unsupported answers justify the loss of useful coverage and the extra model calls.
 
 \paragraph{Implementation assistance.}
-The initial code and draft were prepared with an AI coding assistant. The team should inspect and explain the code, complete independent evidence review, and follow applicable course disclosure rules.
+An AI coding assistant assisted with pipeline implementation, documentation and report preparation. Experimental measurements are computed from recorded API outputs; the independent human evidence audit remains pending.
 
 {\small
 \begin{thebibliography}{9}

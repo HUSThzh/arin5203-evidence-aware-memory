@@ -20,7 +20,7 @@ ARIN5203 课程项目 · Hu Zhanhao / Wang YaoSheng
 - [人工复查教程](docs/MANUAL_REVIEW_ZH.md)：从选好的 6 道题开始，逐列填写，含真实示例。
 - [中文逐步教程](docs/WALKTHROUGH_ZH.md)：从一条具体问答开始理解代码。
 - [学校 API 实验结果说明](docs/HKUST_PILOT_RESULTS.md)：这轮的结果、失败数量和局限；[直连历史结果](docs/PILOT_RESULTS.md) 单独保留。
-- [3 页里程碑 PDF 初稿](docs/milestone/main.pdf)：官方 CVPR 样式，包含真实结果；[LaTeX 源文件](docs/milestone/main.tex) 可继续编辑。
+- [3 页里程碑报告 PDF](docs/milestone/main.pdf)：CVPR 样式，包含真实结果、失败数量及待完成的人工复查；[LaTeX 源文件](docs/milestone/main.tex) 可继续编辑。
 
 **当前是小规模 pilot，不能直接声称在完整 LoCoMo 上取得提升。** `evidence_removed` 只表示移除了含标注证据的块，不能自动等同于“所有可用证据均已消失”。
 
@@ -117,7 +117,7 @@ memorylab/experiment.py    配对实验、断点续跑、逐题记录
 memorylab/evaluation.py    指标、人工审核表和绘图
 memorylab/__main__.py      命令行入口
 tests/                    数据泄漏、引用、指标分母等测试
-docs/                     中文教学、实验说明及里程碑初稿
+docs/                     中文教学、实验说明及里程碑报告
 results/hkust-pilot/      本轮学校 API 结果及待人工复查表
 results/pilot/            历史直连 API 结果
 ```
