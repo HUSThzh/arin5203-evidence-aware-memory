@@ -38,13 +38,14 @@ uv run python -m memorylab inspect --run results/hkust-pilot --index 0 --conditi
 
 学校调用只发送兼容的 `temperature`、`max_tokens` 和 JSON 输出配置，不发送直连 DeepSeek 的专用 `thinking` 参数。因此不声明两套服务的推理模式或模型版本完全相同。
 
-服务商、实际模型与请求参数都会记录到新实验的 `run.json`。缓存按服务商和请求内容隔离；切换服务商或模型不能续写旧实验。`results/pilot`、`results/dev` 和现有 milestone PDF 仍然代表原先直连 DeepSeek 的试验，学校 API 完整重跑后才能撰写新结果。
+服务商、实际模型与请求参数都会记录到新实验的 `run.json`。缓存按服务商和请求内容隔离；切换服务商或模型不能续写旧实验。`results/pilot`、`results/dev` 保留为原先直连 DeepSeek 的试验；当前 milestone 已根据 `results/hkust-pilot` 更新，并明确披露失败输出和各条件的配对分母。
 
 可通过 `--model` 或 `HKUST_MODEL` 指定另一个学校支持的模型。不同模型可能不接受相同参数，本次仅针对上述 DeepSeek Flash 完成兼容验证。
 
-## 本次验证（2026-11-04）
+## 接入验证与后续运行（2026-11-04）
 
 - 学校模型列表认证成功，JSON 输出接口测试成功。
 - 一条既有问题在 normal / evidence_removed 两种条件、两种方法下产生 4 个成功输出；已覆盖正常回答、证据充分后回答、证据不足时拒答。
 - 24 项单元测试通过，包括密钥文件解析、两种认证方式、缓存隔离、错误信息不回显 key，以及旧实验防覆盖。
-- 这只是接口集成验证，尚未通过学校 API 重跑完整 24 题研究实验；不替换历史结果或报告。
+- 上述接口集成验证后，24 题运行产生 115 个成功、29 个失败输出，详情见 [学校 API 结果说明](HKUST_PILOT_RESULTS.md)。这不是 144 个全部成功的实验。
+- 下一步按 [人工复查教程](MANUAL_REVIEW_ZH.md) 完成 6 道题的审核。查看结果与填写标签不需要 API key，也不消耗学校额度。

@@ -1,0 +1,24 @@
+{
+  "config": {
+    "manifest_id": "683c17ee8ee037b123b4582fb6cac5672982024faca2edc5566c9d706057d1e1",
+    "provider": "hkust",
+    "requested_model": "deepseek/deepseek-v4-flash",
+    "base_url": "https://hkust.azure-api.net/hkust-genai/v1",
+    "request_parameters": {
+      "temperature": 0,
+      "max_tokens": 768,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "conditions": [
+      "normal",
+      "evidence_removed",
+      "noisy"
+    ],
+    "prompt_sha256": "34d2704eefaa979dce51ce515d79635fe1e741f45cd5ace10e8c97831f64ad16"
+  },
+  "created_at": "2026-11-04T13:35:58.105563+00:00",
+  "git_revision": "046b736a3c154298d0525928a8e760e9469853c0",
+  "source_sha256": "8d9adf4383e54f21244b565b89ebc634b0a80aade47ce38c9e5d1251aa57af47"
+}

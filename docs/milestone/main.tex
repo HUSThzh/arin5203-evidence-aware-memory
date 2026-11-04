@@ -12,7 +12,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We investigate whether an explicit evidence-sufficiency check improves question answering over long conversational histories. Our implemented pipeline uses fixed semantic retrieval and compares direct answering with a two-stage evidence-aware procedure using the same foundation model and retrieved memories. A pilot evaluates 24 LoCoMo questions under three memory conditions, producing 144 valid outputs. Removing annotated evidence reduces answer coverage from 41.7\% to 16.7\% when adding the check, but normal-condition coverage also decreases from 62.5\% to 45.8\%, and token F1 declines. These results establish an executable baseline and expose a reliability--coverage trade-off; they do not yet demonstrate reduced hallucination.
+We investigate whether an explicit evidence-sufficiency check improves question answering over long conversational histories. Our implemented pipeline uses fixed semantic retrieval and compares direct answering with a two-stage evidence-aware procedure using the same foundation model and retrieved memories. A school-API pilot attempts 24 LoCoMo questions under three memory conditions: 115 of 144 outputs succeed and 29 fail. Among successful pairs, adding the check reduces answer coverage from 42.1\% to 21.1\% after annotated evidence removal, and from 55.6\% to 44.4\% under normal retrieval. Normal token F1 declines, while distractor-condition F1 rises. These preliminary results show changed answering behavior, but incomplete execution and pending human review prevent a claim of reduced hallucination.
 \end{abstract}
 \section{Introduction}
 External conversational memory lets an LLM agent use information from earlier sessions without including the entire history in every request. However, semantically related retrieval results need not contain enough information to answer a question. An agent may confuse people, infer an unsupported date, or answer only part of a multi-part question. We study a lightweight intervention between retrieval and generation: explicitly assess whether the memories support the requested answer.
@@ -39,7 +39,7 @@ Each session is split into non-overlapping chunks of two turns, preserving IDs, 
 
 \textbf{Evidence-aware method.} A first call identifies supporting dialogue IDs, determines whether all requested information is available, and supplies a short evidence assessment. If evidence is judged insufficient, the pipeline abstains. Otherwise, a second call receives the original memories plus the assessment and generates the answer. Keeping the original memory set avoids conflating the comparison with a different retrieval algorithm.
 
-Both methods use DeepSeek \texttt{deepseek-flash}, temperature zero, disabled thinking mode, the same answer instructions, and a 768-token output limit per call. Official documentation checked on 4 November 2026 identifies the service as V4.1 Flash; the retired V4 Flash alias is routed to the updated model~\cite{deepseek}. The API returns \texttt{deepseek-flash}, recorded with request IDs and token usage. This hosted alias is not an immutable checkpoint.
+Both methods use the HKUST GenAI gateway~\cite{hkust}, requesting \texttt{deepseek/deepseek-v4-flash}, with temperature zero, JSON output and \texttt{max\_tokens=768}. The response model identifier matches the request. No explicit thinking-mode override is sent to this gateway. Provider, parameters, prompt hash, model IDs and response usage are saved. The hosted alias is not an immutable checkpoint. Results here come from \texttt{results/hkust-pilot}; an earlier direct-DeepSeek run remains a separate historical artifact and is not pooled with this run.
 
 We validate boolean fields and require citations to reference supplied dialogue IDs. These checks establish syntax and identifier membership, not semantic entailment. Requests are retried on transient errors; invalid final outputs are recorded as errors, never counted as successful abstentions.
 
@@ -53,48 +53,47 @@ Each question has three conditions paired across methods:
 Removing annotated evidence does not prove unanswerability: other turns may repeat the facts. A distractor might contain unannotated useful information. The last condition also changes length and order, so it is a stress test rather than an isolated estimate of noise alone.
 
 \section{Intermediate Results}
-All 144 pilot outputs completed successfully, giving 24 paired observations per condition. Table~\ref{tab:pilot} presents descriptive results. Custom token F1 lowercases answers, removes punctuation and English articles, and measures token overlap. It is not LoCoMo's official category-specific stemmed scorer. Exact match uses equality after the same normalization. Abstentions score zero against these answerable QA references. Coverage is the proportion returning a non-abstaining answer.
+Of 144 expected outputs, 115 succeed and 29 fail. Only successful pairs enter Table~\ref{tab:pilot}: 18 normal, 19 evidence-removed and 16 distractor questions. Unpaired successes are excluded, and failures are not scored as abstentions. These differing subsets introduce possible selection bias. Three failed records report a closed connection; 26 report a combined network/JSON/schema failure whose specific cause cannot be recovered from the saved error message. Custom token F1 lowercases answers, removes punctuation and English articles, and measures token overlap. It is not LoCoMo's official category-specific stemmed scorer. Exact match uses equality after the same normalization. Abstentions score zero against these answerable QA references. Coverage is the proportion returning a non-abstaining answer.
 
 \begin{table}[t]
 \centering\small
-\begin{tabular}{llrrr}
+\begin{tabular}{llrrrr}
 \toprule
-Condition & Method & EM & F1 & Coverage\\
+Condition & Method & $N$ & EM & F1 & Cov.\\
 \midrule
-Normal & Direct & 0.0 & 17.6 & 62.5\\
- & Evidence & 0.0 & 14.6 & 45.8\\
-Removed & Direct & 0.0 & 8.3 & 41.7\\
- & Evidence & 0.0 & 5.8 & 16.7\\
-Distractors & Direct & 4.2 & 20.1 & 66.7\\
- & Evidence & 4.2 & 17.9 & 50.0\\
+Normal & Direct & 18 & 11.1 & 20.2 & 55.6\\
+ & Evidence & 18 & 11.1 & 18.2 & 44.4\\
+Removed & Direct & 19 & 0.0 & 7.6 & 42.1\\
+ & Evidence & 19 & 0.0 & 5.2 & 21.1\\
+Distractors & Direct & 16 & 6.3 & 26.3 & 62.5\\
+ & Evidence & 16 & 12.5 & 31.5 & 56.3\\
 \bottomrule
 \end{tabular}
-\caption{Pilot results (\%, 24 paired questions per condition). All-question metrics include abstentions. Removed refers to annotated evidence, not independently confirmed insufficiency.}
+\caption{School-API pilot. Metrics are percentages; $N$ is the number of successful pairs out of 24 planned per condition. All-paired-question metrics include abstentions. Removed refers to annotated evidence, not confirmed insufficiency.}
 \label{tab:pilot}
 \end{table}
 
-The check decreases coverage by 16.7 percentage points under normal retrieval and 25.0 points after annotated evidence removal. Normal-condition F1 decreases by 3.0 points. This supports a change in answering behavior, but does not establish an overall reliability improvement. The baseline already permits abstention, so the comparison is against a cautious baseline.
+The check decreases coverage by 11.1 percentage points under normal retrieval and 21.1 points after annotated evidence removal. Normal-condition F1 decreases by 2.0 points, whereas distractor-condition F1 increases by 5.2 points. This supports a change in answering behavior, but does not establish an overall reliability improvement. The baseline already permits abstention.
 
-Normal retrieval obtains mean annotated-evidence recall of 38.9\%; only 8 of 24 questions contain all annotated evidence IDs in the input. Retrieval coverage is thus a likely bottleneck, although ID recall does not equal semantic sufficiency. Distractors leave annotated-evidence recall unchanged by construction, yet F1 rises slightly for both systems. Small sample size, changed ordering and potentially useful unannotated context prevent interpreting this as a general benefit of noise.
+Across all 24 frozen inputs, normal retrieval obtains mean annotated-evidence recall of 38.9\%; only 8 contain all annotated evidence IDs. Retrieval coverage is thus a likely bottleneck, although ID recall does not equal semantic sufficiency. Distractors preserve normal annotated-evidence recall for each question, but the scored subsets differ because of failures. Small samples, missing outputs, changed ordering and potentially useful unannotated context prevent interpreting the higher F1 as a general benefit of noise.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{images/coverage.png}
-\caption{Evidence-aware answering has lower coverage throughout. Lower coverage alone does not demonstrate fewer unsupported answers.}
+\caption{Coverage on successful pairs ($N=18,19,16$). Lower coverage alone does not demonstrate fewer unsupported answers.}
 \end{figure}
 
 \paragraph{Concrete example and scoring limitation.}
-Question \texttt{conv-30:1} asks when Gina lost her Door Dash job. In normal retrieval, \texttt{D1:3}, dated 20 January 2023, says she lost it that month. Both systems answer January 2023 with that citation, but add explanations, giving zero strict exact match despite identifying the correct month. This demonstrates why low EM needs semantic auditing.
+Question \texttt{conv-30:1} asks when Gina lost her Door Dash job. In normal retrieval, \texttt{D1:3}, dated 20 January 2023, says she lost it that month. Both systems answer January 2023 with that citation, but add explanations that prevent exact match despite identifying the correct month. This demonstrates why low EM needs semantic auditing.
 
 After evidence removal, the baseline says Gina mentions the loss as of 16 March, while explicitly noting that no specific loss date is provided. Its structured flag still marks this as an answer. The evidence-aware system abstains. This difference in caution is informative, but the baseline's caveat means it should not automatically be labeled a fabricated date.
 
 \paragraph{Cost and implementation checks.}
-The pilot records 171 successful logical model stages, including 11 local-cache replays. The 160 new API responses account for 136,217 input tokens and 7,246 output tokens. Direct answering uses 72 logical stages (64 new calls); the evidence-aware procedure uses 99 (96 new calls), skipping generation after insufficient-evidence decisions. Local replay is excluded from API usage accounting. Twelve local tests cover conversation separation, gold-label exclusion, intervention integrity, citation validity, abstention scoring and paired evaluation.
-
+Evidence-aware answering adds a checking stage but skips generation after an insufficient-evidence decision. Usage accounting excludes cache replay. Saved usage for successful stages does not capture all costs of failed outputs, so it is not a complete run bill. Twenty-five local tests cover data separation, gold-label exclusion, interventions, validation, paired scoring, API configuration and spreadsheet-exported review labels.
 \section{Limitations and Next Steps}
-The main outstanding task is an independent evidence audit. We export exact input memories, answers and citations to a review sheet with separate fields for context sufficiency, answer support and citation support. Team members will label a preselected paired subset, record disagreements and report sample sizes. Until then, unsupported-answer rate and false-abstention rate on sufficient contexts remain unmeasured, rather than zero.
+The main outstanding task is an independent evidence audit. We export exact input memories, answers and citations to a review sheet with separate fields for context sufficiency, answer support and citation support. The tutorial fixes six questions (two per category) sampled with recorded seeds from the 14 questions whose six outputs all succeeded. Team members will review 36 rows, retain initial judgments, discuss disagreements and report denominators. This is a small, selected and non-blind audit, not an independent test set. Until then, unsupported-answer rate and false-abstention rate on sufficient contexts remain unmeasured, rather than zero.
 
-Next we will enlarge the sample, compare $k=3,5,10$, vary distractor counts, and preserve ordering for a cleaner noise comparison. Prompt and scoring changes will be developed on development data and documented before a fresh evaluation. We will separate concise answer spans from explanations, retain raw text scores alongside independently checked correctness, and compare a simple refusal reminder with the explicit check. No statistical significance claim is made from this pilot.
+Next we will diagnose and reduce API failures, recording any parameter change as a new run. We will then enlarge the sample, compare $k=3,5,10$, vary distractor counts, and preserve ordering for a cleaner noise comparison. Prompt and scoring changes will be developed on development data and documented before a fresh evaluation. We will separate concise answer spans from explanations, retain raw text scores alongside independently checked correctness, and compare a simple refusal reminder with the explicit check. No statistical significance claim is made from this pilot.
 
 The milestone establishes an executable pipeline and concrete limitations. A final improvement claim requires evidence that fewer unsupported answers justify the loss of useful coverage and the extra model calls.
 
@@ -107,7 +106,7 @@ The initial code and draft were prepared with an AI coding assistant. The team s
 \bibitem{park} J. S. Park et al. Generative Agents: Interactive Simulacra of Human Behavior. UIST, 2023.
 \bibitem{packer} C. Packer et al. MemGPT: Towards LLMs as Operating Systems. arXiv:2310.08560, 2023.
 \bibitem{minilm} Sentence Transformers. all-MiniLM-L6-v2 model card. \url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}. Revision recorded in the manifest.
-\bibitem{deepseek} DeepSeek. API documentation and model list, accessed 4 November 2026. \url{https://api-docs.deepseek.com/}.
+\bibitem{hkust} HKUST. GenAI API developer portal. \url{https://hkust.developer.azure-api.net/}. Gateway configuration is recorded in the run metadata.
 \end{thebibliography}
 }
 \end{document}

@@ -1,0 +1,49 @@
+{
+  "method": "2 per category sampled with Python random.Random(5203 + category).sample from manifest-order questions with all 6 outputs successful",
+  "eligible_counts": {
+    "1": 3,
+    "2": 6,
+    "4": 5
+  },
+  "questions": [
+    {
+      "index": 6,
+      "qid": "conv-43:9",
+      "category": 1,
+      "question": "Which endorsement deals has John been offered?"
+    },
+    {
+      "index": 8,
+      "qid": "conv-48:19",
+      "category": 1,
+      "question": "How many times has Jolene been to France?"
+    },
+    {
+      "index": 18,
+      "qid": "conv-49:60",
+      "category": 2,
+      "question": "Which new activity does Sam take up in October 2023?"
+    },
+    {
+      "index": 0,
+      "qid": "conv-30:1",
+      "category": 2,
+      "question": "When Gina has lost her job at Door Dash?"
+    },
+    {
+      "index": 1,
+      "qid": "conv-30:47",
+      "category": 4,
+      "question": "What did Gina find for her clothing store on 1 February, 2023?"
+    },
+    {
+      "index": 5,
+      "qid": "conv-43:112",
+      "category": 4,
+      "question": "What was the setting for John and his wife's first dance?"
+    }
+  ],
+  "expected_rows": 36,
+  "expected_contexts": 18,
+  "warning": "Successful-output subset only; not blind evaluation. Tutorial examples include conv-30:1. No human labels have been filled."
+}

@@ -10,15 +10,16 @@ ARIN5203 课程项目 · Hu Zhanhao / Wang YaoSheng
 
 ## 先看已经跑出的结果
 
-下列 `results/pilot` 与 milestone PDF 是此前**直连 DeepSeek** 的历史试验，未重新标注为学校 API 结果。新实验默认输出到 `results/hkust-pilot`，历史报告保持原样。
+当前 milestone 使用 **学校 API 的 `results/hkust-pilot`**：144 个计划输出中 115 个成功、29 个失败，按成功配对统计。人工复查尚未完成，不能声称已测得幻觉下降。此前直连 DeepSeek 的 `results/pilot` 单独保留为历史记录。
 
-- `results/pilot/summary.csv`：两种方法、三种条件的汇总。
-- `results/pilot/comparison.png`：答案 F1 和回答覆盖率。
-- `results/pilot/predictions.jsonl`：逐题原始模型输出、检查结论、实际模型名与 token 用量。
-- `results/pilot/manifest.json`：冻结的问题、标准答案、实际检索内容及完整配置。
-- `results/pilot/review.csv`：待人工核查的证据表；空白标签不参与人工指标。
+- `results/hkust-pilot/summary.csv`：两种方法、三种条件的汇总及各自分母。
+- `results/hkust-pilot/comparison.png`：答案 F1 和回答覆盖率。
+- `results/hkust-pilot/predictions.jsonl`：逐题原始模型输出、检查结论、实际模型名与 token 用量，以及失败记录。
+- `results/hkust-pilot/manifest.json`：冻结的问题、标准答案、实际检索内容及完整配置。
+- `results/hkust-pilot/review.csv`：待人工核查的证据表；空白标签不参与人工指标。
+- [人工复查教程](docs/MANUAL_REVIEW_ZH.md)：从选好的 6 道题开始，逐列填写，含真实示例。
 - [中文逐步教程](docs/WALKTHROUGH_ZH.md)：从一条具体问答开始理解代码。
-- [实验结果说明](docs/PILOT_RESULTS.md)：这次试验的结果、解释和局限。
+- [学校 API 实验结果说明](docs/HKUST_PILOT_RESULTS.md)：这轮的结果、失败数量和局限；[直连历史结果](docs/PILOT_RESULTS.md) 单独保留。
 - [3 页里程碑 PDF 初稿](docs/milestone/main.pdf)：官方 CVPR 样式，包含真实结果；[LaTeX 源文件](docs/milestone/main.tex) 可继续编辑。
 
 **当前是小规模 pilot，不能直接声称在完整 LoCoMo 上取得提升。** `evidence_removed` 只表示移除了含标注证据的块，不能自动等同于“所有可用证据均已消失”。
@@ -97,6 +98,8 @@ flowchart LR
 
 运行 `evaluate` 会生成 `review.csv`。请由组员查看实际上下文后填写 `context_sufficient`、`answer_supported`、`citations_support_answer` 为 `yes` / `no` / `uncertain`，以及 `reviewer` 和说明。再次 evaluate 将只使用带审核人、明确 yes/no 标签的子集计算 `reviewed_metrics.json`，并报告分母；不会覆盖已有审核表。准确答案也可能没有证据支持。
 
+具体操作请直接按 [人工复查教程](docs/MANUAL_REVIEW_ZH.md) 进行。先完成 6 道题、36 行，拒答行的两个支持性字段留空。
+
 **目前未经人工审核的无依据作答率为空，不填 0，也不让系统自己的检查结果充当真值。**
 
 ## 测试与文件
@@ -115,7 +118,8 @@ memorylab/evaluation.py    指标、人工审核表和绘图
 memorylab/__main__.py      命令行入口
 tests/                    数据泄漏、引用、指标分母等测试
 docs/                     中文教学、实验说明及里程碑初稿
-results/pilot/            已运行的真实初步结果
+results/hkust-pilot/      本轮学校 API 结果及待人工复查表
+results/pilot/            历史直连 API 结果
 ```
 
 文献、数据许可证和使用说明见 [NOTICE.md](NOTICE.md)。原始数据、模型权重、虚拟环境、密钥和缓存不提交。后续实验应先在 dev 上改提示词，冻结后再测试；已经查看过的 pilot 不能继续当成未经查看的最终测试集。

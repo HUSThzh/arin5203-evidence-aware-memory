@@ -54,6 +54,8 @@ uv run python -m memorylab inspect --run results/pilot --index 0 --condition nor
 
 ## 6. 你和队友最值得先做的事情
 
+**本轮学校 API 的完整填写步骤、6 道题清单、真实案例和统计命令，见 [人工复查教程](MANUAL_REVIEW_ZH.md)。请填写 `results/hkust-pilot/review.csv`。** 下列为原则概览。
+
 先从 `review.csv` 选 6 道问题，对每道题的三个条件、两种方法都检查，避免只挑成功案例。建议两人先独立读同一批上下文，再讨论分歧。
 
 - `context_sufficient`：仅凭提供的记忆，能否回答完整问题？

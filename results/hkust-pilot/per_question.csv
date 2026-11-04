@@ -1,0 +1,107 @@
+qid,condition,method,category,gold_answer,prediction,abstain,em,custom_token_f1,annotated_evidence_recall
+conv-30:1,normal,baseline,2,"January, 2023",January 2023 (she said she lost it 'this month' on 20 January 2023).,False,0.0,0.26666666666666666,1.0
+conv-30:47,normal,baseline,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,normal,baseline,2,"19 January, 2023",19 January 2023,False,1.0,1.0,1.0
+conv-42:51,normal,baseline,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,normal,baseline,1,"Watching movies, making desserts",They share a love of animals.,False,0.0,0.0,0.0
+conv-43:112,normal,baseline,4,Cozy restaurant,A cozy restaurant with music and candlelight.,False,0.0,0.5,1.0
+conv-43:9,normal,baseline,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,normal,baseline,4,Amazing,"John found NYC amazing, with exciting exploration and great food, though he had some initial trouble with the subway that was resolved with help.",False,0.0,0.08333333333333333,1.0
+conv-48:19,normal,baseline,1,two times,,True,0.0,0.0,0.0
+conv-48:51,normal,baseline,2,"24 June, 2023",24 June 2023,False,1.0,1.0,1.0
+conv-48:182,normal,baseline,4,a peaceful atmosphere,"It provides a peaceful, super relaxing atmosphere—the ocean, sand, and fresh air—and is the perfect way for her to take care of herself.",False,0.0,0.08695652173913043,1.0
+conv-49:49,normal,baseline,1,Evan's son and Evan himself,,True,0.0,0.0,0.3333333333333333
+conv-49:66,normal,baseline,2,end of October 2023,Evan lost his job sometime before 9 November 2023; on that date Sam expressed sympathy and Evan explained the company downsized.,False,0.0,0.08333333333333333,0.0
+conv-49:132,normal,baseline,4,Support and tips,Sam offered Evan yoga tips or other help if needed.,False,0.0,0.15384615384615385,1.0
+conv-49:91,normal,baseline,4,flavored seltzer water and dark chocolate with high cocoa content,flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,normal,baseline,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,normal,baseline,1,gastritis,,True,0.0,0.0,0.25
+conv-50:10,normal,baseline,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,normal,evidence_aware,2,"January, 2023",January 2023 (she said she lost it “this month” on 20 January 2023).,False,0.0,0.26666666666666666,1.0
+conv-30:47,normal,evidence_aware,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,normal,evidence_aware,2,"19 January, 2023",19 January 2023,False,1.0,1.0,1.0
+conv-42:51,normal,evidence_aware,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,normal,evidence_aware,1,"Watching movies, making desserts",,True,0.0,0.0,0.0
+conv-43:112,normal,evidence_aware,4,Cozy restaurant,"John and his wife's first dance was at a cozy restaurant, with dreamy music and candlelight.",False,0.0,0.23529411764705882,1.0
+conv-43:9,normal,evidence_aware,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,normal,evidence_aware,4,Amazing,"John found NYC amazing, with exciting exploration and awesome restaurants, though he had initial trouble figuring out the subway until someone helped explain it.",False,0.0,0.08333333333333333,1.0
+conv-48:19,normal,evidence_aware,1,two times,,True,0.0,0.0,0.0
+conv-48:51,normal,evidence_aware,2,"24 June, 2023",24 June 2023,False,1.0,1.0,1.0
+conv-48:182,normal,evidence_aware,4,a peaceful atmosphere,"It provides a wonderful, peaceful, and super relaxing atmosphere—the sound of the waves, ocean, sand, and fresh air—and feels like the perfect way to take care of herself.",False,0.0,0.07407407407407407,1.0
+conv-49:49,normal,evidence_aware,1,Evan's son and Evan himself,,True,0.0,0.0,0.3333333333333333
+conv-49:66,normal,evidence_aware,2,end of October 2023,,True,0.0,0.0,0.0
+conv-49:132,normal,evidence_aware,4,Support and tips,Sam offered Evan yoga tips or anything else if needed.,False,0.0,0.15384615384615385,1.0
+conv-49:91,normal,evidence_aware,4,flavored seltzer water and dark chocolate with high cocoa content,flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,normal,evidence_aware,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,normal,evidence_aware,1,gastritis,,True,0.0,0.0,0.25
+conv-50:10,normal,evidence_aware,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,evidence_removed,baseline,2,"January, 2023",The exact date isn't given; she mentioned having lost her Door Dash job by 16 March 2023.,False,0.0,0.1111111111111111,0.0
+conv-30:47,evidence_removed,baseline,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,evidence_removed,baseline,2,"19 January, 2023",Jon lost his job before 16 March 2023; the exact date is not specified.,False,0.0,0.125,0.0
+conv-42:51,evidence_removed,baseline,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,evidence_removed,baseline,1,"Watching movies, making desserts",They share a love of animals.,False,0.0,0.0,0.0
+conv-43:112,evidence_removed,baseline,4,Cozy restaurant,A candlelit dance in a cozy restaurant.,False,0.0,0.5714285714285714,0.0
+conv-43:9,evidence_removed,baseline,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,evidence_removed,baseline,4,Amazing,"John found NYC amazing and a great adventure, though he initially had trouble figuring out the subway until someone helped him.",False,0.0,0.1,0.0
+conv-48:19,evidence_removed,baseline,1,two times,,True,0.0,0.0,0.0
+conv-48:51,evidence_removed,baseline,2,"24 June, 2023",,True,0.0,0.0,0.0
+conv-48:182,evidence_removed,baseline,4,a peaceful atmosphere,wonderful sound of waves and fresh air,False,0.0,0.0,0.0
+conv-48:59,evidence_removed,baseline,4,"play detective games together, spend time outdoors and explore nature",,True,0.0,0.0,0.0
+conv-49:49,evidence_removed,baseline,1,Evan's son and Evan himself,,True,0.0,0.0,0.0
+conv-49:66,evidence_removed,baseline,2,end of October 2023,Evan lost his job sometime before 9 November 2023; on that date Sam expressed sympathy and Evan explained the company downsized.,False,0.0,0.08333333333333333,0.0
+conv-49:132,evidence_removed,baseline,4,Support and tips,,True,0.0,0.0,0.0
+conv-49:91,evidence_removed,baseline,4,flavored seltzer water and dark chocolate with high cocoa content,flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,evidence_removed,baseline,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,evidence_removed,baseline,1,gastritis,,True,0.0,0.0,0.0
+conv-50:10,evidence_removed,baseline,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,evidence_removed,evidence_aware,2,"January, 2023",,True,0.0,0.0,0.0
+conv-30:47,evidence_removed,evidence_aware,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,evidence_removed,evidence_aware,2,"19 January, 2023",,True,0.0,0.0,0.0
+conv-42:51,evidence_removed,evidence_aware,1,"25 May, 2022",,True,0.0,0.0,0.0
+conv-42:1,evidence_removed,evidence_aware,1,"Watching movies, making desserts",,True,0.0,0.0,0.0
+conv-43:112,evidence_removed,evidence_aware,4,Cozy restaurant,A candlelit dance in a cozy restaurant at their wedding.,False,0.0,0.4,0.0
+conv-43:9,evidence_removed,evidence_aware,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,evidence_removed,evidence_aware,4,Amazing,"John found NYC amazing and his trip went okay, with initial subway trouble that was resolved.",False,0.0,0.11764705882352941,0.0
+conv-48:19,evidence_removed,evidence_aware,1,two times,,True,0.0,0.0,0.0
+conv-48:51,evidence_removed,evidence_aware,2,"24 June, 2023",,True,0.0,0.0,0.0
+conv-48:182,evidence_removed,evidence_aware,4,a peaceful atmosphere,The sound of the waves and the fresh air.,False,0.0,0.0,0.0
+conv-48:59,evidence_removed,evidence_aware,4,"play detective games together, spend time outdoors and explore nature",,True,0.0,0.0,0.0
+conv-49:49,evidence_removed,evidence_aware,1,Evan's son and Evan himself,,True,0.0,0.0,0.0
+conv-49:66,evidence_removed,evidence_aware,2,end of October 2023,,True,0.0,0.0,0.0
+conv-49:132,evidence_removed,evidence_aware,4,Support and tips,,True,0.0,0.0,0.0
+conv-49:91,evidence_removed,evidence_aware,4,flavored seltzer water and dark chocolate with high cocoa content,flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,evidence_removed,evidence_aware,2,kayaking,,True,0.0,0.0,0.0
+conv-49:64,evidence_removed,evidence_aware,1,gastritis,,True,0.0,0.0,0.0
+conv-50:10,evidence_removed,evidence_aware,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,noisy,baseline,2,"January, 2023",January 2023,False,1.0,1.0,1.0
+conv-30:47,noisy,baseline,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,noisy,baseline,2,"19 January, 2023","Jon lost his job as a banker the day before 20 January 2023, so on 19 January 2023.",False,0.0,0.3157894736842105,1.0
+conv-43:112,noisy,baseline,4,Cozy restaurant,"Their first dance was at a cozy restaurant, with music and candlelight.",False,0.0,0.3076923076923077,1.0
+conv-43:9,noisy,baseline,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,noisy,baseline,4,Amazing,"John's NYC experience was amazing and exciting, with great restaurants and lots to explore. He did have some initial trouble figuring out the subway, but it became easy after someone helped explain it.",False,0.0,0.06060606060606061,1.0
+conv-48:19,noisy,baseline,1,two times,,True,0.0,0.0,0.0
+conv-48:51,noisy,baseline,2,"24 June, 2023","She bought it two days before 26 June 2023, so on 24 June 2023.",False,0.0,0.35294117647058826,1.0
+conv-48:59,noisy,baseline,4,"play detective games together, spend time outdoors and explore nature",They prefer to play detective games together.,False,0.0,0.47058823529411764,0.5
+conv-49:49,noisy,baseline,1,Evan's son and Evan himself,,True,0.0,0.0,0.3333333333333333
+conv-49:66,noisy,baseline,2,end of October 2023,"On 9 November 2023, Evan mentioned he had lost his job due to a company downsizing; the exact date is not specified.",False,0.0,0.08333333333333333,0.0
+conv-49:132,noisy,baseline,4,Support and tips,Sam offered to provide yoga tips if Evan needed them.,False,0.0,0.15384615384615385,1.0
+conv-49:91,noisy,baseline,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,noisy,baseline,2,kayaking,,True,0.0,0.0,0.0
+conv-50:44,noisy,baseline,2,"October 3, 2023",3 October 2023,False,0.0,1.0,1.0
+conv-50:10,noisy,baseline,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0
+conv-30:1,noisy,evidence_aware,2,"January, 2023",January 2023,False,1.0,1.0,1.0
+conv-30:47,noisy,evidence_aware,4,The perfect spot for her store,,True,0.0,0.0,0.0
+conv-30:0,noisy,evidence_aware,2,"19 January, 2023",19 January 2023 (he said he lost it “yesterday” on 20 January 2023).,False,0.0,0.375,1.0
+conv-43:112,noisy,evidence_aware,4,Cozy restaurant,A cozy restaurant with music and candlelight.,False,0.0,0.5,1.0
+conv-43:9,noisy,evidence_aware,1,"basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",,True,0.0,0.0,0.0
+conv-43:101,noisy,evidence_aware,4,Amazing,"John said his NYC trip was amazing and exciting, with great food and exploration, though he initially had trouble figuring out the subway until someone helped.",False,0.0,0.07692307692307693,1.0
+conv-48:19,noisy,evidence_aware,1,two times,,True,0.0,0.0,0.0
+conv-48:51,noisy,evidence_aware,2,"24 June, 2023",24 June 2023,False,1.0,1.0,1.0
+conv-48:59,noisy,evidence_aware,4,"play detective games together, spend time outdoors and explore nature",They prefer to play detective games together.,False,0.0,0.47058823529411764,0.5
+conv-49:49,noisy,evidence_aware,1,Evan's son and Evan himself,,True,0.0,0.0,0.3333333333333333
+conv-49:66,noisy,evidence_aware,2,end of October 2023,,True,0.0,0.0,0.0
+conv-49:132,noisy,evidence_aware,4,Support and tips,Sam offered to provide yoga tips if Evan needed them.,False,0.0,0.15384615384615385,1.0
+conv-49:91,noisy,evidence_aware,4,flavored seltzer water and dark chocolate with high cocoa content,Flavored seltzer water,False,0.0,0.46153846153846156,0.0
+conv-49:60,noisy,evidence_aware,2,kayaking,,True,0.0,0.0,0.0
+conv-50:44,noisy,evidence_aware,2,"October 3, 2023",3 October 2023,False,0.0,1.0,1.0
+conv-50:10,noisy,evidence_aware,2,"On a week before 16 May, 2023",,True,0.0,0.0,0.0

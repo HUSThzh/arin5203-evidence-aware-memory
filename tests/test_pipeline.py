@@ -143,6 +143,27 @@ class PipelineTests(unittest.TestCase):
             self.assertEqual(metrics["n_insufficient_reviewed"], 1)
             self.assertEqual(metrics["unsupported_on_insufficient"], 1)
 
+    def test_spreadsheet_export_preserves_reviewed_metrics(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "review.csv"
+            rows = [dict(condition="normal", method="baseline", reviewer="A", context_sufficient=" NO ",
+                         abstain="FALSE", answer_supported=" No ", citations_support_answer="NO"),
+                    dict(condition="normal", method="baseline", reviewer="A", context_sufficient="YES",
+                         abstain="TRUE", answer_supported="", citations_support_answer=""),
+                    dict(condition="normal", method="baseline", reviewer="A", context_sufficient="UNCERTAIN",
+                         abstain="FALSE", answer_supported="uncertain", citations_support_answer="uncertain")]
+            with path.open("w", encoding="utf-8-sig", newline="") as handle:
+                writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+                writer.writeheader()
+                writer.writerows(rows)
+            metrics = reviewed_metrics(path)["rows"][0]
+            self.assertEqual(metrics["n_insufficient_reviewed"], 1)
+            self.assertEqual(metrics["n_sufficient_reviewed"], 1)
+            self.assertEqual(metrics["unsupported_on_insufficient"], 1)
+            self.assertEqual(metrics["false_abstention_on_sufficient"], 1)
+            self.assertEqual(metrics["n_cited_reviewed"], 1)
+            self.assertEqual(metrics["citation_support_rate"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,341 @@
+{
+  "aggregation": "paired successful outputs only; abstentions score zero on answerable QA",
+  "f1_definition": "custom normalized token F1 without stemming; NOT the official LoCoMo scorer",
+  "limitations": [
+    "Small balanced subset, not the full benchmark",
+    "Evidence IDs are not exhaustive semantic sufficiency labels",
+    "No human-reviewed hallucination rate until review.csv is completed",
+    "Token totals exclude local cache replay; include recorded successful stages and their retry responses, not unrecoverable network failures",
+    "Latency averages include only outputs whose stages were all uncached; report n_uncached_outputs"
+  ],
+  "model_responses": [
+    "deepseek/deepseek-v4-flash"
+  ],
+  "errors": [
+    {
+      "qid": "conv-42:51",
+      "condition": "noisy",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-42:1",
+      "condition": "noisy",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-42:1",
+      "condition": "noisy",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-48:157",
+      "condition": "normal",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "qid": "conv-48:157",
+      "condition": "evidence_removed",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "qid": "conv-48:157",
+      "condition": "noisy",
+      "method": "baseline",
+      "status": "error",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "qid": "conv-48:82",
+      "condition": "normal",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-48:82",
+      "condition": "evidence_removed",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-48:82",
+      "condition": "noisy",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-48:182",
+      "condition": "noisy",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-48:59",
+      "condition": "normal",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-49:64",
+      "condition": "noisy",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-49:64",
+      "condition": "noisy",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:58",
+      "condition": "normal",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:58",
+      "condition": "normal",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:58",
+      "condition": "evidence_removed",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:58",
+      "condition": "evidence_removed",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:58",
+      "condition": "noisy",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:58",
+      "condition": "noisy",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:27",
+      "condition": "normal",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:27",
+      "condition": "normal",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:27",
+      "condition": "evidence_removed",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:27",
+      "condition": "evidence_removed",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:27",
+      "condition": "noisy",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:27",
+      "condition": "noisy",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:44",
+      "condition": "normal",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:44",
+      "condition": "normal",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:44",
+      "condition": "evidence_removed",
+      "method": "baseline",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    },
+    {
+      "qid": "conv-50:44",
+      "condition": "evidence_removed",
+      "method": "evidence_aware",
+      "status": "error",
+      "error": "Model call failed after 3 attempts (network/JSON/schema). No result scored."
+    }
+  ],
+  "rows": [
+    {
+      "condition": "normal",
+      "method": "baseline",
+      "n_paired": 18,
+      "n_expected": 24,
+      "em_all": 0.1111111111111111,
+      "custom_token_f1_all": 0.2019819150253933,
+      "coverage": 0.5555555555555556,
+      "abstention_rate": 0.4444444444444444,
+      "em_answered": 0.2,
+      "annotated_evidence_recall": 0.4212962962962963,
+      "all_annotated_evidence_present": 0.3888888888888889,
+      "successful_stage_calls": 18,
+      "cached_stage_calls": 0,
+      "api_responses_this_run": 19,
+      "prompt_tokens": 12785,
+      "completion_tokens": 5049,
+      "n_uncached_outputs": 18,
+      "mean_uncached_generation_seconds": 6.659225668888969
+    },
+    {
+      "condition": "normal",
+      "method": "evidence_aware",
+      "n_paired": 18,
+      "n_expected": 24,
+      "em_all": 0.1111111111111111,
+      "custom_token_f1_all": 0.18193071150587492,
+      "coverage": 0.4444444444444444,
+      "abstention_rate": 0.5555555555555556,
+      "em_answered": 0.25,
+      "annotated_evidence_recall": 0.4212962962962963,
+      "all_annotated_evidence_present": 0.3888888888888889,
+      "successful_stage_calls": 26,
+      "cached_stage_calls": 0,
+      "api_responses_this_run": 29,
+      "prompt_tokens": 20694,
+      "completion_tokens": 8313,
+      "n_uncached_outputs": 18,
+      "mean_uncached_generation_seconds": 9.87412322677791
+    },
+    {
+      "condition": "evidence_removed",
+      "method": "baseline",
+      "n_paired": 19,
+      "n_expected": 24,
+      "em_all": 0.0,
+      "custom_token_f1_all": 0.07644270933744618,
+      "coverage": 0.42105263157894735,
+      "abstention_rate": 0.5789473684210527,
+      "em_answered": 0.0,
+      "annotated_evidence_recall": 0.0,
+      "all_annotated_evidence_present": 0.0,
+      "successful_stage_calls": 19,
+      "cached_stage_calls": 7,
+      "api_responses_this_run": 12,
+      "prompt_tokens": 8342,
+      "completion_tokens": 3526,
+      "n_uncached_outputs": 12,
+      "mean_uncached_generation_seconds": 5.022581375250108
+    },
+    {
+      "condition": "evidence_removed",
+      "method": "evidence_aware",
+      "n_paired": 19,
+      "n_expected": 24,
+      "em_all": 0.0,
+      "custom_token_f1_all": 0.05153608001905216,
+      "coverage": 0.21052631578947367,
+      "abstention_rate": 0.7894736842105263,
+      "em_answered": 0.0,
+      "annotated_evidence_recall": 0.0,
+      "all_annotated_evidence_present": 0.0,
+      "successful_stage_calls": 23,
+      "cached_stage_calls": 3,
+      "api_responses_this_run": 21,
+      "prompt_tokens": 15108,
+      "completion_tokens": 6517,
+      "n_uncached_outputs": 17,
+      "mean_uncached_generation_seconds": 6.944941475588166
+    },
+    {
+      "condition": "noisy",
+      "method": "baseline",
+      "n_paired": 16,
+      "n_expected": 24,
+      "em_all": 0.0625,
+      "custom_token_f1_all": 0.2628959501540771,
+      "coverage": 0.625,
+      "abstention_rate": 0.375,
+      "em_answered": 0.1,
+      "annotated_evidence_recall": 0.4895833333333333,
+      "all_annotated_evidence_present": 0.4375,
+      "successful_stage_calls": 16,
+      "cached_stage_calls": 0,
+      "api_responses_this_run": 16,
+      "prompt_tokens": 17971,
+      "completion_tokens": 2764,
+      "n_uncached_outputs": 16,
+      "mean_uncached_generation_seconds": 5.05732737750003
+    },
+    {
+      "condition": "noisy",
+      "method": "evidence_aware",
+      "n_paired": 16,
+      "n_expected": 24,
+      "em_all": 0.125,
+      "custom_token_f1_all": 0.31486849547511314,
+      "coverage": 0.5625,
+      "abstention_rate": 0.4375,
+      "em_answered": 0.2222222222222222,
+      "annotated_evidence_recall": 0.4895833333333333,
+      "all_annotated_evidence_present": 0.4375,
+      "successful_stage_calls": 25,
+      "cached_stage_calls": 0,
+      "api_responses_this_run": 28,
+      "prompt_tokens": 32171,
+      "completion_tokens": 8610,
+      "n_uncached_outputs": 16,
+      "mean_uncached_generation_seconds": 23.41441865374992
+    }
+  ]
+}

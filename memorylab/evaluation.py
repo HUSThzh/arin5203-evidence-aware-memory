@@ -105,8 +105,13 @@ def reviewed_metrics(path):
     result = []
     if not Path(path).exists():
         return {"status": "awaiting_review", "rows": []}
-    with Path(path).open() as handle:
+    # Spreadsheet editors may add a UTF-8 BOM and capitalize booleans/labels.
+    with Path(path).open(encoding="utf-8-sig", newline="") as handle:
         review = list(csv.DictReader(handle))
+    for row in review:
+        for field in ("context_sufficient", "answer_supported", "citations_support_answer"):
+            row[field] = row[field].strip().lower()
+        row["abstain"] = row["abstain"].strip().capitalize()
     for condition, method in sorted({(r["condition"], r["method"]) for r in review}):
         group = [r for r in review if r["condition"] == condition and r["method"] == method and r["reviewer"].strip()]
         insufficient = [r for r in group if r["context_sufficient"] == "no" and
