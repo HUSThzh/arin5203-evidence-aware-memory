@@ -6,7 +6,11 @@ ARIN5203 课程项目 · Hu Zhanhao / Wang YaoSheng
 
 这是一版可以真实运行的实验实现，使用 LoCoMo、固定 MiniLM 语义检索和 DeepSeek Flash。没有训练新模型，没有用模拟输出充当实验结果。
 
+**当前默认通过 HKUST 学校 API 调用 `deepseek/deepseek-v4-flash`。** 密钥在运行时从仓库外的 `../5203_api_key` 读取，默认选 Primary key；不需要将 key 复制到代码或 `.env`。学校接入与验证说明见 [HKUST_API.md](docs/HKUST_API.md)。
+
 ## 先看已经跑出的结果
+
+下列 `results/pilot` 与 milestone PDF 是此前**直连 DeepSeek** 的历史试验，未重新标注为学校 API 结果。新实验默认输出到 `results/hkust-pilot`，历史报告保持原样。
 
 - `results/pilot/summary.csv`：两种方法、三种条件的汇总。
 - `results/pilot/comparison.png`：答案 F1 和回答覆盖率。
@@ -28,9 +32,9 @@ uv sync --locked
 cp .env.example .env
 ```
 
-用编辑器打开 `.env`，填入自己的 `DEEPSEEK_API_KEY`。不要把密钥写进代码、截图或提交 Git。已有环境变量时无需建立 `.env`。
+`.env` 只配置服务商、模型和密钥文件路径。当前目录结构下默认路径即可；队友应使用自己申请的学校 key 文件。文件支持单行 key，或门户导出的 `Primary key` / `Secondary key` 标题与 key 分行的格式。可用 `HKUST_API_KEY_SLOT=secondary` 选择备用 key，程序不会擅自轮换两组 key。
 
-默认模型为 `deepseek-flash`。2026-11-04 查询官方接口时，其实际服务是 **DeepSeek V4.1 Flash**。旧 `deepseek-v4-flash` 已退役并被路由到新模型，不能把本实验写成旧版 V4 的固定快照。结果会保存接口实际返回的模型标识。
+学校 API 的模型 ID 为 `deepseek/deepseek-v4-flash`，认证使用 `api-key` 请求头。它与历史直连 API 的 `deepseek-flash` 不保证是同一模型版本；实验会保存服务商、请求参数和实际返回的模型标识，不保存密钥或其本地路径。
 
 ## 完整复现顺序
 
@@ -41,17 +45,17 @@ uv run python -m memorylab download
 # 2. 本地语义检索，准备 24 道题及三种条件；首次会下载 MiniLM
 uv run python -m memorylab prepare --split eval --limit 24 --out data/processed/pilot.json
 
-# 3. 真正调用 DeepSeek，产生 API 用量；新实验请使用新的输出目录
-uv run python -m memorylab run --manifest data/processed/pilot.json --out results/my-pilot
+# 3. 通过学校 API 调用 DeepSeek，使用学校额度
+uv run python -m memorylab run --provider hkust --manifest data/processed/pilot.json --out results/hkust-pilot
 
 # 4. 本地计算指标和绘图，不调用 API
-uv run python -m memorylab evaluate --run results/my-pilot
+uv run python -m memorylab evaluate --run results/hkust-pilot
 
 # 5. 查看一题从记忆到答案的完整过程，不调用 API
-uv run python -m memorylab inspect --run results/my-pilot --index 0 --condition normal
+uv run python -m memorylab inspect --run results/hkust-pilot --index 0 --condition normal
 ```
 
-只查看随仓库提供的结果无需 API key；`inspect` 和单元测试只用标准库。重新运行已完成的同名实验会跳过成功输出；更改模型、提示词或 manifest 时必须换目录。失败输出不会被当成拒答计分，可以重跑同一命令重试。请求级缓存位于 `.cache/llm/`，不会上传。
+只查看随仓库提供的历史结果无需 API key，使用 `inspect --run results/pilot`；`inspect` 和单元测试只用标准库。重新运行已完成的同名新实验会跳过成功输出；更改服务商、模型、提示词或 manifest 时必须换目录。失败输出不会被当成拒答计分，可以重跑同一命令重试。请求级缓存位于 `.cache/llm/`，按服务商、接口、模型及参数隔离，不会上传。旧版 run.json 的格式不会自动迁移；如需复跑历史直连服务，请使用 `--provider deepseek --out results/deepseek-repeat`。
 
 如需精确复用发布的检索结果，可直接对 `results/pilot/manifest.json` 执行 `run`，避免重新生成输入。模型服务的版本漂移仍可能导致结果不同。
 
@@ -105,7 +109,7 @@ uv run python -m unittest discover -s tests -v
 memorylab/data.py          数据、证据 ID 校验、开发/评估划分
 memorylab/retrieval.py     语义检索和固定条件
 memorylab/prompts.py       两种方法的提示词
-memorylab/llm.py           DeepSeek JSON API、重试、缓存、格式检查
+memorylab/llm.py           HKUST/DeepSeek API、本地密钥读取、重试和缓存
 memorylab/experiment.py    配对实验、断点续跑、逐题记录
 memorylab/evaluation.py    指标、人工审核表和绘图
 memorylab/__main__.py      命令行入口

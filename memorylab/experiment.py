@@ -7,7 +7,7 @@ from pathlib import Path
 
 from . import prompts
 from .data import digest, save_json
-from .llm import DeepSeek
+from .llm import ChatClient
 
 
 def run_one(client, question, condition, method):
@@ -42,16 +42,14 @@ def latest_records(path):
     return records
 
 
-def run(manifest, out_dir, model=None, workers=3, conditions=None):
+def run(manifest, out_dir, model=None, workers=3, conditions=None, provider=None):
     if workers < 1 or workers > 8:
         raise ValueError("workers must be between 1 and 8")
     conditions = conditions or ["normal", "evidence_removed", "noisy"]
-    client = DeepSeek(model=model)
+    client = ChatClient(model=model, provider=provider)
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    config = {"manifest_id": manifest["manifest_id"], "requested_model": client.model,
-              "base_url": client.base_url, "thinking": "disabled", "temperature": 0,
-              "max_tokens": 768, "conditions": conditions,
+    config = {"manifest_id": manifest["manifest_id"], **client.public_config(), "conditions": conditions,
               "prompt_sha256": digest([prompts.ANSWER, prompts.CHECK])}
     meta_path = out / "run.json"
     if meta_path.exists():

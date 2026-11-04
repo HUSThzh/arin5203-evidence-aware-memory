@@ -1,24 +1,72 @@
-"""Small DeepSeek JSON client. Keys stay in environment; requests/responses are cached."""
+"""HKUST/DeepSeek JSON client. Credentials are read locally and never serialized."""
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
+from urllib.parse import urlsplit
 from pathlib import Path
 
 from .data import digest, save_json
 
 
-def load_env(path=".env"):
-    if not Path(path).exists():
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+HKUST_BASE_URL = "https://hkust.azure-api.net/hkust-genai/v1"
+HKUST_MODEL = "deepseek/deepseek-v4-flash"
+ENV_NAMES = {"LLM_PROVIDER", "HKUST_API_KEY", "HKUST_API_KEY_FILE", "HKUST_API_KEY_SLOT",
+             "HKUST_BASE_URL", "HKUST_MODEL", "DEEPSEEK_API_KEY", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL"}
+
+
+def load_env(path=None):
+    path = Path(path) if path is not None else PROJECT_ROOT / ".env"
+    if not path.exists():
         return
-    for line in Path(path).read_text().splitlines():
+    for line in path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if not line or line.startswith("#") or "=" not in line:
             continue
         key, value = line.split("=", 1)
-        if key.strip() in {"DEEPSEEK_API_KEY", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL"}:
+        if key.strip() in ENV_NAMES:
             os.environ.setdefault(key.strip(), value.strip().strip("\"'"))
+
+
+def read_key_file(path, slot="primary"):
+    """Accept a raw key or the portal's Primary key / Secondary key text export."""
+    if slot not in {"primary", "secondary"}:
+        raise ValueError("HKUST_API_KEY_SLOT must be primary or secondary")
+    try:
+        lines = [line.strip() for line in Path(path).read_text(encoding="utf-8-sig").splitlines()
+                 if line.strip() and not line.strip().startswith("#")]
+    except (OSError, UnicodeError):
+        raise RuntimeError("Cannot read HKUST key file. Set HKUST_API_KEY_FILE to your local file.") from None
+    valid = lambda value: re.fullmatch(r"[A-Za-z0-9._-]{16,}", value) is not None
+    if len(lines) == 1 and valid(lines[0]):
+        if slot != "primary":
+            raise RuntimeError("A raw one-key file has no secondary slot")
+        return lines[0]
+    values, pending = {}, None
+    for line in lines:
+        label = re.fullmatch(r"(primary|secondary)\s+key\s*[:=]?\s*(.*)", line, flags=re.I)
+        if label:
+            if pending:
+                raise RuntimeError("Malformed HKUST key file: a labeled key is missing")
+            pending, inline = label.group(1).lower(), label.group(2)
+            if not inline:
+                continue
+            line = inline
+        if pending is None or not valid(line) or pending in values:
+            raise RuntimeError("Malformed HKUST key file. Use a raw key or Primary key / Secondary key labels.")
+        values[pending], pending = line, None
+    if pending or slot not in values:
+        raise RuntimeError("Requested key slot is missing from HKUST key file")
+    return values[slot]
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # Do not forward API-key headers to a redirected host.
+        return None
 
 
 def validate(obj, kind, allowed_ids):
@@ -47,34 +95,67 @@ def validate(obj, kind, allowed_ids):
     return obj
 
 
-class DeepSeek:
-    def __init__(self, model=None, base_url=None, cache_dir=".cache/llm"):
+class ChatClient:
+    def __init__(self, model=None, base_url=None, cache_dir=".cache/llm", provider=None, key_file=None):
         load_env()
-        self.key = os.environ.get("DEEPSEEK_API_KEY")
-        self.model = model or os.environ.get("DEEPSEEK_MODEL", "deepseek-flash")
-        self.base_url = (base_url or os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com")).rstrip("/")
+        self.provider = provider or os.environ.get("LLM_PROVIDER", "hkust")
+        if self.provider not in {"hkust", "deepseek"}:
+            raise ValueError("LLM_PROVIDER must be hkust or deepseek")
+        prefix = "HKUST" if self.provider == "hkust" else "DEEPSEEK"
+        self.model = model or os.environ.get(prefix + "_MODEL") or (HKUST_MODEL if self.provider == "hkust" else "deepseek-flash")
+        self.base_url = (base_url or os.environ.get(prefix + "_BASE_URL") or
+                         (HKUST_BASE_URL if self.provider == "hkust" else "https://api.deepseek.com")).rstrip("/")
+        parsed = urlsplit(self.base_url)
+        if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
+            raise ValueError("API base URL must be HTTPS without credentials, query or fragment")
+        candidate = Path(key_file or os.environ.get("HKUST_API_KEY_FILE") or "../5203_api_key").expanduser()
+        self.key_file = (candidate if candidate.is_absolute() else PROJECT_ROOT / candidate).resolve()
         self.cache_dir = Path(cache_dir)
         self.cache_dir.mkdir(parents=True, exist_ok=True)
+        self.opener = urllib.request.build_opener(NoRedirect())
+
+    def parameters(self):
+        params = {"temperature": 0, "max_tokens": 768, "response_format": {"type": "json_object"}}
+        if self.provider == "deepseek":
+            params["thinking"] = {"type": "disabled"}
+        # HKUST uses the documented compatible API, without DeepSeek-specific extras.
+        return params
+
+    def public_config(self):
+        # Neither credential values nor local credential paths belong in run metadata.
+        return {"provider": self.provider, "requested_model": self.model, "base_url": self.base_url,
+                "request_parameters": self.parameters()}
+
+    def _key(self):
+        if self.provider == "hkust":
+            return os.environ.get("HKUST_API_KEY") or read_key_file(
+                self.key_file, os.environ.get("HKUST_API_KEY_SLOT", "primary"))
+        key = os.environ.get("DEEPSEEK_API_KEY")
+        if not key:
+            raise RuntimeError("Set DEEPSEEK_API_KEY locally to use the direct DeepSeek provider")
+        return key
 
     def call(self, system, user, kind, allowed_ids):
         payload = {"model": self.model, "messages": [{"role": "system", "content": system},
-                   {"role": "user", "content": user}], "temperature": 0, "max_tokens": 768,
-                   "thinking": {"type": "disabled"}, "response_format": {"type": "json_object"}}
-        cache_file = self.cache_dir / (digest([self.base_url, payload]) + ".json")
+                   {"role": "user", "content": user}], **self.parameters()}
+        cache_file = self.cache_dir / (digest([self.provider, self.base_url, payload]) + ".json")
         if cache_file.exists():
             record = json.loads(cache_file.read_text())
             validate(record["output"], kind, allowed_ids)
             return {**record, "cache_hit": True}
-        if not self.key:
-            raise RuntimeError("Set DEEPSEEK_API_KEY in the environment or local .env; do not commit it.")
+        key = self._key()
+        headers = {"Content-Type": "application/json"}
+        if self.provider == "hkust":
+            headers["api-key"] = key
+        else:
+            headers["Authorization"] = "Bearer " + key
         started = time.monotonic()
         attempts = []
         for attempt in range(3):
             try:
                 request = urllib.request.Request(self.base_url + "/chat/completions",
-                    data=json.dumps(payload).encode(), headers={"Content-Type": "application/json",
-                    "Authorization": "Bearer " + self.key})
-                with urllib.request.urlopen(request, timeout=90) as response:
+                    data=json.dumps(payload).encode(), headers=headers)
+                with self.opener.open(request, timeout=90) as response:
                     raw = json.load(response)
                 attempts.append({"usage": raw.get("usage", {}), "model": raw.get("model")})
                 choice = raw["choices"][0]
@@ -89,7 +170,13 @@ class DeepSeek:
             except urllib.error.HTTPError as exc:
                 # Do not log response bodies or authorization headers.
                 if exc.code not in {429, 500, 502, 503, 504} or attempt == 2:
-                    raise RuntimeError(f"DeepSeek HTTP {exc.code}; inspect account/model configuration") from None
+                    raise RuntimeError(f"{self.provider} HTTP {exc.code}; inspect account/model configuration") from None
+                try:
+                    delay = min(60, max(2 ** attempt, float(exc.headers.get("Retry-After", 0))))
+                except (ValueError, TypeError, AttributeError):
+                    delay = 2 ** attempt
+                time.sleep(delay)
+                continue
             except (ValueError, KeyError, IndexError, urllib.error.URLError, TimeoutError):
                 if attempt == 2:
                     raise RuntimeError("Model call failed after 3 attempts (network/JSON/schema). No result scored.") from None

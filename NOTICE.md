@@ -5,6 +5,7 @@
 - Embeddings: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 , revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`; model card lists Apache-2.0.
 - Sentence Transformers: https://sbert.net/ . Used for local normalized embeddings and cosine retrieval.
 - DeepSeek API: https://api-docs.deepseek.com/ and https://api-docs.deepseek.com/guides/json_mode . API model IDs checked on 2026-11-04. `deepseek-flash` currently serves V4.1 Flash; the retired V4 Flash alias does not pin an old model.
+- HKUST GenAI API (current default): https://itso.hkust.edu.hk/services/general-it-services/generative-ai-tools/hkust-genai-api-service/integration-ai-tools . Authenticated model-list and JSON-generation checks on 2026-11-04 confirmed `deepseek/deepseek-v4-flash` at the school's gateway; historical direct-provider results are retained separately.
 - Course requirements: https://cqf.io/ARIN5203/project.html . Check Canvas for the current cohort's dates.
 - Report style: official CVPR author kit, https://github.com/cvpr-org/author-kit/blob/main/cvpr.sty , downloaded 2026-11-04. The supplied style is used without layout modifications.
 
