@@ -1,0 +1,4 @@
+# CSV uses standard CRLF records and preserves benchmark excerpts verbatim.
+*.csv -whitespace
+# Preserve the upstream license byte-for-byte.
+docs/LOCOMO_LICENSE.txt -whitespace
