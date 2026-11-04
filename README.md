@@ -13,8 +13,9 @@ ARIN5203 课程项目 · Hu Zhanhao / Wang YaoSheng
 - `results/pilot/predictions.jsonl`：逐题原始模型输出、检查结论、实际模型名与 token 用量。
 - `results/pilot/manifest.json`：冻结的问题、标准答案、实际检索内容及完整配置。
 - `results/pilot/review.csv`：待人工核查的证据表；空白标签不参与人工指标。
-- `docs/WALKTHROUGH_ZH.md`：从一条具体问答开始理解代码。
-- `docs/PILOT_RESULTS.md`：这次试验的结果、解释和局限。
+- [中文逐步教程](docs/WALKTHROUGH_ZH.md)：从一条具体问答开始理解代码。
+- [实验结果说明](docs/PILOT_RESULTS.md)：这次试验的结果、解释和局限。
+- [3 页里程碑 PDF 初稿](docs/milestone/main.pdf)：官方 CVPR 样式，包含真实结果；[LaTeX 源文件](docs/milestone/main.tex) 可继续编辑。
 
 **当前是小规模 pilot，不能直接声称在完整 LoCoMo 上取得提升。** `evidence_removed` 只表示移除了含标注证据的块，不能自动等同于“所有可用证据均已消失”。
 

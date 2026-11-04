@@ -6,6 +6,7 @@
 - Sentence Transformers: https://sbert.net/ . Used for local normalized embeddings and cosine retrieval.
 - DeepSeek API: https://api-docs.deepseek.com/ and https://api-docs.deepseek.com/guides/json_mode . API model IDs checked on 2026-11-04. `deepseek-flash` currently serves V4.1 Flash; the retired V4 Flash alias does not pin an old model.
 - Course requirements: https://cqf.io/ARIN5203/project.html . Check Canvas for the current cohort's dates.
+- Report style: official CVPR author kit, https://github.com/cvpr-org/author-kit/blob/main/cvpr.sty , downloaded 2026-11-04. The supplied style is used without layout modifications.
 
 The pipeline code is newly implemented for this course project. Its normalized token F1 is deliberately labeled **custom**, not a reproduction of LoCoMo's category-specific stemmed F1 scorer. Category mapping is 1 multi-hop, 2 temporal, 3 open-domain, 4 single-hop, 5 adversarial; do not infer IDs from their order in the paper.
 
