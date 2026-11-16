@@ -1,0 +1,5 @@
+run,expected_outputs,successful_outputs,missing_or_failed
+final-main,576,576,0
+final-controls,96,96,0
+final-retrieval,96,96,0
+final-noise,144,144,0

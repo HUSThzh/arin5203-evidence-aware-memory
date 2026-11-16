@@ -26,13 +26,13 @@ def evidence_recall(context, gold):
     return len(set(gold) & found) / len(set(gold)) if gold else None
 
 
-def prepare(data, output, split="eval", limit=30, seed=5203, k=5, noise=5, chunk_turns=2):
+def prepare(data, output, split="eval", limit=30, seed=5203, k=5, noise=5, chunk_turns=2, exclude_qids=None, extended=False):
     if k < 1 or noise < 0:
         raise ValueError("k must be positive and noise nonnegative")
     import numpy as np
     from sentence_transformers import SentenceTransformer
 
-    selected, selection = select_questions(data, split, limit, seed)
+    selected, selection = select_questions(data, split, limit, seed, exclude_qids)
     model = SentenceTransformer(MODEL, revision=MODEL_REVISION, device="cpu")
     lookup = {sample["sample_id"]: sample for sample in data}
     cache = Path(".cache/embeddings")
@@ -54,6 +54,14 @@ def prepare(data, output, split="eval", limit=30, seed=5203, k=5, noise=5, chunk
             order = np.argsort(-scores, kind="stable")
             ranked = [{**memories[int(i)], "score": float(scores[i])} for i in order]
             contexts = make_conditions(ranked, question["evidence"], k, noise, f"{seed}:{question['qid']}")
+            if extended:
+                # Preserve baseline order; use a single nested distractor sample.
+                pool = [c for c in ranked[k:] if not set(c["dia_ids"]) & set(question["evidence"])]
+                added = random.Random(f"{seed}:{question['qid']}:append").sample(pool, min(10, len(pool)))
+                contexts.update({"k3": ranked[:3], "k10": ranked[:10],
+                                 "noise2": ranked[:k] + added[:2],
+                                 "noise5": ranked[:k] + added[:5],
+                                 "noise10": ranked[:k] + added[:10]})
             questions.append({**question, "contexts": contexts,
                 "retrieval_recall": {name: evidence_recall(ctx, question["evidence"])
                                      for name, ctx in contexts.items()}})
@@ -61,7 +69,7 @@ def prepare(data, output, split="eval", limit=30, seed=5203, k=5, noise=5, chunk
     manifest = {"schema_version": 1, "dataset_revision": REVISION, "dataset_sha256": DATA_SHA256,
                 "embedding_model": MODEL, "embedding_revision": MODEL_REVISION,
                 "chunk_turns": chunk_turns, "top_k": k, "noise_chunks": noise,
-                "selection": selection, "questions": questions,
+                "selection": selection, "questions": questions, "extended_conditions": extended,
                 "warning": "Evidence removal/noise exclusion use annotated IDs, not exhaustive semantic labels. Human review required."}
     manifest["manifest_id"] = digest(manifest)
     save_json(output, manifest)

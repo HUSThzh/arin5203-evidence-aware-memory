@@ -1,0 +1,47 @@
+{
+  "plan_id": "7a8db9a2e5a518c7aef379bea4e4398ec66b49bae1206377bb799e697533c638",
+  "completion": [
+    {
+      "run": "final-main",
+      "expected_outputs": 576,
+      "successful_outputs": 576,
+      "missing_or_failed": 0
+    },
+    {
+      "run": "final-controls",
+      "expected_outputs": 96,
+      "successful_outputs": 96,
+      "missing_or_failed": 0
+    },
+    {
+      "run": "final-retrieval",
+      "expected_outputs": 96,
+      "successful_outputs": 96,
+      "missing_or_failed": 0
+    },
+    {
+      "run": "final-noise",
+      "expected_outputs": 144,
+      "successful_outputs": 144,
+      "missing_or_failed": 0
+    }
+  ],
+  "current_source_matches_all_runs": true,
+  "cross_run_parameters_match": true,
+  "reused_control_outputs_match_main": true,
+  "source_sha256": {
+    "final-main/manifest.json": "33a1281741f35d169a2f0cb19c599a589ab704ae5cbe8f3dda474cd7f20b5820",
+    "final-main/run.json": "616579de37a2c3f7300b3eecf0c8ffcae300521d28ab4a4b8cfe5c03849f0a49",
+    "final-main/predictions.jsonl": "4b5f8135db455d9c24a1824cd01e4e55e80996ef2cef85e366959928bb98c2de",
+    "final-controls/manifest.json": "a86a266f838209a6a8bd73855e8436948bea2f5f9bc13b503a2531fb8a5ed54b",
+    "final-controls/run.json": "96e2acc24c35747bd5ce04ceab6c086f028a2b00ddbf10f6130e5ca51d972472",
+    "final-controls/predictions.jsonl": "a1637a77764a6a7bf14ff257d8fc57b2c8383dc517d18c0379bc55853defddff",
+    "final-retrieval/manifest.json": "a86a266f838209a6a8bd73855e8436948bea2f5f9bc13b503a2531fb8a5ed54b",
+    "final-retrieval/run.json": "eab1d32b3eb2674fb8ee36bc75b90b8b71bada85f8eacbf25001968f652a3021",
+    "final-retrieval/predictions.jsonl": "6edca711c86c2434aeb00f6d037017a3a5d3b2fc2ae34abe14af33fd40bac6d6",
+    "final-noise/manifest.json": "a86a266f838209a6a8bd73855e8436948bea2f5f9bc13b503a2531fb8a5ed54b",
+    "final-noise/run.json": "e03fd5763ec2670b9636dfe75bd83e2adba710572209f2c54f50a17f7e26ff8a",
+    "final-noise/predictions.jsonl": "078b5a219be486ca96da96ddada7236d7f7ae667a27ea95e5b5ce773cea90a23"
+  },
+  "note": "No sample replacement, model/prompt change or post-hoc tuning during this suite."
+}

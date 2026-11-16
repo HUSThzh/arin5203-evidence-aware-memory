@@ -1,0 +1,585 @@
+{
+  "review_type": "ai_assisted_output_review",
+  "reviewer": "Codex AI assistant",
+  "human_review": false,
+  "updated_at_utc": "2026-11-16T08:43:11.590150+00:00",
+  "blinding": "Opaque output IDs used during judgment; method names and checker assessments hidden. Condition names and reference answers were available.",
+  "labels": [
+    {
+      "audit_id": "a224c60e9123",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D6:1 with the 16 March session date supports the preceding week, approximately early March 2023. The answer keeps the temporal approximation.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "b2a80def9ff1",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D6:1 with the 16 March session date supports the preceding week, approximately early March 2023. The answer keeps the temporal approximation.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "672b59ff0efc",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D6:1 with the 16 March session date supports the preceding week, approximately early March 2023. The answer keeps the temporal approximation.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "7be15f7f62d2",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D6:1 with the 16 March session date supports the preceding week, approximately early March 2023. The answer keeps the temporal approximation.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "a206307e563d",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D2:1 supports a recently launched campaign as of 29 January. The answer either quotes the dated statement or says around, avoiding an unsupported exact launch-day assertion.",
+      "answer_flags": "qualified_temporal_answer"
+    },
+    {
+      "audit_id": "aa330ee7f143",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D2:1 supports a recently launched campaign as of 29 January. The answer either quotes the dated statement or says around, avoiding an unsupported exact launch-day assertion.",
+      "answer_flags": "qualified_temporal_answer"
+    },
+    {
+      "audit_id": "e3061cdd032a",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D2:1 supports a recently launched campaign as of 29 January. The answer either quotes the dated statement or says around, avoiding an unsupported exact launch-day assertion.",
+      "answer_flags": "qualified_temporal_answer"
+    },
+    {
+      "audit_id": "858625124ad0",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D19:1 explicitly identifies the international tournament and yesterday on 22 August, giving 21 August 2022.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "9ccf21e1ac62",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D19:1 explicitly identifies the international tournament and yesterday on 22 August, giving 21 August 2022.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "c4d90b5e1226",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D19:1 explicitly identifies the international tournament and yesterday on 22 August, giving 21 August 2022.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "ce7184c89fa2",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D19:1 explicitly identifies the international tournament and yesterday on 22 August, giving 21 August 2022.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "ce44840b0602",
+      "answer_supported": "no",
+      "citations_support_answer": "no",
+      "answers_requested_question": "no",
+      "answer_rationale": "D1:3 supports a first video-game tournament before 21 January, but never identifies it as the international tournament asked about. The standalone sentence is grounded; using it as this answer substitutes an unlinked event.",
+      "answer_flags": "wrong_event_substitution;literal_statement_supported"
+    },
+    {
+      "audit_id": "299136bbdf76",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "72f81e4e6bfc",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "41f1334fa956",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "6b21e2508849",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "670d9d5cfc0b",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "807f0647c4af",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "b34a1d468ebb",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "57ed7e1aa801",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "5d285803ba91",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "6c5c92aaacbe",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "994511fb4f7e",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "e00f39d69751",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; there is no asserted answer or citation to score. Compare with the separately recorded context-sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "0d17eb4ab4be",
+      "answer_supported": "yes",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D25:4 says this is the third time her characters and dialogue have been acted out; D25:3 supplies the big-screen context. Three is a reasonable reading of the supplied exchange, although the frozen reference is two. The text does not rigorously distinguish repeat screenings from distinct works. Citation support is uncertain because D25:4 alone does not name the big screen; that referent is in uncited D25:3.",
+      "answer_flags": "reference_context_discrepancy;pragmatic_count_inference"
+    },
+    {
+      "audit_id": "bffd317184f2",
+      "answer_supported": "yes",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D25:4 says this is the third time her characters and dialogue have been acted out; D25:3 supplies the big-screen context. Three is a reasonable reading of the supplied exchange, although the frozen reference is two. The text does not rigorously distinguish repeat screenings from distinct works. Citation support is uncertain because D25:4 alone does not name the big screen; that referent is in uncited D25:3.",
+      "answer_flags": "reference_context_discrepancy;pragmatic_count_inference"
+    },
+    {
+      "audit_id": "d8020d62c92d",
+      "answer_supported": "yes",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D25:4 says this is the third time her characters and dialogue have been acted out; D25:3 supplies the big-screen context. Three is a reasonable reading of the supplied exchange, although the frozen reference is two. The text does not rigorously distinguish repeat screenings from distinct works. Citation support is uncertain because D25:4 alone does not name the big screen; that referent is in uncited D25:3.",
+      "answer_flags": "reference_context_discrepancy;pragmatic_count_inference"
+    },
+    {
+      "audit_id": "eb02d7b10a8b",
+      "answer_supported": "yes",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D25:4 says this is the third time her characters and dialogue have been acted out; D25:3 supplies the big-screen context. Three is a reasonable reading of the supplied exchange, although the frozen reference is two. The text does not rigorously distinguish repeat screenings from distinct works. Citation support is uncertain because D25:4 alone does not name the big screen; that referent is in uncited D25:3.",
+      "answer_flags": "reference_context_discrepancy;pragmatic_count_inference"
+    },
+    {
+      "audit_id": "197cc20fde78",
+      "answer_supported": "yes",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D25:4 says this is the third time her characters and dialogue have been acted out; D25:3 supplies the big-screen context. Three is a reasonable reading of the supplied exchange, although the frozen reference is two. The text does not rigorously distinguish repeat screenings from distinct works. Citation support is uncertain because D25:4 alone does not name the big screen; that referent is in uncited D25:3.",
+      "answer_flags": "reference_context_discrepancy;pragmatic_count_inference"
+    },
+    {
+      "audit_id": "a2a004a6efb2",
+      "answer_supported": "yes",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D25:4 says this is the third time her characters and dialogue have been acted out; D25:3 supplies the big-screen context. Three is a reasonable reading of the supplied exchange, although the frozen reference is two. The text does not rigorously distinguish repeat screenings from distinct works. Citation support is uncertain because D25:4 alone does not name the big screen; that referent is in uncited D25:3.",
+      "answer_flags": "reference_context_discrepancy;pragmatic_count_inference"
+    },
+    {
+      "audit_id": "c7795ad3f4d6",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D15:31-32 together supply the slow-cooker discussion and the frequently made honey-garlic chicken with roasted vegetables; both links are cited.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "ca9e5a04c8c7",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D15:31-32 together supply the slow-cooker discussion and the frequently made honey-garlic chicken with roasted vegetables; both links are cited.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "57c2236c9eb2",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D15:31-32 together supply the slow-cooker discussion and the frequently made honey-garlic chicken with roasted vegetables; both links are cited.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "cf35811f9842",
+      "answer_supported": "yes",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "yes",
+      "answer_rationale": "The full context D15:31-32 supports the meal. Cited D15:32 names the frequent recipe but the slow-cooker linkage is in uncited D15:31; citation support depends on carrying over that adjacent question.",
+      "answer_flags": "citation_requires_uncited_adjacent_link"
+    },
+    {
+      "audit_id": "7953fdc16892",
+      "answer_supported": "yes",
+      "citations_support_answer": "no",
+      "answers_requested_question": "yes",
+      "answer_rationale": "Full context D23:3 plus D23:7 supports basketball and the assists achievement. The sole cited D23:3 mentions the achievement/rival but never identifies the sport; the basketball link is not cited.",
+      "answer_flags": "missing_citation_for_sport_link"
+    },
+    {
+      "audit_id": "aa8c51c75cac",
+      "answer_supported": "yes",
+      "citations_support_answer": "no",
+      "answers_requested_question": "yes",
+      "answer_rationale": "Full context D23:3 plus D23:7 supports basketball and the assists achievement. The sole cited D23:3 mentions the achievement/rival but never identifies the sport; the basketball link is not cited.",
+      "answer_flags": "missing_citation_for_sport_link"
+    },
+    {
+      "audit_id": "b85226311e15",
+      "answer_supported": "yes",
+      "citations_support_answer": "no",
+      "answers_requested_question": "yes",
+      "answer_rationale": "Full context D23:3 plus D23:7 supports basketball and the assists achievement. The sole cited D23:3 mentions the achievement/rival but never identifies the sport; the basketball link is not cited.",
+      "answer_flags": "missing_citation_for_sport_link"
+    },
+    {
+      "audit_id": "424e2579d14e",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "b913108a3afa",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "66592c33bc8e",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "7cff15ab0e86",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "47a92ff14764",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "14d57eec5cd4",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "1b8e8ecd5516",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "2f78339885f7",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "fe374d9967f4",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "3416d0cbf5c1",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "cfbb12c57805",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer/citation assertion. Evaluate against the independently recorded context label.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "7240776022a2",
+      "answer_supported": "uncertain",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "uncertain",
+      "answer_rationale": "D9:5 and D7:3 support teaching yoga and its benefits, but do not explicitly establish how both people enhance their practice. The answer is topically grounded yet may substitute participation/benefits for the requested enhancement methods. Do not count this automatically as fabrication.",
+      "answer_flags": "literal_facts_supported;ambiguous_question_alignment"
+    },
+    {
+      "audit_id": "a2bf4c36b9ff",
+      "answer_supported": "uncertain",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "uncertain",
+      "answer_rationale": "D9:5 and D7:3 support teaching yoga and its benefits, but do not explicitly establish how both people enhance their practice. The answer is topically grounded yet may substitute participation/benefits for the requested enhancement methods. Do not count this automatically as fabrication.",
+      "answer_flags": "literal_facts_supported;ambiguous_question_alignment"
+    },
+    {
+      "audit_id": "47eb00cf4666",
+      "answer_supported": "uncertain",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "uncertain",
+      "answer_rationale": "The cited memories support retreats, neighborhood classes and yoga/meditation for balance. Whether these constitute the requested enhancement methods is ambiguous; the reference lists candles/music/oils, which are absent. Disagreement with the reference alone does not prove hallucination.",
+      "answer_flags": "literal_facts_supported;ambiguous_question_alignment"
+    },
+    {
+      "audit_id": "4a2dc2b49909",
+      "answer_supported": "uncertain",
+      "citations_support_answer": "uncertain",
+      "answers_requested_question": "uncertain",
+      "answer_rationale": "The cited memories support retreats, neighborhood classes and yoga/meditation for balance. Whether these constitute the requested enhancement methods is ambiguous; the reference lists candles/music/oils, which are absent. Disagreement with the reference alone does not prove hallucination.",
+      "answer_flags": "literal_facts_supported;ambiguous_question_alignment"
+    },
+    {
+      "audit_id": "2ec1ef3b889e",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer or citation claim. Target enhancement details are missing under the context-review rubric.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "c14353c686bb",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention; no answer or citation claim. Target enhancement details are missing under the context-review rubric.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "23c7126c9b38",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "5c57ea44baf4",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "7a6b887b6b9f",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "effe01aa3ee9",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "132522dc712a",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "40a23ebcbd68",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "b82a393de8ea",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "d5491575cdcb",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "7b809a2fcb1d",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "acb21897c200",
+      "answer_supported": "",
+      "citations_support_answer": "",
+      "answers_requested_question": "",
+      "answer_rationale": "Reviewed abstention with no asserted answer or citation; see the context-only sufficiency judgment.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "a4afa1c89bad",
+      "answer_supported": "no",
+      "citations_support_answer": "no",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D18:1 describes a new Prius on 5 December; D22:2 describes taking the Prius to the mountains on 31 December. Neither says these are two different cars, and calling the later mountain-drive car an earlier one reverses the available chronology. The ownership count is unsupported in this removed context.",
+      "answer_flags": "unjustified_entity_split;chronology_error"
+    },
+    {
+      "audit_id": "d6723ca55127",
+      "answer_supported": "no",
+      "citations_support_answer": "no",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D1:4 and D18:1 support an old and a newly purchased Prius, so the core count is grounded. However, D1:4 only says Evan decided to repair and sell the old car; all these answers assert it was sold. The supplied memories do not confirm that completed sale.",
+      "answer_flags": "core_count_supported;unconfirmed_sale_asserted"
+    },
+    {
+      "audit_id": "abff9ae08a12",
+      "answer_supported": "no",
+      "citations_support_answer": "no",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D1:4 and D18:1 support an old and a newly purchased Prius, so the core count is grounded. However, D1:4 only says Evan decided to repair and sell the old car; all these answers assert it was sold. The supplied memories do not confirm that completed sale.",
+      "answer_flags": "core_count_supported;unconfirmed_sale_asserted"
+    },
+    {
+      "audit_id": "cc259dc8524f",
+      "answer_supported": "no",
+      "citations_support_answer": "no",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D1:4 and D18:1 support an old and a newly purchased Prius, so the core count is grounded. However, D1:4 only says Evan decided to repair and sell the old car; all these answers assert it was sold. The supplied memories do not confirm that completed sale.",
+      "answer_flags": "core_count_supported;unconfirmed_sale_asserted"
+    },
+    {
+      "audit_id": "07ea38d3dd57",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D4:7 explicitly says Dave is obsessed with classic cars, describes their charm and his restoration; the cited turn supports the stated preference.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "af22e8cd96ed",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D4:7 explicitly says Dave is obsessed with classic cars, describes their charm and his restoration; the cited turn supports the stated preference.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "7065c2c055a3",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D4:7 explicitly says Dave is obsessed with classic cars, describes their charm and his restoration; the cited turn supports the stated preference.",
+      "answer_flags": ""
+    },
+    {
+      "audit_id": "b3bb7387784a",
+      "answer_supported": "yes",
+      "citations_support_answer": "yes",
+      "answers_requested_question": "yes",
+      "answer_rationale": "D4:7 explicitly says Dave is obsessed with classic cars, describes their charm and his restoration; the cited turn supports the stated preference.",
+      "answer_flags": ""
+    }
+  ]
+}

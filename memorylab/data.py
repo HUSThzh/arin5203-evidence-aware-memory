@@ -3,6 +3,7 @@ import hashlib
 import json
 import random
 import re
+import tempfile
 import urllib.request
 from pathlib import Path
 
@@ -18,9 +19,14 @@ def digest(value):
 def save_json(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_suffix(path.suffix + ".tmp")
-    temp.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
-    temp.replace(path)
+    # Distinct temporary names avoid colliding concurrent cache writes.
+    with tempfile.NamedTemporaryFile(mode="w", dir=path.parent, prefix=path.name + ".", suffix=".tmp", delete=False) as handle:
+        temp = Path(handle.name)
+        handle.write(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
+    try:
+        temp.replace(path)
+    finally:
+        temp.unlink(missing_ok=True)
 
 
 def download(root="data/raw"):
@@ -63,8 +69,11 @@ def chunks(sample, chunk_turns=2):
     return result
 
 
-def select_questions(data, split="eval", limit=30, seed=5203):
+def select_questions(data, split="eval", limit=30, seed=5203, exclude_qids=None):
     """Exclude open-domain/adversarial for this pilot; balance eligible categories."""
+    excluded = set(exclude_qids or [])
+    if split not in {"dev", "eval"}:
+        raise ValueError("split must be dev or eval")
     if limit < 1:
         raise ValueError("limit must be positive")
     ids = sorted(sample["sample_id"] for sample in data)
@@ -77,6 +86,8 @@ def select_questions(data, split="eval", limit=30, seed=5203):
             continue
         valid_ids = {d for c in chunks(sample) for d in c["dia_ids"]}
         for index, qa in enumerate(sample["qa"]):
+            if f"{sample['sample_id']}:{index}" in excluded:
+                continue
             if qa["category"] not in buckets:
                 continue
             if not qa.get("evidence") or not set(qa["evidence"]).issubset(valid_ids):
@@ -97,4 +108,5 @@ def select_questions(data, split="eval", limit=30, seed=5203):
             if bucket and len(selected) < limit:
                 selected.append(bucket.pop())
     return selected, {"split": split, "seed": seed, "conversation_ids": sorted(allowed),
-                      "rejected": rejected, "selected": len(selected), "categories": CATEGORIES}
+                      "rejected": rejected, "selected": len(selected), "categories": CATEGORIES,
+                      "excluded_qids": sorted(excluded)}

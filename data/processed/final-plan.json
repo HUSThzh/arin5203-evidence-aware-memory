@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "max_tokens": 768,
+  "workers": 2,
+  "max_cost_cny": 8.5,
+  "ledger": "results/final-budget.jsonl",
+  "price_date": "2026-11-16",
+  "input_cny_per_million": 2,
+  "output_cny_per_million": 8,
+  "runs": [
+    {
+      "name": "final-main",
+      "manifest": "data/processed/final96.json",
+      "conditions": [
+        "normal",
+        "evidence_removed",
+        "noisy"
+      ],
+      "methods": [
+        "baseline",
+        "evidence_aware"
+      ],
+      "manifest_id": "2c2fa2358c4aa593009c42e610d1dedfc9991dd60627bc629cda0aabf787bfb4"
+    },
+    {
+      "name": "final-controls",
+      "manifest": "data/processed/ablation24.json",
+      "conditions": [
+        "normal"
+      ],
+      "methods": [
+        "baseline",
+        "evidence_aware",
+        "reminder",
+        "gate_only"
+      ],
+      "manifest_id": "82a1d1cb4bae5ffc2279ce4aa0c2eb2c5231a4d4fed1f73c587fef0a9cfa4f76"
+    },
+    {
+      "name": "final-retrieval",
+      "manifest": "data/processed/ablation24.json",
+      "conditions": [
+        "k3",
+        "k10"
+      ],
+      "methods": [
+        "baseline",
+        "evidence_aware"
+      ],
+      "manifest_id": "82a1d1cb4bae5ffc2279ce4aa0c2eb2c5231a4d4fed1f73c587fef0a9cfa4f76"
+    },
+    {
+      "name": "final-noise",
+      "manifest": "data/processed/ablation24.json",
+      "conditions": [
+        "noise2",
+        "noise5",
+        "noise10"
+      ],
+      "methods": [
+        "baseline",
+        "evidence_aware"
+      ],
+      "manifest_id": "82a1d1cb4bae5ffc2279ce4aa0c2eb2c5231a4d4fed1f73c587fef0a9cfa4f76"
+    }
+  ],
+  "status": "prepared_not_run",
+  "note": "8.50 CNY conservative local spend guard; price-based accounting is not provider billing.",
+  "plan_id": "7a8db9a2e5a518c7aef379bea4e4398ec66b49bae1206377bb799e697533c638"
+}

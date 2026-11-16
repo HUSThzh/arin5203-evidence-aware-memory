@@ -25,3 +25,10 @@ def user_content(question, context):
     import json
     # Never pass answers, question categories, gold evidence or condition names to the model.
     return json.dumps({"question": question, "memories": [c["text"] for c in context]}, ensure_ascii=False)
+
+# Single-call control: stronger evidence instruction without a separate gate.
+REMINDER = ANSWER + """
+Before deciding, verify that the memories support ALL requested parts, including
+entities, events and dates. Related topic mentions are insufficient. If any required
+part lacks support, abstain. Return only the specified answer JSON.
+"""

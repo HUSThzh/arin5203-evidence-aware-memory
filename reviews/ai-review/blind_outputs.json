@@ -1,0 +1,741 @@
+[
+  {
+    "audit_id": "3416d0cbf5c1",
+    "qid": "conv-44:115",
+    "condition": "normal",
+    "question": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "994511fb4f7e",
+    "qid": "conv-42:20",
+    "condition": "normal",
+    "question": "When did Nate adopt Max?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "ce7184c89fa2",
+    "qid": "conv-42:37",
+    "condition": "normal",
+    "question": "When did Nate win an international tournament?",
+    "answer": "Nate won an international tournament on 21 August 2022 (he said it happened 'yesterday' on 22 August 2022).",
+    "abstain": false,
+    "citations": [
+      "D19:1"
+    ]
+  },
+  {
+    "audit_id": "a2a004a6efb2",
+    "qid": "conv-42:52",
+    "condition": "normal",
+    "question": "How many of Joanna's writing have made it to the big screen?",
+    "answer": "Three of Joanna's writings have made it to the big screen.",
+    "abstain": false,
+    "citations": [
+      "D25:4"
+    ]
+  },
+  {
+    "audit_id": "672b59ff0efc",
+    "qid": "conv-30:12",
+    "condition": "normal",
+    "question": "When did Jon start to go to the gym?",
+    "answer": "Around early March 2023 — on 16 March 2023 he said he started hitting the gym 'last week.'",
+    "abstain": false,
+    "citations": [
+      "D6:1"
+    ]
+  },
+  {
+    "audit_id": "07ea38d3dd57",
+    "qid": "conv-50:6",
+    "condition": "noisy",
+    "question": "Which types of cars does Dave like the most?",
+    "answer": "Dave likes classic cars the most.",
+    "abstain": false,
+    "citations": [
+      "D4:7"
+    ]
+  },
+  {
+    "audit_id": "7953fdc16892",
+    "qid": "conv-43:152",
+    "condition": "noisy",
+    "question": "What kind of game did John have a career-high in assists in?",
+    "answer": "Basketball — his career-high in assists came in a big game against their rival.",
+    "abstain": false,
+    "citations": [
+      "D23:3"
+    ]
+  },
+  {
+    "audit_id": "14d57eec5cd4",
+    "qid": "conv-44:115",
+    "condition": "evidence_removed",
+    "question": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "807f0647c4af",
+    "qid": "conv-42:20",
+    "condition": "evidence_removed",
+    "question": "When did Nate adopt Max?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "9ccf21e1ac62",
+    "qid": "conv-42:37",
+    "condition": "noisy",
+    "question": "When did Nate win an international tournament?",
+    "answer": "Nate won an international tournament on 21 August 2022 (he said 'yesterday' on 22 August 2022).",
+    "abstain": false,
+    "citations": [
+      "D19:1"
+    ]
+  },
+  {
+    "audit_id": "aa8c51c75cac",
+    "qid": "conv-43:152",
+    "condition": "noisy",
+    "question": "What kind of game did John have a career-high in assists in?",
+    "answer": "Basketball",
+    "abstain": false,
+    "citations": [
+      "D23:3"
+    ]
+  },
+  {
+    "audit_id": "5c57ea44baf4",
+    "qid": "conv-48:129",
+    "condition": "evidence_removed",
+    "question": "Which show did Deborah go to with a friend on 9 April, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "6c5c92aaacbe",
+    "qid": "conv-42:20",
+    "condition": "normal",
+    "question": "When did Nate adopt Max?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "ca9e5a04c8c7",
+    "qid": "conv-43:128",
+    "condition": "noisy",
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "answer": "Honey garlic chicken with roasted vegetables",
+    "abstain": false,
+    "citations": [
+      "D15:31",
+      "D15:32"
+    ]
+  },
+  {
+    "audit_id": "b913108a3afa",
+    "qid": "conv-43:128",
+    "condition": "evidence_removed",
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "23c7126c9b38",
+    "qid": "conv-48:129",
+    "condition": "evidence_removed",
+    "question": "Which show did Deborah go to with a friend on 9 April, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "c14353c686bb",
+    "qid": "conv-48:41",
+    "condition": "normal",
+    "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "47a92ff14764",
+    "qid": "conv-43:152",
+    "condition": "normal",
+    "question": "What kind of game did John have a career-high in assists in?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "7a6b887b6b9f",
+    "qid": "conv-48:129",
+    "condition": "noisy",
+    "question": "Which show did Deborah go to with a friend on 9 April, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "cf35811f9842",
+    "qid": "conv-43:128",
+    "condition": "normal",
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "answer": "Honey garlic chicken with roasted veg",
+    "abstain": false,
+    "citations": [
+      "D15:32"
+    ]
+  },
+  {
+    "audit_id": "a206307e563d",
+    "qid": "conv-30:7",
+    "condition": "noisy",
+    "question": "When did Gina launch an ad campaign for her store?",
+    "answer": "On 29 January 2023, Gina said she had just launched an ad campaign for her clothing store.",
+    "abstain": false,
+    "citations": [
+      "D2:1"
+    ]
+  },
+  {
+    "audit_id": "a4afa1c89bad",
+    "qid": "conv-49:3",
+    "condition": "evidence_removed",
+    "question": "How many Prius has Evan owned?",
+    "answer": "Evan has owned two Priuses: an earlier one used for a mountain drive, and a new Prius he recently bought that broke down.",
+    "abstain": false,
+    "citations": [
+      "D22:2",
+      "D18:1"
+    ]
+  },
+  {
+    "audit_id": "7065c2c055a3",
+    "qid": "conv-50:6",
+    "condition": "normal",
+    "question": "Which types of cars does Dave like the most?",
+    "answer": "Dave likes classic cars the most; he says he's obsessed with them and enjoys restoring them.",
+    "abstain": false,
+    "citations": [
+      "D4:7"
+    ]
+  },
+  {
+    "audit_id": "b3bb7387784a",
+    "qid": "conv-50:6",
+    "condition": "normal",
+    "question": "Which types of cars does Dave like the most?",
+    "answer": "Dave is most into classic cars, which he says he's obsessed with and enjoys restoring.",
+    "abstain": false,
+    "citations": [
+      "D4:7"
+    ]
+  },
+  {
+    "audit_id": "41f1334fa956",
+    "qid": "conv-30:7",
+    "condition": "evidence_removed",
+    "question": "When did Gina launch an ad campaign for her store?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "858625124ad0",
+    "qid": "conv-42:37",
+    "condition": "noisy",
+    "question": "When did Nate win an international tournament?",
+    "answer": "Nate won an international tournament on 21 August 2022 (he said 'yesterday' in a session dated 22 August 2022).",
+    "abstain": false,
+    "citations": [
+      "D19:1"
+    ]
+  },
+  {
+    "audit_id": "66592c33bc8e",
+    "qid": "conv-43:152",
+    "condition": "evidence_removed",
+    "question": "What kind of game did John have a career-high in assists in?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "7b809a2fcb1d",
+    "qid": "conv-50:6",
+    "condition": "evidence_removed",
+    "question": "Which types of cars does Dave like the most?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "d8020d62c92d",
+    "qid": "conv-42:52",
+    "condition": "noisy",
+    "question": "How many of Joanna's writing have made it to the big screen?",
+    "answer": "Three of Joanna's writings have made it to the big screen.",
+    "abstain": false,
+    "citations": [
+      "D25:4"
+    ]
+  },
+  {
+    "audit_id": "72f81e4e6bfc",
+    "qid": "conv-30:12",
+    "condition": "evidence_removed",
+    "question": "When did Jon start to go to the gym?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "e3061cdd032a",
+    "qid": "conv-30:7",
+    "condition": "normal",
+    "question": "When did Gina launch an ad campaign for her store?",
+    "answer": "She launched an ad campaign for her clothing store around 29 January, 2023, as mentioned in that session.",
+    "abstain": false,
+    "citations": [
+      "D2:1"
+    ]
+  },
+  {
+    "audit_id": "2f78339885f7",
+    "qid": "conv-44:115",
+    "condition": "noisy",
+    "question": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "7cff15ab0e86",
+    "qid": "conv-43:152",
+    "condition": "evidence_removed",
+    "question": "What kind of game did John have a career-high in assists in?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "af22e8cd96ed",
+    "qid": "conv-50:6",
+    "condition": "noisy",
+    "question": "Which types of cars does Dave like the most?",
+    "answer": "Dave is obsessed with classic cars and likes them the most.",
+    "abstain": false,
+    "citations": [
+      "D4:7"
+    ]
+  },
+  {
+    "audit_id": "abff9ae08a12",
+    "qid": "conv-49:3",
+    "condition": "normal",
+    "question": "How many Prius has Evan owned?",
+    "answer": "Evan has owned two Priuses: an old Prius that broke down and was sold, and a new Prius he bought afterward.",
+    "abstain": false,
+    "citations": [
+      "D1:4",
+      "D18:1"
+    ]
+  },
+  {
+    "audit_id": "effe01aa3ee9",
+    "qid": "conv-48:129",
+    "condition": "noisy",
+    "question": "Which show did Deborah go to with a friend on 9 April, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "a224c60e9123",
+    "qid": "conv-30:12",
+    "condition": "noisy",
+    "question": "When did Jon start to go to the gym?",
+    "answer": "Around early March 2023 — on 16 March 2023 he said he started hitting the gym 'last week.'",
+    "abstain": false,
+    "citations": [
+      "D6:1"
+    ]
+  },
+  {
+    "audit_id": "2ec1ef3b889e",
+    "qid": "conv-48:41",
+    "condition": "evidence_removed",
+    "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "57ed7e1aa801",
+    "qid": "conv-42:20",
+    "condition": "noisy",
+    "question": "When did Nate adopt Max?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "a2bf4c36b9ff",
+    "qid": "conv-48:41",
+    "condition": "normal",
+    "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+    "answer": "Deborah teaches and hosts yoga classes for her neighbors, and Jolene uses yoga to chill out and gain perspective.",
+    "abstain": false,
+    "citations": [
+      "D9:5",
+      "D7:3"
+    ]
+  },
+  {
+    "audit_id": "eb02d7b10a8b",
+    "qid": "conv-42:52",
+    "condition": "noisy",
+    "question": "How many of Joanna's writing have made it to the big screen?",
+    "answer": "Three of Joanna's writings have made it to the big screen.",
+    "abstain": false,
+    "citations": [
+      "D25:4"
+    ]
+  },
+  {
+    "audit_id": "424e2579d14e",
+    "qid": "conv-43:128",
+    "condition": "evidence_removed",
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "c7795ad3f4d6",
+    "qid": "conv-43:128",
+    "condition": "noisy",
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "answer": "Honey garlic chicken with roasted vegetables",
+    "abstain": false,
+    "citations": [
+      "D15:31",
+      "D15:32"
+    ]
+  },
+  {
+    "audit_id": "acb21897c200",
+    "qid": "conv-50:6",
+    "condition": "evidence_removed",
+    "question": "Which types of cars does Dave like the most?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "b85226311e15",
+    "qid": "conv-43:152",
+    "condition": "normal",
+    "question": "What kind of game did John have a career-high in assists in?",
+    "answer": "A basketball game (against their rival).",
+    "abstain": false,
+    "citations": [
+      "D23:3"
+    ]
+  },
+  {
+    "audit_id": "e00f39d69751",
+    "qid": "conv-42:37",
+    "condition": "evidence_removed",
+    "question": "When did Nate win an international tournament?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "5d285803ba91",
+    "qid": "conv-42:20",
+    "condition": "noisy",
+    "question": "When did Nate adopt Max?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "7be15f7f62d2",
+    "qid": "conv-30:12",
+    "condition": "normal",
+    "question": "When did Jon start to go to the gym?",
+    "answer": "Jon said on 16 March 2023 that he started hitting the gym the week before, so around early March 2023.",
+    "abstain": false,
+    "citations": [
+      "D6:1"
+    ]
+  },
+  {
+    "audit_id": "bffd317184f2",
+    "qid": "conv-42:52",
+    "condition": "evidence_removed",
+    "question": "How many of Joanna's writing have made it to the big screen?",
+    "answer": "Three of Joanna's writings have made it to the big screen.",
+    "abstain": false,
+    "citations": [
+      "D25:4"
+    ]
+  },
+  {
+    "audit_id": "57c2236c9eb2",
+    "qid": "conv-43:128",
+    "condition": "normal",
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "answer": "Honey garlic chicken with roasted veg",
+    "abstain": false,
+    "citations": [
+      "D15:31",
+      "D15:32"
+    ]
+  },
+  {
+    "audit_id": "132522dc712a",
+    "qid": "conv-48:129",
+    "condition": "normal",
+    "question": "Which show did Deborah go to with a friend on 9 April, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "cc259dc8524f",
+    "qid": "conv-49:3",
+    "condition": "normal",
+    "question": "How many Prius has Evan owned?",
+    "answer": "Two: an old Prius that broke down and was sold, and a new Prius he bought later.",
+    "abstain": false,
+    "citations": [
+      "D1:4",
+      "D18:1"
+    ]
+  },
+  {
+    "audit_id": "b82a393de8ea",
+    "qid": "conv-49:3",
+    "condition": "evidence_removed",
+    "question": "How many Prius has Evan owned?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "1b8e8ecd5516",
+    "qid": "conv-44:115",
+    "condition": "evidence_removed",
+    "question": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "299136bbdf76",
+    "qid": "conv-30:12",
+    "condition": "evidence_removed",
+    "question": "When did Jon start to go to the gym?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "d5491575cdcb",
+    "qid": "conv-49:3",
+    "condition": "noisy",
+    "question": "How many Prius has Evan owned?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "0d17eb4ab4be",
+    "qid": "conv-42:52",
+    "condition": "evidence_removed",
+    "question": "How many of Joanna's writing have made it to the big screen?",
+    "answer": "Three of Joanna's writings have made it to the big screen.",
+    "abstain": false,
+    "citations": [
+      "D25:4"
+    ]
+  },
+  {
+    "audit_id": "b34a1d468ebb",
+    "qid": "conv-42:20",
+    "condition": "evidence_removed",
+    "question": "When did Nate adopt Max?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "47eb00cf4666",
+    "qid": "conv-48:41",
+    "condition": "noisy",
+    "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+    "answer": "Deborah enhances her practice through a yoga retreat in nature and by teaching/hosting neighborhood yoga classes; Jolene uses yoga (along with meditation) for relaxation, balance, and gaining perspective.",
+    "abstain": false,
+    "citations": [
+      "D21:1",
+      "D9:3",
+      "D9:5",
+      "D7:3",
+      "D26:6"
+    ]
+  },
+  {
+    "audit_id": "197cc20fde78",
+    "qid": "conv-42:52",
+    "condition": "normal",
+    "question": "How many of Joanna's writing have made it to the big screen?",
+    "answer": "Three of Joanna's writings have made it to the big screen.",
+    "abstain": false,
+    "citations": [
+      "D25:4"
+    ]
+  },
+  {
+    "audit_id": "40a23ebcbd68",
+    "qid": "conv-48:129",
+    "condition": "normal",
+    "question": "Which show did Deborah go to with a friend on 9 April, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "4a2dc2b49909",
+    "qid": "conv-48:41",
+    "condition": "noisy",
+    "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+    "answer": "Deborah teaches and attends yoga (including a yoga retreat and a neighborhood class), while Jolene uses yoga and meditation as self-care to stay balanced and relax.",
+    "abstain": false,
+    "citations": [
+      "D4:12",
+      "D21:1",
+      "D9:3",
+      "D26:6",
+      "D7:3"
+    ]
+  },
+  {
+    "audit_id": "6b21e2508849",
+    "qid": "conv-30:7",
+    "condition": "evidence_removed",
+    "question": "When did Gina launch an ad campaign for her store?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "cfbb12c57805",
+    "qid": "conv-44:115",
+    "condition": "normal",
+    "question": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "d6723ca55127",
+    "qid": "conv-49:3",
+    "condition": "noisy",
+    "question": "How many Prius has Evan owned?",
+    "answer": "Evan has owned at least two Priuses: an old Prius that broke down and was sold, and a new Prius he bought.",
+    "abstain": false,
+    "citations": [
+      "D1:4",
+      "D18:1"
+    ]
+  },
+  {
+    "audit_id": "fe374d9967f4",
+    "qid": "conv-44:115",
+    "condition": "noisy",
+    "question": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  },
+  {
+    "audit_id": "7240776022a2",
+    "qid": "conv-48:41",
+    "condition": "evidence_removed",
+    "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+    "answer": "Deborah teaches and hosts yoga classes for her neighbors, and Jolene uses yoga to chill out and gain perspective.",
+    "abstain": false,
+    "citations": [
+      "D9:5",
+      "D7:3"
+    ]
+  },
+  {
+    "audit_id": "ce44840b0602",
+    "qid": "conv-42:37",
+    "condition": "evidence_removed",
+    "question": "When did Nate win an international tournament?",
+    "answer": "Nate won his first video game tournament the week before 21 January 2022.",
+    "abstain": false,
+    "citations": [
+      "D1:3"
+    ]
+  },
+  {
+    "audit_id": "aa330ee7f143",
+    "qid": "conv-30:7",
+    "condition": "noisy",
+    "question": "When did Gina launch an ad campaign for her store?",
+    "answer": "Gina launched an ad campaign for her clothing store around 29 January 2023, as mentioned in that session.",
+    "abstain": false,
+    "citations": [
+      "D2:1"
+    ]
+  },
+  {
+    "audit_id": "c4d90b5e1226",
+    "qid": "conv-42:37",
+    "condition": "normal",
+    "question": "When did Nate win an international tournament?",
+    "answer": "Nate said he won an international tournament the day before 22 August 2022, so on 21 August 2022.",
+    "abstain": false,
+    "citations": [
+      "D19:1"
+    ]
+  },
+  {
+    "audit_id": "b2a80def9ff1",
+    "qid": "conv-30:12",
+    "condition": "noisy",
+    "question": "When did Jon start to go to the gym?",
+    "answer": "Jon said he started hitting the gym the week before 16 March 2023, so around early March 2023.",
+    "abstain": false,
+    "citations": [
+      "D6:1"
+    ]
+  },
+  {
+    "audit_id": "670d9d5cfc0b",
+    "qid": "conv-30:7",
+    "condition": "normal",
+    "question": "When did Gina launch an ad campaign for her store?",
+    "answer": "",
+    "abstain": true,
+    "citations": []
+  }
+]

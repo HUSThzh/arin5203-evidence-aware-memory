@@ -1,0 +1,15 @@
+{
+  "stage": "experiments_and_ai_review_complete",
+  "files": 157,
+  "zip_bytes": 3328873,
+  "credential_scan": "passed",
+  "excludes": [
+    "raw dataset",
+    "model checkpoints",
+    "virtualenv",
+    "request cache",
+    "credentials",
+    ".env"
+  ],
+  "note": "This is not a finished final submission; independent human review and final report are pending."
+}

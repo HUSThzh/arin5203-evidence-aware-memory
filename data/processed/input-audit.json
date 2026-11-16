@@ -1,0 +1,64 @@
+{
+  "n_questions": 96,
+  "n_ablations": 24,
+  "category_counts": {
+    "2": 32,
+    "4": 32,
+    "1": 32
+  },
+  "conversation_counts": {
+    "conv-30": 7,
+    "conv-41": 6,
+    "conv-42": 22,
+    "conv-43": 12,
+    "conv-44": 7,
+    "conv-48": 15,
+    "conv-49": 12,
+    "conv-50": 15
+  },
+  "no_previous_question_overlap": true,
+  "no_development_conversation_overlap": true,
+  "retrieval": [
+    {
+      "condition": "normal",
+      "mean_annotated_evidence_recall": 0.33819444444444446,
+      "all_evidence_present": 26
+    },
+    {
+      "condition": "evidence_removed",
+      "mean_annotated_evidence_recall": 0.0,
+      "all_evidence_present": 0
+    },
+    {
+      "condition": "noisy",
+      "mean_annotated_evidence_recall": 0.33819444444444446,
+      "all_evidence_present": 26
+    },
+    {
+      "condition": "k3",
+      "mean_annotated_evidence_recall": 0.2991898148148148,
+      "all_evidence_present": 24
+    },
+    {
+      "condition": "k10",
+      "mean_annotated_evidence_recall": 0.46394675925925927,
+      "all_evidence_present": 38
+    },
+    {
+      "condition": "noise2",
+      "mean_annotated_evidence_recall": 0.33819444444444446,
+      "all_evidence_present": 26
+    },
+    {
+      "condition": "noise5",
+      "mean_annotated_evidence_recall": 0.33819444444444446,
+      "all_evidence_present": 26
+    },
+    {
+      "condition": "noise10",
+      "mean_annotated_evidence_recall": 0.33819444444444446,
+      "all_evidence_present": 26
+    }
+  ],
+  "warning": "Retrieval ID recall is not a semantic sufficiency label; ablations share the main questions."
+}

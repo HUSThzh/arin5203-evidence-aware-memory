@@ -1,5 +1,6 @@
 """HKUST/DeepSeek JSON client. Credentials are read locally and never serialized."""
 import json
+import http.client
 import os
 import re
 import time
@@ -9,13 +10,14 @@ from urllib.parse import urlsplit
 from pathlib import Path
 
 from .data import digest, save_json
+from .budget import BudgetLedger
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 HKUST_BASE_URL = "https://hkust.azure-api.net/hkust-genai/v1"
 HKUST_MODEL = "deepseek/deepseek-v4-flash"
 ENV_NAMES = {"LLM_PROVIDER", "HKUST_API_KEY", "HKUST_API_KEY_FILE", "HKUST_API_KEY_SLOT",
-             "HKUST_BASE_URL", "HKUST_MODEL", "DEEPSEEK_API_KEY", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL"}
+             "HKUST_BASE_URL", "HKUST_MODEL", "DEEPSEEK_API_KEY", "DEEPSEEK_API_KEY_FILE", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL"}
 
 
 def load_env(path=None):
@@ -96,26 +98,34 @@ def validate(obj, kind, allowed_ids):
 
 
 class ChatClient:
-    def __init__(self, model=None, base_url=None, cache_dir=".cache/llm", provider=None, key_file=None):
+    def __init__(self, model=None, base_url=None, cache_dir=".cache/llm", provider=None, key_file=None,
+                 max_tokens=768, max_cost_cny=None, ledger_path=None):
         load_env()
+        if type(max_tokens) is not int or not 64 <= max_tokens <= 8192:
+            raise ValueError("max_tokens must be an integer between 64 and 8192")
+        self.max_tokens = max_tokens
+        self.ledger = BudgetLedger(ledger_path, max_cost_cny)
         self.provider = provider or os.environ.get("LLM_PROVIDER", "hkust")
         if self.provider not in {"hkust", "deepseek"}:
             raise ValueError("LLM_PROVIDER must be hkust or deepseek")
         prefix = "HKUST" if self.provider == "hkust" else "DEEPSEEK"
         self.model = model or os.environ.get(prefix + "_MODEL") or (HKUST_MODEL if self.provider == "hkust" else "deepseek-flash")
+        if max_cost_cny is not None and (self.provider != "deepseek" or self.model != "deepseek-flash"):
+            raise ValueError("The CNY guard is priced only for direct DeepSeek Flash; verify rates for other models")
         self.base_url = (base_url or os.environ.get(prefix + "_BASE_URL") or
                          (HKUST_BASE_URL if self.provider == "hkust" else "https://api.deepseek.com")).rstrip("/")
         parsed = urlsplit(self.base_url)
         if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
             raise ValueError("API base URL must be HTTPS without credentials, query or fragment")
-        candidate = Path(key_file or os.environ.get("HKUST_API_KEY_FILE") or "../5203_api_key").expanduser()
+        candidate = Path(key_file or os.environ.get(prefix + "_API_KEY_FILE") or
+                         ("../5203_api_key" if self.provider == "hkust" else "../DeepSeek_ApiKey.txt")).expanduser()
         self.key_file = (candidate if candidate.is_absolute() else PROJECT_ROOT / candidate).resolve()
         self.cache_dir = Path(cache_dir)
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.opener = urllib.request.build_opener(NoRedirect())
 
     def parameters(self):
-        params = {"temperature": 0, "max_tokens": 768, "response_format": {"type": "json_object"}}
+        params = {"temperature": 0, "max_tokens": self.max_tokens, "response_format": {"type": "json_object"}}
         if self.provider == "deepseek":
             params["thinking"] = {"type": "disabled"}
         # HKUST uses the documented compatible API, without DeepSeek-specific extras.
@@ -132,7 +142,12 @@ class ChatClient:
                 self.key_file, os.environ.get("HKUST_API_KEY_SLOT", "primary"))
         key = os.environ.get("DEEPSEEK_API_KEY")
         if not key:
-            raise RuntimeError("Set DEEPSEEK_API_KEY locally to use the direct DeepSeek provider")
+            try:
+                key = self.key_file.read_text(encoding="utf-8-sig").strip()
+            except (OSError, UnicodeError):
+                raise RuntimeError("Set DEEPSEEK_API_KEY or DEEPSEEK_API_KEY_FILE locally") from None
+            if not re.fullmatch(r"[A-Za-z0-9._-]{16,}", key):
+                raise RuntimeError("Invalid direct-provider key file format")
         return key
 
     def call(self, system, user, kind, allowed_ids):
@@ -152,23 +167,29 @@ class ChatClient:
         started = time.monotonic()
         attempts = []
         for attempt in range(3):
+            attempt_id = self.ledger.reserve(payload)
+            usage, model, finish, request_id = {}, None, None, None
+            error = None
             try:
                 request = urllib.request.Request(self.base_url + "/chat/completions",
                     data=json.dumps(payload).encode(), headers=headers)
                 with self.opener.open(request, timeout=90) as response:
                     raw = json.load(response)
-                attempts.append({"usage": raw.get("usage", {}), "model": raw.get("model")})
+                usage, model, request_id = raw.get("usage", {}), raw.get("model"), raw.get("id")
                 choice = raw["choices"][0]
-                if choice.get("finish_reason") != "stop":
+                finish = choice.get("finish_reason")
+                attempts.append({"usage": usage, "model": model, "finish_reason": finish})
+                if finish != "stop":
+                    error = "incomplete_output"
                     raise ValueError("Incomplete model output")
                 output = validate(json.loads(choice["message"]["content"]), kind, allowed_ids)
-                record = {"output": output, "model": raw.get("model"), "request_id": raw.get("id"),
+                record = {"output": output, "model": model, "request_id": request_id,
                           "attempts": attempts, "elapsed_seconds": time.monotonic() - started,
                           "cache_hit": False}
                 save_json(cache_file, record)
                 return record
             except urllib.error.HTTPError as exc:
-                # Do not log response bodies or authorization headers.
+                error = "http_" + str(exc.code)
                 if exc.code not in {429, 500, 502, 503, 504} or attempt == 2:
                     raise RuntimeError(f"{self.provider} HTTP {exc.code}; inspect account/model configuration") from None
                 try:
@@ -177,8 +198,16 @@ class ChatClient:
                     delay = 2 ** attempt
                 time.sleep(delay)
                 continue
-            except (ValueError, KeyError, IndexError, urllib.error.URLError, TimeoutError):
+            except (ValueError, KeyError, IndexError, TypeError, urllib.error.URLError,
+                    TimeoutError, ConnectionError, http.client.HTTPException) as exc:
+                error = error or ("invalid_json" if isinstance(exc, json.JSONDecodeError) else
+                         "schema_error" if isinstance(exc, (ValueError, KeyError, IndexError, TypeError)) else
+                         "network_error")
                 if attempt == 2:
-                    raise RuntimeError("Model call failed after 3 attempts (network/JSON/schema). No result scored.") from None
+                    raise RuntimeError(f"Model call failed after 3 attempts ({error}). No result scored.") from None
+            finally:
+                self.ledger.settle(attempt_id, usage, provider=self.provider,
+                    model=model, requested_model=self.model, request_id=request_id,
+                    finish_reason=finish, error=error, stage=kind)
             time.sleep(2 ** attempt)
         raise RuntimeError("Unreachable")

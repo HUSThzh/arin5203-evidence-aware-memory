@@ -1,0 +1,15 @@
+{
+  "review_type": "ai_assisted_not_human",
+  "decision_stage": "before revealing method mappings",
+  "citation_rubric_clarification": "Evaluate the cited span, not whether a citation ID merely exists. When a crucial relation is only in an immediately adjacent uncited question, mark uncertain because discourse-reference scope is debatable. When an essential independent fact (e.g. basketball) is absent from the cited turn, mark no. Date metadata attached to a cited turn is allowed.",
+  "revisions": [
+    {
+      "qid": "conv-42:52",
+      "field": "citations_support_answer",
+      "from": "yes",
+      "to": "uncertain",
+      "scope": "all six outputs, both methods still hidden",
+      "reason": "D25:4's third-time statement depends on uncited D25:3 to identify big-screen adaptation, and third screenings versus distinct works is not fully explicit. Preserve the full-context answer-support judgment and the frozen reference."
+    }
+  ]
+}

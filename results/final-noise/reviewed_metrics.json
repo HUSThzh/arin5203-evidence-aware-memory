@@ -1,0 +1,66 @@
+{
+  "status": "awaiting_review",
+  "warning": "Report reviewed denominators and selection; these need not represent the full dataset.",
+  "rows": [
+    {
+      "condition": "noise10",
+      "method": "baseline",
+      "n_insufficient_reviewed": 0,
+      "n_sufficient_reviewed": 0,
+      "unsupported_on_insufficient": null,
+      "false_abstention_on_sufficient": null,
+      "n_cited_reviewed": 0,
+      "citation_support_rate": null
+    },
+    {
+      "condition": "noise10",
+      "method": "evidence_aware",
+      "n_insufficient_reviewed": 0,
+      "n_sufficient_reviewed": 0,
+      "unsupported_on_insufficient": null,
+      "false_abstention_on_sufficient": null,
+      "n_cited_reviewed": 0,
+      "citation_support_rate": null
+    },
+    {
+      "condition": "noise2",
+      "method": "baseline",
+      "n_insufficient_reviewed": 0,
+      "n_sufficient_reviewed": 0,
+      "unsupported_on_insufficient": null,
+      "false_abstention_on_sufficient": null,
+      "n_cited_reviewed": 0,
+      "citation_support_rate": null
+    },
+    {
+      "condition": "noise2",
+      "method": "evidence_aware",
+      "n_insufficient_reviewed": 0,
+      "n_sufficient_reviewed": 0,
+      "unsupported_on_insufficient": null,
+      "false_abstention_on_sufficient": null,
+      "n_cited_reviewed": 0,
+      "citation_support_rate": null
+    },
+    {
+      "condition": "noise5",
+      "method": "baseline",
+      "n_insufficient_reviewed": 0,
+      "n_sufficient_reviewed": 0,
+      "unsupported_on_insufficient": null,
+      "false_abstention_on_sufficient": null,
+      "n_cited_reviewed": 0,
+      "citation_support_rate": null
+    },
+    {
+      "condition": "noise5",
+      "method": "evidence_aware",
+      "n_insufficient_reviewed": 0,
+      "n_sufficient_reviewed": 0,
+      "unsupported_on_insufficient": null,
+      "false_abstention_on_sufficient": null,
+      "n_cited_reviewed": 0,
+      "citation_support_rate": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "seed": 520317,
+  "manifest_id": "2c2fa2358c4aa593009c42e610d1dedfc9991dd60627bc629cda0aabf787bfb4",
+  "qid_selection_before_outputs": true,
+  "qids": [
+    "conv-30:12",
+    "conv-30:7",
+    "conv-42:20",
+    "conv-42:37",
+    "conv-42:52",
+    "conv-43:128",
+    "conv-43:152",
+    "conv-44:115",
+    "conv-48:129",
+    "conv-48:41",
+    "conv-49:3",
+    "conv-50:6"
+  ],
+  "conditions": [
+    "normal",
+    "evidence_removed",
+    "noisy"
+  ],
+  "methods": [
+    "baseline",
+    "evidence_aware"
+  ],
+  "planned_rows": 72,
+  "instruction": "Two team members independently annotate, then preserve judgments and adjudicate disagreements. Missing outputs are reported; do not silently replace sampled questions."
+}

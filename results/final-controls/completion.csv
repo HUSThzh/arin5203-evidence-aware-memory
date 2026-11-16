@@ -1,0 +1,5 @@
+condition,method,n_expected,n_success,n_missing_or_failed
+normal,baseline,24,24,0
+normal,evidence_aware,24,24,0
+normal,reminder,24,24,0
+normal,gate_only,24,24,0

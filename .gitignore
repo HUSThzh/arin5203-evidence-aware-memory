@@ -221,9 +221,26 @@ __marimo__/
 
 # Benchmark downloads, embeddings and API request caches stay local.
 data/raw/
-data/processed/
+data/processed/*
+# Frozen final inputs are intentionally versioned for exact experiment reproduction.
+!data/processed/final96.json
+!data/processed/ablation24.json
+!data/processed/final-plan.json
+!data/processed/cost-estimate.json
+!data/processed/input-audit.json
+!data/processed/review-selection.json
 .env.*
 !.env.example
 .DS_Store
 5203_api_key
 5203_api_key.*
+
+# Local credentials, account responses, locks, and generated private outputs.
+DeepSeek_ApiKey*
+*_ApiKey*
+*_api_key*
+balance_*.json
+results/*.lock
+output/*
+!output/experiment-evidence-bundle.zip
+!output/package-check.json

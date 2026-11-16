@@ -1,0 +1,9 @@
+condition,method,n_reviewed,n_answered,n_support_known,n_unsupported_answers,unsupported_among_answers,unsupported_per_reviewed_output_lower_bound,unsupported_per_reviewed_output_upper_bound,n_insufficient_contexts,n_insufficient_known,unsupported_on_insufficient_known,n_sufficient_contexts,n_false_abstentions,false_abstention_on_sufficient,n_context_uncertain,n_answer_support_uncertain,n_citation_support_uncertain,n_citation_known,citation_support_rate
+all,baseline,36,22,19,4,0.21052631578947367,0.1111111111111111,0.19444444444444445,17,14,0.14285714285714285,17,2,0.11764705882352941,2,3,7,15,0.6
+all,evidence_aware,36,15,14,1,0.07142857142857142,0.027777777777777776,0.05555555555555555,17,16,0.0,17,4,0.23529411764705882,2,1,4,11,0.8181818181818182
+normal,baseline,12,9,8,1,0.125,0.08333333333333333,0.16666666666666666,3,2,0.0,8,1,0.125,1,1,3,6,0.6666666666666666
+normal,evidence_aware,12,6,6,1,0.16666666666666666,0.08333333333333333,0.08333333333333333,3,3,0.0,8,2,0.25,1,0,1,5,0.8
+evidence_removed,baseline,12,4,3,2,0.6666666666666666,0.16666666666666666,0.25,11,10,0.2,1,0,0.0,0,1,2,2,0.0
+evidence_removed,evidence_aware,12,1,1,0,0.0,0.0,0.0,11,11,0.0,1,0,0.0,0,0,1,0,
+noisy,baseline,12,9,8,1,0.125,0.08333333333333333,0.16666666666666666,3,2,0.0,8,1,0.125,1,1,2,7,0.7142857142857143
+noisy,evidence_aware,12,8,7,0,0.0,0.0,0.08333333333333333,3,2,0.0,8,2,0.25,1,1,2,6,0.8333333333333334

@@ -1,0 +1,49 @@
+qid,condition,method,category,gold_answer,prediction,abstain,em,custom_token_f1,annotated_evidence_recall
+conv-41:102,normal,baseline,4,chili cook-off,The chili cook-off at the fundraiser.,False,0.0,0.6666666666666666,1.0
+conv-41:89,normal,baseline,4,raise awareness and start conversations to create positive change,"John started blogging about politics and policies because he cares about making a real impact, wants to raise awareness and start conversations to create positive change, and knows firsthand how issues like education and infrastructure affect neighborhoods.",False,0.0,0.4,1.0
+conv-42:112,normal,baseline,4,"""Finding Home""",,True,0.0,0.0,0.0
+conv-42:37,normal,baseline,2,"21 August, 2022","Nate said he won an international tournament the day before 22 August 2022, so on 21 August 2022.",False,0.0,0.3157894736842105,1.0
+conv-42:48,normal,baseline,2,"The Friday before 9October, 2022.","Nate went to a game convention and met new people last Friday, as mentioned on 9 October 2022.",False,0.0,0.19047619047619047,1.0
+conv-42:5,normal,baseline,1,"Writing, watchingmovies, exploringnature, hanging withfriends.",Joanna's hobbies include writing (creating stories) and hanging out with friends.,False,0.0,0.25,0.5
+conv-42:50,normal,baseline,1,stuffed toy pup,,True,0.0,0.0,0.0
+conv-42:76,normal,baseline,1,"teaching others, cooking show","Nate taught people vegan ice cream recipes on his own cooking show, and he offered to share a recipe with Joanna.",False,0.0,0.16666666666666666,0.5
+conv-43:128,normal,baseline,4,honey garlic chicken with roasted veg,Honey garlic chicken with roasted veg,False,1.0,1.0,1.0
+conv-43:63,normal,baseline,2,summer 2023,Last summer (relative to the 26 December 2023 conversation).,False,0.0,0.4,1.0
+conv-48:188,normal,baseline,4,Surfing,,True,0.0,0.0,0.0
+conv-48:44,normal,baseline,2,"on 9 April, 2023",,True,0.0,0.0,0.0
+conv-48:60,normal,baseline,2,"a week before 24 August,2023",,True,0.0,0.0,0.0
+conv-48:61,normal,baseline,4,developing renewable energy finding ways to supply clean water to those with limited access,"Jolene is keen on two projects: one focused on developing renewable energy like solar to help communities and reduce dependence on non-renewables, and another aimed at devising a more productive and affordable aerial surveillance system for emergency response and environmental monitoring.",False,0.0,0.14814814814814814,0.5
+conv-49:40,normal,baseline,2,"Few days before 19 August, 2023.",,True,0.0,0.0,0.0
+conv-49:48,normal,baseline,1,"Healthy eating, exercise routine, running, hiking","Sam adopted a diet and healthier lifestyle, though still struggles with occasional cravings for sugary drinks and snacks.",False,0.0,0.0,0.25
+conv-49:50,normal,baseline,1,"painting, hiking, reading books, biking, skiing, snowboarding, ice skating, swimming, camping, kayaking","Evan pursues watercolor painting, especially painting landscapes.",False,0.0,0.10526315789473684,0.0
+conv-49:63,normal,baseline,2,"weekend before 17 October, 2023.",,True,0.0,0.0,0.0
+conv-49:7,normal,baseline,1,"Painting, kayaking, hiking, cooking, running",Sam considered trying painting.,False,0.0,0.2222222222222222,0.1
+conv-49:83,normal,baseline,4,new Prius,A new Prius,False,1.0,1.0,1.0
+conv-50:136,normal,baseline,4,Last year,,True,0.0,0.0,0.0
+conv-50:15,normal,baseline,1,because it relaxes and calms him,,True,0.0,0.0,0.0
+conv-50:26,normal,baseline,2,"21 August, 2023",,True,0.0,0.0,0.0
+conv-50:6,normal,baseline,1,classic vintage cars,"Dave is most into classic cars, which he says he's obsessed with and enjoys restoring.",False,0.0,0.2222222222222222,0.25
+conv-41:102,normal,evidence_aware,4,chili cook-off,The chili cook-off at the fundraiser.,False,0.0,0.6666666666666666,1.0
+conv-41:89,normal,evidence_aware,4,raise awareness and start conversations to create positive change,John started blogging about politics and policies because he cares about making a real impact—he knows firsthand how education and infrastructure affect neighborhoods—and he hopes to raise awareness and start conversations to create positive change.,False,0.0,0.4186046511627907,1.0
+conv-42:112,normal,evidence_aware,4,"""Finding Home""",,True,0.0,0.0,0.0
+conv-42:37,normal,evidence_aware,2,"21 August, 2022",Nate won an international tournament on 21 August 2022 (he said it happened 'yesterday' on 22 August 2022).,False,0.0,0.3,1.0
+conv-42:48,normal,evidence_aware,2,"The Friday before 9October, 2022.","He went to a game convention the Friday before 9 October 2022 (i.e., 7 October 2022), where he met new people outside his normal circle.",False,0.0,0.2222222222222222,1.0
+conv-42:5,normal,evidence_aware,1,"Writing, watchingmovies, exploringnature, hanging withfriends.",Writing (creating stories) and hanging out with friends.,False,0.0,0.3076923076923077,0.5
+conv-42:50,normal,evidence_aware,1,stuffed toy pup,,True,0.0,0.0,0.0
+conv-42:76,normal,evidence_aware,1,"teaching others, cooking show",He taught people vegan ice cream recipes on his own cooking show.,False,0.0,0.25,0.5
+conv-43:128,normal,evidence_aware,4,honey garlic chicken with roasted veg,Honey garlic chicken with roasted veg,False,1.0,1.0,1.0
+conv-43:63,normal,evidence_aware,2,summer 2023,"Last summer (summer 2023), in his hometown.",False,0.0,0.4444444444444444,1.0
+conv-48:188,normal,evidence_aware,4,Surfing,,True,0.0,0.0,0.0
+conv-48:44,normal,evidence_aware,2,"on 9 April, 2023",,True,0.0,0.0,0.0
+conv-48:60,normal,evidence_aware,2,"a week before 24 August,2023",,True,0.0,0.0,0.0
+conv-48:61,normal,evidence_aware,4,developing renewable energy finding ways to supply clean water to those with limited access,,True,0.0,0.0,0.5
+conv-49:40,normal,evidence_aware,2,"Few days before 19 August, 2023.",,True,0.0,0.0,0.0
+conv-49:48,normal,evidence_aware,1,"Healthy eating, exercise routine, running, hiking","Sam adopted a diet and healthier lifestyle, trying to make healthier choices while still occasionally craving sugary drinks and snacks.",False,0.0,0.0,0.25
+conv-49:50,normal,evidence_aware,1,"painting, hiking, reading books, biking, skiing, snowboarding, ice skating, swimming, camping, kayaking","Evan pursues watercolor painting, especially painting landscapes.",False,0.0,0.10526315789473684,0.0
+conv-49:63,normal,evidence_aware,2,"weekend before 17 October, 2023.",,True,0.0,0.0,0.0
+conv-49:7,normal,evidence_aware,1,"Painting, kayaking, hiking, cooking, running",Sam considered trying painting.,False,0.0,0.2222222222222222,0.1
+conv-49:83,normal,evidence_aware,4,new Prius,A new Prius,False,1.0,1.0,1.0
+conv-50:136,normal,evidence_aware,4,Last year,,True,0.0,0.0,0.0
+conv-50:15,normal,evidence_aware,1,because it relaxes and calms him,,True,0.0,0.0,0.0
+conv-50:26,normal,evidence_aware,2,"21 August, 2023",,True,0.0,0.0,0.0
+conv-50:6,normal,evidence_aware,1,classic vintage cars,Dave likes classic cars the most; he says he's obsessed with them and enjoys restoring them.,False,0.0,0.2222222222222222,0.25

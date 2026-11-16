@@ -1,0 +1,7 @@
+condition,method,n_expected,n_success,n_missing_or_failed
+normal,baseline,96,96,0
+normal,evidence_aware,96,96,0
+evidence_removed,baseline,96,96,0
+evidence_removed,evidence_aware,96,96,0
+noisy,baseline,96,96,0
+noisy,evidence_aware,96,96,0

@@ -93,8 +93,8 @@ def evaluate(out_dir):
     write_csv(out / "summary.csv", rows)
     write_csv(out / "per_question.csv", per_question)
     # Never overwrite the user's annotations on reevaluation.
-    if not (out / "review.csv").exists():
-        write_csv(out / "review.csv", review)
+    from .analysis import merge_review
+    merge_review(out / "review.csv", review)
     save_json(out / "reviewed_metrics.json", reviewed_metrics(out / "review.csv"))
     plot(out / "comparison.png", rows)
     return rows
@@ -142,13 +142,13 @@ def plot(path, rows):
             values = [next(r[metric] for r in rows if r["condition"] == c and r["method"] == method) for c in conditions]
             axis.bar([i + offset for i in range(len(conditions))], [v if v is not None else float("nan") for v in values],
                      width=0.36, label=method.replace("_", " "), color=color)
-        axis.set_xticks(range(len(conditions)), [labels[c].replace(" ", "\n", 1) for c in conditions], fontsize=9)
+        axis.set_xticks(range(len(conditions)), [labels.get(c, c).replace(" ", "\n", 1) for c in conditions], fontsize=9)
         axis.set_ylim(0, 1)
         axis.set_title(title, fontsize=11)
         axis.spines[["top", "right"]].set_visible(False)
         axis.grid(axis="y", alpha=0.2)
         axis.set_axisbelow(True)
     axes[0].legend(fontsize=9)
-    fig.suptitle("LoCoMo pilot — descriptive results, no significance claim", fontsize=12)
+    fig.suptitle("LoCoMo subset - paired descriptive results", fontsize=12)
     fig.savefig(path, dpi=180)
     plt.close(fig)

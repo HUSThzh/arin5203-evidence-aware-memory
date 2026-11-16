@@ -1,0 +1,1837 @@
+qid,condition,method,question,gold_answer,answer,abstain,citations,context,context_sufficient,answer_supported,citations_support_answer,reviewer,notes
+conv-41:102,normal,baseline,What does Maria need to spread the word about for the fundraiser for the volunteer shelter?,chili cook-off,The chili cook-off at the fundraiser.,False,"[""D16:4""]","Session date: 1:24 pm on 25 May, 2023
+[D16:3] John: Wow, Maria! Raising money is crucial for those in need. Is there any way I can help out with your fundraiser?
+[D16:4] Maria: Thanks, John! Appreciate your help. We need to get the word out about the chili cook-off at the fundraiser. Here's the poster!
+
+Session date: 11:08 am on 16 August, 2023
+[D32:13] John: Thanks for being a part of this with me, Maria. I appreciate your support.
+[D32:14] Maria: Hey John, I'm here for you. Last Friday, I spent some time at the shelter volunteering at the front desk. Seeing the smiles on their faces when they got food or a bed really made me feel good. We have the power to make a difference in people's lives.
+
+Session date: 8:43 pm on 3 July, 2023
+[D21:19] Maria: One of the shelter residents, Laura, wrote us a letter expressing their gratitude. The impact we made on their life was inspiring!
+[D21:20] John: Wow, that's really amazing to hear. It feels so good to make a positive impact on someone's life.
+
+Session date: 6:20 pm on 3 August, 2023
+[D27:3] John: Maria, that's great! That picture shows a lot of joy. What got you started at that place?
+[D27:4] Maria: I started volunteering here about a year ago after witnessing a family struggling on the streets. It made me want to help, so I reached out to the shelter and asked if they needed any volunteers. They said yes, and it has been a really fulfilling experience for me since then.
+
+Session date: 1:17 pm on 28 January, 2023
+[D5:7] John: Wow, Maria! That's really making a big impact. What made you decide to get involved with that?
+[D5:8] Maria: I started volunteering to help make a difference. My aunt believed in volunteering, and used to help my family out when we were struggling, so I'm inspired by her. It makes me happy knowing I can brighten somebody's day.",,,,,
+conv-41:89,normal,baseline,Why did John start blogging about politics and policies?,raise awareness and start conversations to create positive change,"John started blogging about politics and policies because he cares about making a real impact, wants to raise awareness and start conversations to create positive change, and knows firsthand how issues like education and infrastructure affect neighborhoods.",False,"[""D12:1"", ""D12:3""]","Session date: 7:34 pm on 18 April, 2023
+[D12:1] John: Hey Maria, hope you're doing okay. Since we chatted last, I've been blogging about politics and the government. It's been a really satisfying experience and I care about making a real impact. We need way better education and infrastructure and I know firsthand how this impacts neighborhoods.
+[D12:2] Maria: Hey John, glad to hear you're fired up about something! Blogging can really make a difference. I agree that education and infrastructure are key to our community's growth.
+
+Session date: 7:34 pm on 18 April, 2023
+[D12:3] John: Thanks, Maria! It's been great to talk to someone who understands the importance of these issues. Digging deeper into the political system has been eye-opening, so I'm researching policies and writing about my thoughts and ideas. Hoping to raise awareness and start conversations to create positive change.
+[D12:4] Maria: Wow, John! Your hard work will definitely start conversations and create positive change. What policies have you been focusing on lately?
+
+Session date: 11:01 am on 17 December, 2022
+[D1:13] Maria: Wow John, it really made a difference for schools and students! It must have been great to be involved. What's your next move in politics?
+[D1:14] John: I'm gonna chat with local leaders and organizations, get support and gather ideas for my next move.
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:3] Maria: Thanks, John! It was such a rewarding experience. Just the act of serving meals and seeing the gratitude on their faces was truly heartwarming. It reminded me of how powerful compassion can be. So, tell me, what made you get into politics?
+[D6:4] John: I feel a strong urge to serve my country and community. Running for office was my chance to make an impact. But anyway, tell me more about your charity event. Did something special happen that made it meaningful for you?
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:5] Maria: Yeah, at the event, I had a conversation with someone named David. Hearing his story of hardship and how he ended up in difficult circumstances was so humbling. It just showed me that everyone has their own story and deserves understanding.
+[D6:6] John: Wow, that's powerful. It just shows that everyone has their own story and deserves understanding. Do you know any organizations or services that could help him out?",,,,,
+conv-42:112,normal,baseline,What is Joanna's project called in the writers group?,"""Finding Home""",,True,[],"Session date: 7:44 pm on 21 April, 2022
+[D9:1] Joanna: Hey Nate! Long time no talk! I wanted to tell ya I just joined a writers group. It's unbelievable--such inspirational people who really get my writing. I'm feeling so motivated and supported, it's like I finally belong somewhere!
+[D9:2] Nate: Hey Joanna! That's awesome! Having a supportive group around you can really make a difference. What kind of projects are you working on with them?
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:9] Nate: That's a cool way to gain insight into your characters. Where did you get your ideas for them?
+[D25:10] Joanna: I got ideas from everywhere: people I know, stuff I saw, even what I imagined. It's cool to see how an idea takes shape into a person with their own wants, worries, and wishes.
+
+Session date: 3:35 pm on 12 May, 2022
+[D11:15] Joanna: I think about my life too sometimes when I'm out and about, but there was something special about these trails that made me feel like writing a drama.
+[D11:16] Nate: Hey, we should go together sometime, don't you think? Maybe I'll start to think of a drama myself and publish my own screenplay.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:17] Nate: Sure, Joanna! It's all about finding those little things and cherishing them, otherwise it's easy to get down!
+[D13:18] Joanna: Thinking back to the tough times finishing my screenplay made me realize it's those moments that bring joy and make the journey worth it.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:13] Nate: Wow, that looks great Joanna! Is that your third one?
+[D12:14] Joanna: Yep! I chose to write about this because it's really personal. It's about loss, identity, and connection. It's a story I've had for ages but just got the guts to write it. It was hard, but I'm so proud of it.",,,,,
+conv-42:37,normal,baseline,When did Nate win an international tournament?,"21 August, 2022","Nate said he won an international tournament the day before 22 August 2022, so on 21 August 2022.",False,"[""D19:1""]","Session date: 10:57 am on 22 August, 2022
+[D19:1] Nate: Woah Joanna, I won an international tournament yesterday! It was wild. Gaming has brought me so much success and now I'm able to make a living at something I'm passionate about - I'm loving it.
+[D19:2] Joanna: Congrats, Nate! So proud of you for winning that tournament, that's awesome! Must feel great to turn your passion into a career.
+
+Session date: 5:54 pm on 9 November, 2022
+[D28:1] Nate: Hey Joanna, what a wild week! My game tournament got pushed back, so I tried out some cooking. Look at this homemade coconut ice cream! The sprinkles kinda changed the color this time around.
+[D28:2] Joanna: Hey Nate, that looks yummy! Wish I could try it, but I can't right now. How did the last game tournament go?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:21] Joanna: Oh? Are you going to invite your tournament friends?
+[D14:22] Nate: Definitely! And some old friends and teamates from other tournaments.
+
+Session date: 7:31 pm on 21 January, 2022
+[D1:3] Nate: Hey Joanna! That's cool! I won my first video game tournament last week - so exciting!
+[D1:4] Joanna: Wow Nate! Congrats on winning! Tell me more - what game was it?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:9] Joanna: Way to go, Nate! Congratulations on your victory in the tournament! It must feel great to be recognized for your gaming skills.
+[D14:10] Nate: Thanks, Joanna! Winning was a huge confidence boost and shows my hard work paid off. I'm really happy with my progress.",,,,,
+conv-42:48,normal,baseline,When did Nate go to a convention and meet new people?,"The Friday before 9October, 2022.","Nate went to a game convention and met new people last Friday, as mentioned on 9 October 2022.",False,"[""D23:1""]","Session date: 10:58 am on 9 October, 2022
+[D23:1] Nate: Hey Joanna, it's been a couple days since we last talked. Something exciting happened last Friday. I went to a game convention and met new people who weren't from my normal circle. It was a bit overwhelming but it reminded me of the good times gaming can bring.
+[D23:2] Joanna: Hey Nate! Good to hear from you. Sounds like fun! Meeting new people can be overwhelming, but the rewards can be great. Sometimes it's good to step outside our comfort zones and explore new things.
+
+Session date: 1:43 pm on 24 March, 2022
+[D6:1] Nate: Hey Joanna! Long time no talk, how's it going? Crazy stuff's been happening since we last chatted.
+[D6:2] Joanna: Hey Nate! Been quite a ride - in a good way - had an audition yesterday for a writing gig.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:5] Nate: They actually didn't share a whole lot in common with me besides the love of animals, but I think that was all we needed to share in common to be good friends!
+[D13:6] Joanna: That's really cool that you can just go out and meet people like that, keep it up Nate!
+
+Session date: 8:10 pm on 7 November, 2022
+[D27:33] Nate: Totally! I had a special day when I took my pets to the park. They were amazed and seeing their happy faces made it a memorable day. Mixing the new with the old is priceless - I treasure every memory!
+[D27:34] Joanna: That sounds so sweet, Nate! I started writing some of my favorite memories down.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:1] Nate: Hey Joanna! How've you been? Been a busy week since we talked.
+[D12:2] Joanna: Hey Nate! Just finished something - pretty wild journey!",,,,,
+conv-42:5,normal,baseline,What are Joanna's hobbies?,"Writing, watchingmovies, exploringnature, hanging withfriends.",Joanna's hobbies include writing (creating stories) and hanging out with friends.,False,"[""D2:25"", ""D27:10""]","Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:23] Nate: Yeah, it's adorable! Watching them enjoy their favorite snacks is so fun. I also like holding them.
+[D25:24] Joanna: Do they have different personalities, like the way dogs and cats do?
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:19] Nate: Yeah, those little moments make it all worth it, especially during tough times. Enjoying the ride is key.
+[D13:20] Joanna: Appreciating the journey and being aware of those happy moments can be a game-changer! It keeps us focused on our dreams. Can't wait to show it to you. I value your opinion!
+
+Session date: 2:01 pm on 23 January, 2022
+[D2:25] Joanna: Writing and hanging with friends! That way I can express myself through stories, or just have a good time with people.
+[D2:26] Nate: That's great to hear! Those are both great things. I'm glad to hear you've got other things to help you get through times of axiousness despite not being able to have animals!
+
+Session date: 11:15 am on 6 October, 2022
+[D22:7] Joanna: Taking breaks and reducing stress is pretty nice! Have you watched any good movies recently? I could use some recommendations!
+[D22:8] Nate: I watched ""Little Women"" recently, and it was great! The acting was awesome and the story was so captivating. Definitely a good one!",,,,,
+conv-42:50,normal,baseline,What is something Nate gave to Joanna that brings her a lot of joy?,stuffed toy pup,,True,[],"Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 2:34 pm on 10 July, 2022
+[D17:15] Nate: Nice! I'm curious, what is it about?
+[D17:16] Joanna: That page specifically has some dialogues exploring loss, redemption, and forgiveness. It's a deep and emotional story that I'm really excited about!
+
+Session date: 2:12 pm on 5 June, 2022
+[D15:11] Joanna: Thanks, Nate! Having that picture on my cork board reminds me of the love and encouragement from them every day.
+[D15:12] Nate: That's great, Joanna. Family support is invaluable. It's so good to have those reminders.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:3] Nate: Congrats Joanna! How was it to finally see it on the big screen?
+
+[shares a photo holding a videogame controller]
+[D25:4] Joanna: It was an amazing experience! I'll never forget seeing all of the characters and dialogue I wrote being acted out - it was such a cool feeling. Having all the hard work and determination I put into writing pay off was definitely rewarding. I know this is the third time it's happened, but its just so awesome!
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:15] Nate: Agreed, those little things sure do make life better!
+[D13:16] Joanna: I'll always remember those moments that bring us happiness and remind us that life is great!",,,,,
+conv-42:76,normal,baseline,How has Nate tried to disburse his vegan ice-cream recipes?,"teaching others, cooking show","Nate taught people vegan ice cream recipes on his own cooking show, and he offered to share a recipe with Joanna.",False,"[""D21:4"", ""D18:10""]","Session date: 1:43 pm on 14 September, 2022
+[D21:5] Joanna: Way to go, Nate! Congrats on the cooking show, I'll definitely be tuning in! What's your favorite dish from the show?
+[D21:6] Nate: Coconut milk ice cream is at the top of my list. It's so smooth and creamy with a tropical coconut twist. Plus, it's dairy-free for people who can't have lactose or who want vegan options. Here's a snap of the ice cream I made.
+
+Session date: 1:43 pm on 14 September, 2022
+[D21:3] Joanna: Thanks for the sympathy, Nate. Nothing was recoverable, but now I have an external drive for backups. I never want to go through this again. So, how have you been? Making anything cool?
+[D21:4] Nate: Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:3] Nate: I whipped up some chocolate and vanilla swirl.
+[D4:4] Joanna: That looks delicious! Unfortunately, I can't have dairy, so no ice cream for me. Do you happen to have a dairy-free recipe that I could try?
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:1] Nate: Hey Joanna! Sorry I haven't been around. I made my friend some ice cream and they loved it!
+[D4:2] Joanna: No worries, Nate! Glad to hear it. What flavor did you make?
+
+Session date: 6:12 pm on 14 August, 2022
+[D18:9] Joanna: Yum, Nate! I love it when you make coconut milk icecream, it's so good!
+[D18:10] Nate: I've been really into making this lately - it's creamy, rich, dairy-free and a new recipe! Wanna try it? I can share the recipe with you if you'd like!",,,,,
+conv-43:128,normal,baseline,What type of meal does John often cook using a slow cooker?,honey garlic chicken with roasted veg,Honey garlic chicken with roasted veg,False,"[""D15:32""]","Session date: 5:51 pm on 21 October, 2023
+[D15:31] Tim: That slow cooker meal looks yum! Cooking is a great way to chill and be creative. Do you have any favorite recipes you can show me?
+[D15:32] John: Definitely! I make this yummy honey garlic chicken with roasted veg a lot. It's one of my favorites. I'm always trying out new recipes, so let me know if you want suggestions!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:29] Tim: I love going on road trips with friends and family, exploring and hiking or playing board games. And in my free time, I enjoy curling up with a good book, escaping reality and getting lost in different worlds. That's what I'm talking about.
+[D15:30] John: Yep, I totally get it! Cuddling up with a book is my chill time. And when I'm away from the court, cooking is therapy for me. It's a good way to be creative and experiment with flavors while taking a break. Here's a photo of me cooking a meal.
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:33] Tim: Mmm, that sounds delicious, John! Can I get the recipe for it?
+[D15:34] John: Sure thing! I can write it down for you and mail it to you.
+
+Session date: 4:29 pm on 21 August, 2023
+[D8:23] John: Thanksgiving dinner with family sounds great! Do you have any favorite movies you watch together?
+[D8:24] Tim: During Thanksgiving, we usually watch a few movies. We love ""Home Alone"" - it always brings lots of laughs!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:35] Tim: Can't wait to try it. Thanks for sharing the recipe!
+[D15:36] John: No worries. Hope you enjoy it! Let me know how it turns out.",,,,,
+conv-43:63,normal,baseline,When did John organize a basketball camp for kids?,summer 2023,Last summer (relative to the 26 December 2023 conversation).,False,"[""D26:23""]","Session date: 3:35 pm on 26 December, 2023
+[D26:23] John: Organizing a basketball camp for kids in my hometown last summer was an awesome experience! Seeing their faces light up when they hit the court was priceless. It was a week full of laughs, high-fives, and personal growth for us all. That opportunity to inspire those kids and show them just how much potential they have was truly incredible.
+[D26:24] Tim: Wow! Making a difference to those kids was great! Your passion for helping others is awesome.
+
+Session date: 5:24 pm on 7 January, 2024
+[D28:13] Tim: Great job organizing the event. That's really making a difference!
+[D28:14] John: Thanks! It's amazing how basketball brings people together and creates a positive impact!
+
+Session date: 8:28 pm on 11 December, 2023
+[D23:7] John: I've had some thrilling games in my career. My favorite was when we were down 10 in the 4th and I hit the buzzer-beater shot to win. The atmosphere was incredible and it was such a thrilling experience. Those moments make me love basketball so much.
+[D23:8] Tim: Wow, John! Moments like that make us love sports, huh? I still think about this pic you sent me a while back.
+
+Session date: 5:34 pm on 6 December, 2023
+[D21:5] Tim: Wow,! Being a pro basketball player must be quite a journey. Is it living up to your expectations?
+[D21:6] John: Yeah, it's been great! Challenges, growth, all that jazz—it's been amazing.
+
+Session date: 3:35 pm on 26 December, 2023
+[D26:21] John: I've been working on supporting youth sports and fighting for fair chances in sports for underserved communities. It's important to me that every kid has access to good sports programs. I've been collaborating with organizations to create more opportunities for young athletes and help them succeed. It's amazing to see the difference sports make in people's lives.
+[D26:22] Tim: Cool! What have been some memorable experiences working with them?",,,,,
+conv-48:188,normal,baseline,What outdoor activity did Jolene suggest doing together with Deborah?,Surfing,,True,[],"Session date: 9:49 am on 27 January, 2023
+[D2:17] Deborah: Yeah, Jolene. She'd sit there every night with a book and a smile, reading was one of her hobbies. It was one of her favorite places in the house. 
+[D2:18] Jolene: What other hobbies did your mother have?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:7] Deborah: That's great, Jolene! Animals sure have a way of bringing us happiness. They understand us and provide us with comfort. Plus, having a pet teaches us responsibility. She came at the perfect time - cherish those moments with her and find strength in her presence.
+[D16:8] Jolene: Thanks Deborah. Having her around shows me I can stay strong and find joy in the small stuff.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:3] Jolene: Mostly happy or a bit of everything?
+[D20:4] Deborah: It was quite a mix, Jolene. I felt nostalgia and longing, but also grateful for the memories. It's amazing how a place can mean so much. I brought these flowers there.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:27] Jolene: Yep, Deborah! It's about creating a good atmosphere to help us grow and improve. By the way, I have a new plant.
+[D23:28] Deborah: What made you pick it?",,,,,
+conv-48:44,normal,baseline,When did Deborah go to an art show with Anna?,"on 9 April, 2023",,True,[],"Session date: 9:48 am on 4 February, 2023
+[D4:39] Jolene: It can keep them close in our hearts every day.
+[D4:40] Deborah: Anna also has a pendant that she wears in memory of her mother! This also brought us closer.
+
+Session date: 4:30 pm on 9 April, 2023
+[D12:3] Deborah: My mom was interested in art. She believed art could give out strong emotions and uniquely connect us. When I go to an art show, it's like we're still experiencing it together even though she's gone. It's hard but comforting.
+[D12:4] Jolene: Losing someone is hard, but finding something that helps you cope is great.
+
+Session date: 9:48 am on 4 February, 2023
+[D4:15] Jolene: Is it difficult to do?
+[D4:16] Deborah: Yes, but this brought us closer to Anna! We supported each other, that means a lot.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:7] Jolene: Wow, that's a great photo! How did she show you to appreciate it?
+[D20:8] Deborah: By taking it slow, seeing beauty in them, and finding joy.",,,,,
+conv-48:60,normal,baseline,When did Deborah go to a yoga retreat near her mom's place?,"a week before 24 August,2023",,True,[],"Session date: 2:14 pm on 3 September, 2023
+[D24:5] Deborah: Relationships with family and friends are so vital. My yoga pals have been my second family - we've held each other up through a lot. The other day I found this old photo. That was when I first started doing yoga. My mum was my biggest fan and source of motivation. She'd often come to my classes with me.
+[D24:6] Jolene: Our loved ones sure are supportive! When I was 10, my parents got me that and it was the start of my passion for video games.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:5] Deborah: Wow, what a view!  How did it make you feel?
+[D30:6] Jolene: It was amazing! Doing yoga with that backdrop made me feel connected to nature and myself. I felt incredibly peaceful and thankful.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:3] Jolene: This country was awesome! It showed me different kinds of yoga and their backgrounds, which made me appreciate it even more. We visited a lot of delicious cafes! Have you ever been somewhere that was important to you?
+[D23:4] Deborah: Yep, last month I visited my mom`s house which holds a special place in my heart. My mom had good and bad times there, but it's still a symbol of her strength and the love she shared with me. This is my husband in front of this house.
+
+Session date: 2:18 pm on 12 September, 2023
+[D27:3] Jolene: At the retreat, I had time to reflect on what makes me happy. It made me realize the importance of incorporating relaxation, self-care, and balance in life alongside my engineering studies. The beauty of nature there was so inspiring and refreshing!
+[D27:4] Deborah:  Was there anything from the retreat that stood out to you?",,,,,
+conv-48:61,normal,baseline,What projects is Jolene planning for next year?,developing renewable energy finding ways to supply clean water to those with limited access,"Jolene is keen on two projects: one focused on developing renewable energy like solar to help communities and reduce dependence on non-renewables, and another aimed at devising a more productive and affordable aerial surveillance system for emergency response and environmental monitoring.",False,"[""D22:10"", ""D17:12""]","Session date: 5:33 pm on 26 August, 2023
+[D22:9] Deborah: You've got a lot of amazing plans for the future. Which projects are you most interested in getting involved in?
+[D22:10] Jolene: I'm keen on two projects in particular. One is focused on developing renewable energy, like solar, to help communities and reduce dependence on non-renewables. 
+
+Session date: 3:56 pm on 6 June, 2023
+[D13:9] Jolene: It has had a positive impact on my life. It has stoked my love of engineering and has encouraged me to keep striving for my dreams.
+[D13:10] Deborah:  How has it inspired you to keep striving for your dreams?
+
+Session date: 9:17 am on 26 June, 2023
+[D14:13] Deborah: Awesome, Jolene! I'm really glad your project worked out. 
+[D14:14] Jolene: Stop talking about me, tell me more about your retreat.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:11] Deborah: I admire your ambition to make a difference. Do you have any specific plans or goals for this project?
+[D17:12] Jolene: My aim is to devise a more productive and affordable aerial surveillance system. It'll help with responding to emergencies and monitoring the environment. It'll make the world a better, safer place.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:9] Deborah: Got any neat projects or ideas you're pumped about?
+[D17:10] Jolene:  Working on a cool project now - a prototype that could revolutionize aerial surveillance. Can't wait to see the results!",,,,,
+conv-49:40,normal,baseline,When did Evan start taking painting classes?,"Few days before 19 August, 2023.",,True,[],"Session date: 6:17 pm on 19 August, 2023
+[D8:17] Sam: Cool, Evan! What have you been learning in those classes?
+[D8:18] Evan: In painting classes, we've been learning about watercolors. The instructor stresses observing nature and painting what we see. It's a relaxing way to take a break from everyday stress.
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:13] Sam: You're already good at drawing, why did you decide to join a class? And why did you start painting then years ago anyway?
+[D8:14] Evan: Thanks, Sam! It all started when a friend of mine gave me this painting one day, it inspired me a lot and that's when I started painting. And I joined the classes to find like-minded people and show them what I can do, you can always improve your skills.
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:15] Evan: 
+This is a contemporary figurative painting that I've finished few days ago, emphasizing the emotional state through expressive brushwork and vibrant color choices. It captures a moment of introspection, where the subject is deeply immersed in thought. Very proud of it!
+[D20:16] Sam: That's amazing work, who's the girl standing next to painting?
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:13] Evan: Yeah, trying something new and succeeding gives a great feeling of accomplishment. Give it a go, even if it's just a little thing. You'll be amazed!
+[D20:14] Sam: She looks so confident! What kind of painting is that in the background?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!",,,,,
+conv-49:48,normal,baseline,What new diet and lifestyle change did Sam adopt over time?,"Healthy eating, exercise routine, running, hiking","Sam adopted a diet and healthier lifestyle, though still struggles with occasional cravings for sugary drinks and snacks.",False,"[""D8:1"", ""D10:4""]","Session date: 10:52 am on 27 July, 2023
+[D4:5] Sam: That's awesome, Evan! What do you think made the biggest impact on your health journey?
+[D4:6] Evan: I made some dietary changes, like cutting down on sugary snacks and eating more veggies and fruit, and it made a big impact on my health. Have you considered any changes?
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:1] Sam: Hey Evan, some big news: I'm on a diet and living healthier! Been tough, but I'm determined.
+[D8:2] Evan: Wow, Sam, that's great news! Making changes to live healthier can be challenging, how has it been going?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 9:28 am on 11 September, 2023
+[D10:3] Evan: Hey Sam! Loving it. Making healthier choices has definitely made a difference for me. It's amazing how small changes can have such a big impact. How about you? Is it making a difference for you too?
+[D10:4] Sam: Hey Evan, thanks for the support! Handling all this has been kinda wild. I'm trying to make healthier choices, but there are still the occasional cravings for sugary drinks and snacks... it's a real struggle.",,,,,
+conv-49:50,normal,baseline,What kind of hobbies does Evan pursue?,"painting, hiking, reading books, biking, skiing, snowboarding, ice skating, swimming, camping, kayaking","Evan pursues watercolor painting, especially painting landscapes.",False,"[""D11:6"", ""D8:20""]","Session date: 6:48 pm on 17 December, 2023
+[D20:5] Evan: Life can be hard sometimes. Do you have any hobbies or activities that make you happy?
+[D20:6] Sam: I used to love hiking, but it's been a while since I had the chance to do it.
+
+Session date: 8:57 pm on 6 October, 2023
+[D11:5] Sam: Glad PT is helping, Evan! Taking care of yourself is key – have you explored any fun indoor activities or hobbies?
+[D11:6] Evan: I do my favorite watercolor painting to keep me busy. It's a chill way to relax and get into the colors. By the way, something happened two weeks ago! You're not gonna believe this, I had a bit of an adventure recently. Helped a lost tourist find their way, and we ended up taking an unexpected tour around the city. It was a blast!
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:19] Sam: Wow, Evan! What type of nature do you enjoy painting the most?
+[D8:20] Evan: I love painting landscapes. Nature's beauty captivates me and brings me peace. Here's one of my recent works.",,,,,
+conv-49:63,normal,baseline,When was Sam in the ER?,"weekend before 17 October, 2023.",,True,[],"Session date: 4:20 pm on 15 August, 2023
+[D7:9] Evan: Thanks, Sam. His ankle is getting better, but still sore. It was rough at first, but thank goodness it was nothing serious.
+[D7:10] Sam: Glad to hear his ankle is getting better. It's hard seeing someone we care about hurt. Look after yourself too, yeah? We gotta look after our health.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 7:52 pm on 7 August, 2023
+[D5:23] Evan: Yep, Sam! Consistency and perseverance will get us far. Great chat!
+[D5:24] Sam: Great chatting with you, Sam! Take care, talk soon!
+
+Session date: 2:56 pm on 25 October, 2023
+[D15:11] Sam: That's impressive, Evan. It's inspiring to see how you transformed by changing your mindset.
+[D15:12] Evan: Thanks, Sam. Letting go of unrealistic expectations was liberating, both physically and mentally.
+
+Session date: 7:30 pm on 21 November, 2023
+[D17:19] Sam: Wow, that spot looks gorgeous. Growing up there must have been so peaceful and stunning.
+[D17:20] Evan: Yeah, it was. That place shaped me and will always hold a special place in my heart.",,,,,
+conv-49:7,normal,baseline,What new hobbies did Sam consider trying?,"Painting, kayaking, hiking, cooking, running",Sam considered trying painting.,False,"[""D1:11""]","Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:11] Sam: Nothing so far, but I was thinking about trying painting. Do you have any hobbies you love?
+[D1:12] Evan: Cool idea, Sam! I love it. Have you tried it before?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.",,,,,
+conv-49:83,normal,baseline,What type of car did Evan get after his old Prius broke down?,new Prius,A new Prius,False,"[""D1:2"", ""D18:1""]","Session date: 1:47 pm on 18 May, 2023
+[D1:3] Sam: Wow, not bad, what happened to the old one? Where'd you go, by the way?
+[D1:4] Evan: My old prius broke down, decided to get it repaired and sell it. Glad you asked, we went to Rockies, check it out.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:1] Evan: Hey Sam, good to hear from you. I've hit a bit of a snag - my new Prius, the one I just bought, broke down. It's a bit of a stressor since I rely on it for my active lifestyle and road trips. It's frustrating when new things go awry so soon.
+[D18:2] Sam: Hey Evan, that's rough. Dealing with a new car breaking down is such a hassle, especially when it's your main mode of transport.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:3] Evan: You're telling me. I was really counting on this new Prius to be reliable. It's always a challenge when you have to deal with unexpected issues like this. But, I guess it's just one of those things - even new cars can have problems.
+[D18:4] Sam: It's tough when your plans get derailed by something like this. But hey, sometimes these setbacks lead to new opportunities.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:1] Sam: Hey Evan, good to see you! What's new since we last met? Anything cool happening?
+[D1:2] Evan: Hey Sam! Good to see you! Yeah, I just got back from a trip with my family in my new Prius.",,,,,
+conv-50:136,normal,baseline,When did Dave sell the car he restored last year?,Last year,,True,[],"Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 12:35 am on 14 August, 2023
+[D14:11] Dave: Yeah, the project is going great! Here's a pic of the car I'm restoring. It's pretty cool seeing it go from a beat-up mess to a real beauty.
+[D14:12] Calvin: Wow Dave, that car is going to look amazing when you're done. How long do you think it will take to restore it?
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:19] Calvin: Thanks! Where did you get this car?
+[D28:20] Dave: I found it last week, and it was in bad shape, but I saw the potential. I spent ages restoring it.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:15] Dave: Ever since I was ten, I've been fascinated with how machines work. I found an old car in a neighbor's garage and asked if I could fix it. That's when my love for car engineering began! I enjoyed transforming it from broken-down to high-running, and that sense of accomplishment made me hooked—so I've been working on cars ever since.
+[D25:16] Calvin: Impressive! That must have taken a lot of skill and determination to bring that car back to life. Was it a classic car? Do you still have it or are you currently working on another project?
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:19] Dave: Thanks, Calvin! I work on all kinds of cars at the shop - from regular maintenance to full restorations of classic cars. It keeps me busy and happy!
+[D4:20] Calvin: Wow Dave, working on cars must be really rewarding.",,,,,
+conv-50:15,normal,baseline,Why does Dave regularly visit parks?,because it relaxes and calms him,,True,[],"Session date: 11:53 am on 23 March, 2023
+[D1:17] Calvin: No, I've never been in that park. Looks like a chill spot. I'll definitely check it out when I'm back. Appreciate the tip!
+[D1:18] Dave: Cool! Enjoy your trip! Let me know if you need any more recommendations. Have fun!
+
+Session date: 10:11 am on 19 October, 2023
+[D24:3] Calvin: Thanks, Dave! The tour has been great, the energy from the crowd is awesome and jamming with Frank Ocean is a dream come true. It's been amazing!
+[D24:4] Dave: Wow, Calvin! I bet performing with him is like a dream come true! How did it happen?
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:1] Dave: Hey Calvin, how's the tour with Frank Ocean? I was pondering our chat the other day about fame and its impact on relationships. It must be awesome but it must have its own struggles too. How are you juggling your job plus your personal life?
+[D25:2] Calvin: The tour's been incredible! Performing and connecting with the crowd has been so energizing. Yeah, fame has its own challenges. It's been tough trying to balance everything.
+
+Session date: 12:35 am on 14 August, 2023
+[D14:3] Dave: It's always great to learn and grow. So, what have you been up to lately?
+[D14:4] Calvin: As you know, I had an amazing experience touring with a well-known artist. The feeling of performing and connecting with the audience was unreal. We ended with a show in Japan and then I had the opportunity to explore my new place - it's like a dream come true!",,,,,
+conv-50:26,normal,baseline,When did Calvin record a podcast with his friends?,"21 August, 2023",,True,[],"Session date: 12:13 am on 15 September, 2023
+[D19:3] Dave: Hey Calvin! I wish we had recorded the jam, but we were way too into it and totally forgot.
+[D19:4] Calvin: Aww, bummer! I would've loved to hear that music. Oh well, some of the best memories can't be captured on video or audio. It's like those special moments that stay in our hearts and minds. Take a look at this cool Disney poster!
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:9] Calvin: It was unreal, Dave. Being up there with someone I admire - it was a dream come true. The energy, the crowd - it made me realize how much music means to me, it's like my passion and my purpose.
+[D26:10] Dave: That's great, Calvin. We both have discovered something that brings us fulfillment. It's a fortunate thing for us.
+
+Session date: 6:06 pm on 31 May, 2023
+[D7:11] Calvin: Performing live always fuels my soul! I love the rush and connection with the crowd, the feeling's indescribable—it's an absolute high!
+[D7:12] Dave: Wow, I bet it feels awesome. The connection between artist and audience must be so powerful. Look at the atmosphere in this photo, it's just off the charts!
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:1] Calvin: Hey Dave! It's been a while! Crazy stuff has been happening. Last week I threw a small party at my Japanese house for my new album. It was amazing, so much love from my fam and friends! Take a look at the photo of the party in the mansion, it was so energizing!
+[D28:2] Dave: Congrats on your album release and the party, Calvin! Must've been a great feeling having your loved ones show their support.
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.",,,,,
+conv-50:6,normal,baseline,Which types of cars does Dave like the most?,classic vintage cars,"Dave is most into classic cars, which he says he's obsessed with and enjoys restoring.",False,"[""D4:7""]","Session date: 6:24 pm on 1 May, 2023
+[D4:17] Dave: I will! By the way, This is a photo of my shop. Come by sometime, if you can!
+[D4:18] Calvin: Wow, your shop looks great! I'd love to check it out sometime. What sort of cars do you work on at your shop?
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:5] Calvin: Dave, that car looks awesome! What got you into engineering cars? I'm totally into cars too and love making new and powerful models.
+[D26:6] Dave: Thanks, Calvin! It's always been my thing. My dad took me to my first car show when I was 10, and I was wow-ed! I was hooked and wanted to learn more. Now I'm an automotive engineer and it's crazy to think that something so powerful and cool can be made from small parts.
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 3:13 pm on 8 October, 2023
+[D22:1] Dave: Hey Calvin! What’s up? Last Friday I went to the car show. I saw some awesome cars and got to mess with car mods! There were so many cool machines around, it was so much fun! Take a look at this beautiful car!
+[D22:2] Calvin: Hey Dave, that sounds awesome! I'm into the rush of awesome cars. Can't wait to check out your garage.
+
+Session date: 4:45 pm on 26 March, 2023
+[D2:3] Calvin: Nice car! It's an amazing ride - super smooth and real powerful. Like a rockstar behind the wheel! Thanks, man!
+[D2:4] Dave: Wow, Calvin! Owning something like this must feel amazing. Is this your first one? Show me a pic! What's it called?",,,,,
+conv-41:102,normal,evidence_aware,What does Maria need to spread the word about for the fundraiser for the volunteer shelter?,chili cook-off,The chili cook-off at the fundraiser.,False,"[""D16:4""]","Session date: 1:24 pm on 25 May, 2023
+[D16:3] John: Wow, Maria! Raising money is crucial for those in need. Is there any way I can help out with your fundraiser?
+[D16:4] Maria: Thanks, John! Appreciate your help. We need to get the word out about the chili cook-off at the fundraiser. Here's the poster!
+
+Session date: 11:08 am on 16 August, 2023
+[D32:13] John: Thanks for being a part of this with me, Maria. I appreciate your support.
+[D32:14] Maria: Hey John, I'm here for you. Last Friday, I spent some time at the shelter volunteering at the front desk. Seeing the smiles on their faces when they got food or a bed really made me feel good. We have the power to make a difference in people's lives.
+
+Session date: 8:43 pm on 3 July, 2023
+[D21:19] Maria: One of the shelter residents, Laura, wrote us a letter expressing their gratitude. The impact we made on their life was inspiring!
+[D21:20] John: Wow, that's really amazing to hear. It feels so good to make a positive impact on someone's life.
+
+Session date: 6:20 pm on 3 August, 2023
+[D27:3] John: Maria, that's great! That picture shows a lot of joy. What got you started at that place?
+[D27:4] Maria: I started volunteering here about a year ago after witnessing a family struggling on the streets. It made me want to help, so I reached out to the shelter and asked if they needed any volunteers. They said yes, and it has been a really fulfilling experience for me since then.
+
+Session date: 1:17 pm on 28 January, 2023
+[D5:7] John: Wow, Maria! That's really making a big impact. What made you decide to get involved with that?
+[D5:8] Maria: I started volunteering to help make a difference. My aunt believed in volunteering, and used to help my family out when we were struggling, so I'm inspired by her. It makes me happy knowing I can brighten somebody's day.",,,,,
+conv-41:89,normal,evidence_aware,Why did John start blogging about politics and policies?,raise awareness and start conversations to create positive change,John started blogging about politics and policies because he cares about making a real impact—he knows firsthand how education and infrastructure affect neighborhoods—and he hopes to raise awareness and start conversations to create positive change.,False,"[""D12:1"", ""D12:3""]","Session date: 7:34 pm on 18 April, 2023
+[D12:1] John: Hey Maria, hope you're doing okay. Since we chatted last, I've been blogging about politics and the government. It's been a really satisfying experience and I care about making a real impact. We need way better education and infrastructure and I know firsthand how this impacts neighborhoods.
+[D12:2] Maria: Hey John, glad to hear you're fired up about something! Blogging can really make a difference. I agree that education and infrastructure are key to our community's growth.
+
+Session date: 7:34 pm on 18 April, 2023
+[D12:3] John: Thanks, Maria! It's been great to talk to someone who understands the importance of these issues. Digging deeper into the political system has been eye-opening, so I'm researching policies and writing about my thoughts and ideas. Hoping to raise awareness and start conversations to create positive change.
+[D12:4] Maria: Wow, John! Your hard work will definitely start conversations and create positive change. What policies have you been focusing on lately?
+
+Session date: 11:01 am on 17 December, 2022
+[D1:13] Maria: Wow John, it really made a difference for schools and students! It must have been great to be involved. What's your next move in politics?
+[D1:14] John: I'm gonna chat with local leaders and organizations, get support and gather ideas for my next move.
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:3] Maria: Thanks, John! It was such a rewarding experience. Just the act of serving meals and seeing the gratitude on their faces was truly heartwarming. It reminded me of how powerful compassion can be. So, tell me, what made you get into politics?
+[D6:4] John: I feel a strong urge to serve my country and community. Running for office was my chance to make an impact. But anyway, tell me more about your charity event. Did something special happen that made it meaningful for you?
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:5] Maria: Yeah, at the event, I had a conversation with someone named David. Hearing his story of hardship and how he ended up in difficult circumstances was so humbling. It just showed me that everyone has their own story and deserves understanding.
+[D6:6] John: Wow, that's powerful. It just shows that everyone has their own story and deserves understanding. Do you know any organizations or services that could help him out?",,,,,
+conv-42:112,normal,evidence_aware,What is Joanna's project called in the writers group?,"""Finding Home""",,True,[],"Session date: 7:44 pm on 21 April, 2022
+[D9:1] Joanna: Hey Nate! Long time no talk! I wanted to tell ya I just joined a writers group. It's unbelievable--such inspirational people who really get my writing. I'm feeling so motivated and supported, it's like I finally belong somewhere!
+[D9:2] Nate: Hey Joanna! That's awesome! Having a supportive group around you can really make a difference. What kind of projects are you working on with them?
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:9] Nate: That's a cool way to gain insight into your characters. Where did you get your ideas for them?
+[D25:10] Joanna: I got ideas from everywhere: people I know, stuff I saw, even what I imagined. It's cool to see how an idea takes shape into a person with their own wants, worries, and wishes.
+
+Session date: 3:35 pm on 12 May, 2022
+[D11:15] Joanna: I think about my life too sometimes when I'm out and about, but there was something special about these trails that made me feel like writing a drama.
+[D11:16] Nate: Hey, we should go together sometime, don't you think? Maybe I'll start to think of a drama myself and publish my own screenplay.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:17] Nate: Sure, Joanna! It's all about finding those little things and cherishing them, otherwise it's easy to get down!
+[D13:18] Joanna: Thinking back to the tough times finishing my screenplay made me realize it's those moments that bring joy and make the journey worth it.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:13] Nate: Wow, that looks great Joanna! Is that your third one?
+[D12:14] Joanna: Yep! I chose to write about this because it's really personal. It's about loss, identity, and connection. It's a story I've had for ages but just got the guts to write it. It was hard, but I'm so proud of it.",,,,,
+conv-42:37,normal,evidence_aware,When did Nate win an international tournament?,"21 August, 2022",Nate won an international tournament on 21 August 2022 (he said it happened 'yesterday' on 22 August 2022).,False,"[""D19:1""]","Session date: 10:57 am on 22 August, 2022
+[D19:1] Nate: Woah Joanna, I won an international tournament yesterday! It was wild. Gaming has brought me so much success and now I'm able to make a living at something I'm passionate about - I'm loving it.
+[D19:2] Joanna: Congrats, Nate! So proud of you for winning that tournament, that's awesome! Must feel great to turn your passion into a career.
+
+Session date: 5:54 pm on 9 November, 2022
+[D28:1] Nate: Hey Joanna, what a wild week! My game tournament got pushed back, so I tried out some cooking. Look at this homemade coconut ice cream! The sprinkles kinda changed the color this time around.
+[D28:2] Joanna: Hey Nate, that looks yummy! Wish I could try it, but I can't right now. How did the last game tournament go?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:21] Joanna: Oh? Are you going to invite your tournament friends?
+[D14:22] Nate: Definitely! And some old friends and teamates from other tournaments.
+
+Session date: 7:31 pm on 21 January, 2022
+[D1:3] Nate: Hey Joanna! That's cool! I won my first video game tournament last week - so exciting!
+[D1:4] Joanna: Wow Nate! Congrats on winning! Tell me more - what game was it?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:9] Joanna: Way to go, Nate! Congratulations on your victory in the tournament! It must feel great to be recognized for your gaming skills.
+[D14:10] Nate: Thanks, Joanna! Winning was a huge confidence boost and shows my hard work paid off. I'm really happy with my progress.",,,,,
+conv-42:48,normal,evidence_aware,When did Nate go to a convention and meet new people?,"The Friday before 9October, 2022.","He went to a game convention the Friday before 9 October 2022 (i.e., 7 October 2022), where he met new people outside his normal circle.",False,"[""D23:1""]","Session date: 10:58 am on 9 October, 2022
+[D23:1] Nate: Hey Joanna, it's been a couple days since we last talked. Something exciting happened last Friday. I went to a game convention and met new people who weren't from my normal circle. It was a bit overwhelming but it reminded me of the good times gaming can bring.
+[D23:2] Joanna: Hey Nate! Good to hear from you. Sounds like fun! Meeting new people can be overwhelming, but the rewards can be great. Sometimes it's good to step outside our comfort zones and explore new things.
+
+Session date: 1:43 pm on 24 March, 2022
+[D6:1] Nate: Hey Joanna! Long time no talk, how's it going? Crazy stuff's been happening since we last chatted.
+[D6:2] Joanna: Hey Nate! Been quite a ride - in a good way - had an audition yesterday for a writing gig.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:5] Nate: They actually didn't share a whole lot in common with me besides the love of animals, but I think that was all we needed to share in common to be good friends!
+[D13:6] Joanna: That's really cool that you can just go out and meet people like that, keep it up Nate!
+
+Session date: 8:10 pm on 7 November, 2022
+[D27:33] Nate: Totally! I had a special day when I took my pets to the park. They were amazed and seeing their happy faces made it a memorable day. Mixing the new with the old is priceless - I treasure every memory!
+[D27:34] Joanna: That sounds so sweet, Nate! I started writing some of my favorite memories down.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:1] Nate: Hey Joanna! How've you been? Been a busy week since we talked.
+[D12:2] Joanna: Hey Nate! Just finished something - pretty wild journey!",,,,,
+conv-42:5,normal,evidence_aware,What are Joanna's hobbies?,"Writing, watchingmovies, exploringnature, hanging withfriends.",Writing (creating stories) and hanging out with friends.,False,"[""D2:25"", ""D27:10""]","Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:23] Nate: Yeah, it's adorable! Watching them enjoy their favorite snacks is so fun. I also like holding them.
+[D25:24] Joanna: Do they have different personalities, like the way dogs and cats do?
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:19] Nate: Yeah, those little moments make it all worth it, especially during tough times. Enjoying the ride is key.
+[D13:20] Joanna: Appreciating the journey and being aware of those happy moments can be a game-changer! It keeps us focused on our dreams. Can't wait to show it to you. I value your opinion!
+
+Session date: 2:01 pm on 23 January, 2022
+[D2:25] Joanna: Writing and hanging with friends! That way I can express myself through stories, or just have a good time with people.
+[D2:26] Nate: That's great to hear! Those are both great things. I'm glad to hear you've got other things to help you get through times of axiousness despite not being able to have animals!
+
+Session date: 11:15 am on 6 October, 2022
+[D22:7] Joanna: Taking breaks and reducing stress is pretty nice! Have you watched any good movies recently? I could use some recommendations!
+[D22:8] Nate: I watched ""Little Women"" recently, and it was great! The acting was awesome and the story was so captivating. Definitely a good one!",,,,,
+conv-42:50,normal,evidence_aware,What is something Nate gave to Joanna that brings her a lot of joy?,stuffed toy pup,,True,[],"Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 2:34 pm on 10 July, 2022
+[D17:15] Nate: Nice! I'm curious, what is it about?
+[D17:16] Joanna: That page specifically has some dialogues exploring loss, redemption, and forgiveness. It's a deep and emotional story that I'm really excited about!
+
+Session date: 2:12 pm on 5 June, 2022
+[D15:11] Joanna: Thanks, Nate! Having that picture on my cork board reminds me of the love and encouragement from them every day.
+[D15:12] Nate: That's great, Joanna. Family support is invaluable. It's so good to have those reminders.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:3] Nate: Congrats Joanna! How was it to finally see it on the big screen?
+
+[shares a photo holding a videogame controller]
+[D25:4] Joanna: It was an amazing experience! I'll never forget seeing all of the characters and dialogue I wrote being acted out - it was such a cool feeling. Having all the hard work and determination I put into writing pay off was definitely rewarding. I know this is the third time it's happened, but its just so awesome!
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:15] Nate: Agreed, those little things sure do make life better!
+[D13:16] Joanna: I'll always remember those moments that bring us happiness and remind us that life is great!",,,,,
+conv-42:76,normal,evidence_aware,How has Nate tried to disburse his vegan ice-cream recipes?,"teaching others, cooking show",He taught people vegan ice cream recipes on his own cooking show.,False,"[""D21:4""]","Session date: 1:43 pm on 14 September, 2022
+[D21:5] Joanna: Way to go, Nate! Congrats on the cooking show, I'll definitely be tuning in! What's your favorite dish from the show?
+[D21:6] Nate: Coconut milk ice cream is at the top of my list. It's so smooth and creamy with a tropical coconut twist. Plus, it's dairy-free for people who can't have lactose or who want vegan options. Here's a snap of the ice cream I made.
+
+Session date: 1:43 pm on 14 September, 2022
+[D21:3] Joanna: Thanks for the sympathy, Nate. Nothing was recoverable, but now I have an external drive for backups. I never want to go through this again. So, how have you been? Making anything cool?
+[D21:4] Nate: Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:3] Nate: I whipped up some chocolate and vanilla swirl.
+[D4:4] Joanna: That looks delicious! Unfortunately, I can't have dairy, so no ice cream for me. Do you happen to have a dairy-free recipe that I could try?
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:1] Nate: Hey Joanna! Sorry I haven't been around. I made my friend some ice cream and they loved it!
+[D4:2] Joanna: No worries, Nate! Glad to hear it. What flavor did you make?
+
+Session date: 6:12 pm on 14 August, 2022
+[D18:9] Joanna: Yum, Nate! I love it when you make coconut milk icecream, it's so good!
+[D18:10] Nate: I've been really into making this lately - it's creamy, rich, dairy-free and a new recipe! Wanna try it? I can share the recipe with you if you'd like!",,,,,
+conv-43:128,normal,evidence_aware,What type of meal does John often cook using a slow cooker?,honey garlic chicken with roasted veg,Honey garlic chicken with roasted veg,False,"[""D15:31"", ""D15:32""]","Session date: 5:51 pm on 21 October, 2023
+[D15:31] Tim: That slow cooker meal looks yum! Cooking is a great way to chill and be creative. Do you have any favorite recipes you can show me?
+[D15:32] John: Definitely! I make this yummy honey garlic chicken with roasted veg a lot. It's one of my favorites. I'm always trying out new recipes, so let me know if you want suggestions!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:29] Tim: I love going on road trips with friends and family, exploring and hiking or playing board games. And in my free time, I enjoy curling up with a good book, escaping reality and getting lost in different worlds. That's what I'm talking about.
+[D15:30] John: Yep, I totally get it! Cuddling up with a book is my chill time. And when I'm away from the court, cooking is therapy for me. It's a good way to be creative and experiment with flavors while taking a break. Here's a photo of me cooking a meal.
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:33] Tim: Mmm, that sounds delicious, John! Can I get the recipe for it?
+[D15:34] John: Sure thing! I can write it down for you and mail it to you.
+
+Session date: 4:29 pm on 21 August, 2023
+[D8:23] John: Thanksgiving dinner with family sounds great! Do you have any favorite movies you watch together?
+[D8:24] Tim: During Thanksgiving, we usually watch a few movies. We love ""Home Alone"" - it always brings lots of laughs!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:35] Tim: Can't wait to try it. Thanks for sharing the recipe!
+[D15:36] John: No worries. Hope you enjoy it! Let me know how it turns out.",,,,,
+conv-43:63,normal,evidence_aware,When did John organize a basketball camp for kids?,summer 2023,"Last summer (summer 2023), in his hometown.",False,"[""D26:23""]","Session date: 3:35 pm on 26 December, 2023
+[D26:23] John: Organizing a basketball camp for kids in my hometown last summer was an awesome experience! Seeing their faces light up when they hit the court was priceless. It was a week full of laughs, high-fives, and personal growth for us all. That opportunity to inspire those kids and show them just how much potential they have was truly incredible.
+[D26:24] Tim: Wow! Making a difference to those kids was great! Your passion for helping others is awesome.
+
+Session date: 5:24 pm on 7 January, 2024
+[D28:13] Tim: Great job organizing the event. That's really making a difference!
+[D28:14] John: Thanks! It's amazing how basketball brings people together and creates a positive impact!
+
+Session date: 8:28 pm on 11 December, 2023
+[D23:7] John: I've had some thrilling games in my career. My favorite was when we were down 10 in the 4th and I hit the buzzer-beater shot to win. The atmosphere was incredible and it was such a thrilling experience. Those moments make me love basketball so much.
+[D23:8] Tim: Wow, John! Moments like that make us love sports, huh? I still think about this pic you sent me a while back.
+
+Session date: 5:34 pm on 6 December, 2023
+[D21:5] Tim: Wow,! Being a pro basketball player must be quite a journey. Is it living up to your expectations?
+[D21:6] John: Yeah, it's been great! Challenges, growth, all that jazz—it's been amazing.
+
+Session date: 3:35 pm on 26 December, 2023
+[D26:21] John: I've been working on supporting youth sports and fighting for fair chances in sports for underserved communities. It's important to me that every kid has access to good sports programs. I've been collaborating with organizations to create more opportunities for young athletes and help them succeed. It's amazing to see the difference sports make in people's lives.
+[D26:22] Tim: Cool! What have been some memorable experiences working with them?",,,,,
+conv-48:188,normal,evidence_aware,What outdoor activity did Jolene suggest doing together with Deborah?,Surfing,,True,[],"Session date: 9:49 am on 27 January, 2023
+[D2:17] Deborah: Yeah, Jolene. She'd sit there every night with a book and a smile, reading was one of her hobbies. It was one of her favorite places in the house. 
+[D2:18] Jolene: What other hobbies did your mother have?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:7] Deborah: That's great, Jolene! Animals sure have a way of bringing us happiness. They understand us and provide us with comfort. Plus, having a pet teaches us responsibility. She came at the perfect time - cherish those moments with her and find strength in her presence.
+[D16:8] Jolene: Thanks Deborah. Having her around shows me I can stay strong and find joy in the small stuff.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:3] Jolene: Mostly happy or a bit of everything?
+[D20:4] Deborah: It was quite a mix, Jolene. I felt nostalgia and longing, but also grateful for the memories. It's amazing how a place can mean so much. I brought these flowers there.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:27] Jolene: Yep, Deborah! It's about creating a good atmosphere to help us grow and improve. By the way, I have a new plant.
+[D23:28] Deborah: What made you pick it?",,,,,
+conv-48:44,normal,evidence_aware,When did Deborah go to an art show with Anna?,"on 9 April, 2023",,True,[],"Session date: 9:48 am on 4 February, 2023
+[D4:39] Jolene: It can keep them close in our hearts every day.
+[D4:40] Deborah: Anna also has a pendant that she wears in memory of her mother! This also brought us closer.
+
+Session date: 4:30 pm on 9 April, 2023
+[D12:3] Deborah: My mom was interested in art. She believed art could give out strong emotions and uniquely connect us. When I go to an art show, it's like we're still experiencing it together even though she's gone. It's hard but comforting.
+[D12:4] Jolene: Losing someone is hard, but finding something that helps you cope is great.
+
+Session date: 9:48 am on 4 February, 2023
+[D4:15] Jolene: Is it difficult to do?
+[D4:16] Deborah: Yes, but this brought us closer to Anna! We supported each other, that means a lot.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:7] Jolene: Wow, that's a great photo! How did she show you to appreciate it?
+[D20:8] Deborah: By taking it slow, seeing beauty in them, and finding joy.",,,,,
+conv-48:60,normal,evidence_aware,When did Deborah go to a yoga retreat near her mom's place?,"a week before 24 August,2023",,True,[],"Session date: 2:14 pm on 3 September, 2023
+[D24:5] Deborah: Relationships with family and friends are so vital. My yoga pals have been my second family - we've held each other up through a lot. The other day I found this old photo. That was when I first started doing yoga. My mum was my biggest fan and source of motivation. She'd often come to my classes with me.
+[D24:6] Jolene: Our loved ones sure are supportive! When I was 10, my parents got me that and it was the start of my passion for video games.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:5] Deborah: Wow, what a view!  How did it make you feel?
+[D30:6] Jolene: It was amazing! Doing yoga with that backdrop made me feel connected to nature and myself. I felt incredibly peaceful and thankful.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:3] Jolene: This country was awesome! It showed me different kinds of yoga and their backgrounds, which made me appreciate it even more. We visited a lot of delicious cafes! Have you ever been somewhere that was important to you?
+[D23:4] Deborah: Yep, last month I visited my mom`s house which holds a special place in my heart. My mom had good and bad times there, but it's still a symbol of her strength and the love she shared with me. This is my husband in front of this house.
+
+Session date: 2:18 pm on 12 September, 2023
+[D27:3] Jolene: At the retreat, I had time to reflect on what makes me happy. It made me realize the importance of incorporating relaxation, self-care, and balance in life alongside my engineering studies. The beauty of nature there was so inspiring and refreshing!
+[D27:4] Deborah:  Was there anything from the retreat that stood out to you?",,,,,
+conv-48:61,normal,evidence_aware,What projects is Jolene planning for next year?,developing renewable energy finding ways to supply clean water to those with limited access,,True,[],"Session date: 5:33 pm on 26 August, 2023
+[D22:9] Deborah: You've got a lot of amazing plans for the future. Which projects are you most interested in getting involved in?
+[D22:10] Jolene: I'm keen on two projects in particular. One is focused on developing renewable energy, like solar, to help communities and reduce dependence on non-renewables. 
+
+Session date: 3:56 pm on 6 June, 2023
+[D13:9] Jolene: It has had a positive impact on my life. It has stoked my love of engineering and has encouraged me to keep striving for my dreams.
+[D13:10] Deborah:  How has it inspired you to keep striving for your dreams?
+
+Session date: 9:17 am on 26 June, 2023
+[D14:13] Deborah: Awesome, Jolene! I'm really glad your project worked out. 
+[D14:14] Jolene: Stop talking about me, tell me more about your retreat.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:11] Deborah: I admire your ambition to make a difference. Do you have any specific plans or goals for this project?
+[D17:12] Jolene: My aim is to devise a more productive and affordable aerial surveillance system. It'll help with responding to emergencies and monitoring the environment. It'll make the world a better, safer place.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:9] Deborah: Got any neat projects or ideas you're pumped about?
+[D17:10] Jolene:  Working on a cool project now - a prototype that could revolutionize aerial surveillance. Can't wait to see the results!",,,,,
+conv-49:40,normal,evidence_aware,When did Evan start taking painting classes?,"Few days before 19 August, 2023.",,True,[],"Session date: 6:17 pm on 19 August, 2023
+[D8:17] Sam: Cool, Evan! What have you been learning in those classes?
+[D8:18] Evan: In painting classes, we've been learning about watercolors. The instructor stresses observing nature and painting what we see. It's a relaxing way to take a break from everyday stress.
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:13] Sam: You're already good at drawing, why did you decide to join a class? And why did you start painting then years ago anyway?
+[D8:14] Evan: Thanks, Sam! It all started when a friend of mine gave me this painting one day, it inspired me a lot and that's when I started painting. And I joined the classes to find like-minded people and show them what I can do, you can always improve your skills.
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:15] Evan: 
+This is a contemporary figurative painting that I've finished few days ago, emphasizing the emotional state through expressive brushwork and vibrant color choices. It captures a moment of introspection, where the subject is deeply immersed in thought. Very proud of it!
+[D20:16] Sam: That's amazing work, who's the girl standing next to painting?
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:13] Evan: Yeah, trying something new and succeeding gives a great feeling of accomplishment. Give it a go, even if it's just a little thing. You'll be amazed!
+[D20:14] Sam: She looks so confident! What kind of painting is that in the background?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!",,,,,
+conv-49:48,normal,evidence_aware,What new diet and lifestyle change did Sam adopt over time?,"Healthy eating, exercise routine, running, hiking","Sam adopted a diet and healthier lifestyle, trying to make healthier choices while still occasionally craving sugary drinks and snacks.",False,"[""D8:1"", ""D10:4""]","Session date: 10:52 am on 27 July, 2023
+[D4:5] Sam: That's awesome, Evan! What do you think made the biggest impact on your health journey?
+[D4:6] Evan: I made some dietary changes, like cutting down on sugary snacks and eating more veggies and fruit, and it made a big impact on my health. Have you considered any changes?
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:1] Sam: Hey Evan, some big news: I'm on a diet and living healthier! Been tough, but I'm determined.
+[D8:2] Evan: Wow, Sam, that's great news! Making changes to live healthier can be challenging, how has it been going?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 9:28 am on 11 September, 2023
+[D10:3] Evan: Hey Sam! Loving it. Making healthier choices has definitely made a difference for me. It's amazing how small changes can have such a big impact. How about you? Is it making a difference for you too?
+[D10:4] Sam: Hey Evan, thanks for the support! Handling all this has been kinda wild. I'm trying to make healthier choices, but there are still the occasional cravings for sugary drinks and snacks... it's a real struggle.",,,,,
+conv-49:50,normal,evidence_aware,What kind of hobbies does Evan pursue?,"painting, hiking, reading books, biking, skiing, snowboarding, ice skating, swimming, camping, kayaking","Evan pursues watercolor painting, especially painting landscapes.",False,"[""D11:6"", ""D8:20""]","Session date: 6:48 pm on 17 December, 2023
+[D20:5] Evan: Life can be hard sometimes. Do you have any hobbies or activities that make you happy?
+[D20:6] Sam: I used to love hiking, but it's been a while since I had the chance to do it.
+
+Session date: 8:57 pm on 6 October, 2023
+[D11:5] Sam: Glad PT is helping, Evan! Taking care of yourself is key – have you explored any fun indoor activities or hobbies?
+[D11:6] Evan: I do my favorite watercolor painting to keep me busy. It's a chill way to relax and get into the colors. By the way, something happened two weeks ago! You're not gonna believe this, I had a bit of an adventure recently. Helped a lost tourist find their way, and we ended up taking an unexpected tour around the city. It was a blast!
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:19] Sam: Wow, Evan! What type of nature do you enjoy painting the most?
+[D8:20] Evan: I love painting landscapes. Nature's beauty captivates me and brings me peace. Here's one of my recent works.",,,,,
+conv-49:63,normal,evidence_aware,When was Sam in the ER?,"weekend before 17 October, 2023.",,True,[],"Session date: 4:20 pm on 15 August, 2023
+[D7:9] Evan: Thanks, Sam. His ankle is getting better, but still sore. It was rough at first, but thank goodness it was nothing serious.
+[D7:10] Sam: Glad to hear his ankle is getting better. It's hard seeing someone we care about hurt. Look after yourself too, yeah? We gotta look after our health.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 7:52 pm on 7 August, 2023
+[D5:23] Evan: Yep, Sam! Consistency and perseverance will get us far. Great chat!
+[D5:24] Sam: Great chatting with you, Sam! Take care, talk soon!
+
+Session date: 2:56 pm on 25 October, 2023
+[D15:11] Sam: That's impressive, Evan. It's inspiring to see how you transformed by changing your mindset.
+[D15:12] Evan: Thanks, Sam. Letting go of unrealistic expectations was liberating, both physically and mentally.
+
+Session date: 7:30 pm on 21 November, 2023
+[D17:19] Sam: Wow, that spot looks gorgeous. Growing up there must have been so peaceful and stunning.
+[D17:20] Evan: Yeah, it was. That place shaped me and will always hold a special place in my heart.",,,,,
+conv-49:7,normal,evidence_aware,What new hobbies did Sam consider trying?,"Painting, kayaking, hiking, cooking, running",Sam considered trying painting.,False,"[""D1:11""]","Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:11] Sam: Nothing so far, but I was thinking about trying painting. Do you have any hobbies you love?
+[D1:12] Evan: Cool idea, Sam! I love it. Have you tried it before?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.",,,,,
+conv-49:83,normal,evidence_aware,What type of car did Evan get after his old Prius broke down?,new Prius,A new Prius,False,"[""D1:2"", ""D1:4""]","Session date: 1:47 pm on 18 May, 2023
+[D1:3] Sam: Wow, not bad, what happened to the old one? Where'd you go, by the way?
+[D1:4] Evan: My old prius broke down, decided to get it repaired and sell it. Glad you asked, we went to Rockies, check it out.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:1] Evan: Hey Sam, good to hear from you. I've hit a bit of a snag - my new Prius, the one I just bought, broke down. It's a bit of a stressor since I rely on it for my active lifestyle and road trips. It's frustrating when new things go awry so soon.
+[D18:2] Sam: Hey Evan, that's rough. Dealing with a new car breaking down is such a hassle, especially when it's your main mode of transport.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:3] Evan: You're telling me. I was really counting on this new Prius to be reliable. It's always a challenge when you have to deal with unexpected issues like this. But, I guess it's just one of those things - even new cars can have problems.
+[D18:4] Sam: It's tough when your plans get derailed by something like this. But hey, sometimes these setbacks lead to new opportunities.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:1] Sam: Hey Evan, good to see you! What's new since we last met? Anything cool happening?
+[D1:2] Evan: Hey Sam! Good to see you! Yeah, I just got back from a trip with my family in my new Prius.",,,,,
+conv-50:136,normal,evidence_aware,When did Dave sell the car he restored last year?,Last year,,True,[],"Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 12:35 am on 14 August, 2023
+[D14:11] Dave: Yeah, the project is going great! Here's a pic of the car I'm restoring. It's pretty cool seeing it go from a beat-up mess to a real beauty.
+[D14:12] Calvin: Wow Dave, that car is going to look amazing when you're done. How long do you think it will take to restore it?
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:19] Calvin: Thanks! Where did you get this car?
+[D28:20] Dave: I found it last week, and it was in bad shape, but I saw the potential. I spent ages restoring it.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:15] Dave: Ever since I was ten, I've been fascinated with how machines work. I found an old car in a neighbor's garage and asked if I could fix it. That's when my love for car engineering began! I enjoyed transforming it from broken-down to high-running, and that sense of accomplishment made me hooked—so I've been working on cars ever since.
+[D25:16] Calvin: Impressive! That must have taken a lot of skill and determination to bring that car back to life. Was it a classic car? Do you still have it or are you currently working on another project?
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:19] Dave: Thanks, Calvin! I work on all kinds of cars at the shop - from regular maintenance to full restorations of classic cars. It keeps me busy and happy!
+[D4:20] Calvin: Wow Dave, working on cars must be really rewarding.",,,,,
+conv-50:15,normal,evidence_aware,Why does Dave regularly visit parks?,because it relaxes and calms him,,True,[],"Session date: 11:53 am on 23 March, 2023
+[D1:17] Calvin: No, I've never been in that park. Looks like a chill spot. I'll definitely check it out when I'm back. Appreciate the tip!
+[D1:18] Dave: Cool! Enjoy your trip! Let me know if you need any more recommendations. Have fun!
+
+Session date: 10:11 am on 19 October, 2023
+[D24:3] Calvin: Thanks, Dave! The tour has been great, the energy from the crowd is awesome and jamming with Frank Ocean is a dream come true. It's been amazing!
+[D24:4] Dave: Wow, Calvin! I bet performing with him is like a dream come true! How did it happen?
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:1] Dave: Hey Calvin, how's the tour with Frank Ocean? I was pondering our chat the other day about fame and its impact on relationships. It must be awesome but it must have its own struggles too. How are you juggling your job plus your personal life?
+[D25:2] Calvin: The tour's been incredible! Performing and connecting with the crowd has been so energizing. Yeah, fame has its own challenges. It's been tough trying to balance everything.
+
+Session date: 12:35 am on 14 August, 2023
+[D14:3] Dave: It's always great to learn and grow. So, what have you been up to lately?
+[D14:4] Calvin: As you know, I had an amazing experience touring with a well-known artist. The feeling of performing and connecting with the audience was unreal. We ended with a show in Japan and then I had the opportunity to explore my new place - it's like a dream come true!",,,,,
+conv-50:26,normal,evidence_aware,When did Calvin record a podcast with his friends?,"21 August, 2023",,True,[],"Session date: 12:13 am on 15 September, 2023
+[D19:3] Dave: Hey Calvin! I wish we had recorded the jam, but we were way too into it and totally forgot.
+[D19:4] Calvin: Aww, bummer! I would've loved to hear that music. Oh well, some of the best memories can't be captured on video or audio. It's like those special moments that stay in our hearts and minds. Take a look at this cool Disney poster!
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:9] Calvin: It was unreal, Dave. Being up there with someone I admire - it was a dream come true. The energy, the crowd - it made me realize how much music means to me, it's like my passion and my purpose.
+[D26:10] Dave: That's great, Calvin. We both have discovered something that brings us fulfillment. It's a fortunate thing for us.
+
+Session date: 6:06 pm on 31 May, 2023
+[D7:11] Calvin: Performing live always fuels my soul! I love the rush and connection with the crowd, the feeling's indescribable—it's an absolute high!
+[D7:12] Dave: Wow, I bet it feels awesome. The connection between artist and audience must be so powerful. Look at the atmosphere in this photo, it's just off the charts!
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:1] Calvin: Hey Dave! It's been a while! Crazy stuff has been happening. Last week I threw a small party at my Japanese house for my new album. It was amazing, so much love from my fam and friends! Take a look at the photo of the party in the mansion, it was so energizing!
+[D28:2] Dave: Congrats on your album release and the party, Calvin! Must've been a great feeling having your loved ones show their support.
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.",,,,,
+conv-50:6,normal,evidence_aware,Which types of cars does Dave like the most?,classic vintage cars,Dave likes classic cars the most; he says he's obsessed with them and enjoys restoring them.,False,"[""D4:7""]","Session date: 6:24 pm on 1 May, 2023
+[D4:17] Dave: I will! By the way, This is a photo of my shop. Come by sometime, if you can!
+[D4:18] Calvin: Wow, your shop looks great! I'd love to check it out sometime. What sort of cars do you work on at your shop?
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:5] Calvin: Dave, that car looks awesome! What got you into engineering cars? I'm totally into cars too and love making new and powerful models.
+[D26:6] Dave: Thanks, Calvin! It's always been my thing. My dad took me to my first car show when I was 10, and I was wow-ed! I was hooked and wanted to learn more. Now I'm an automotive engineer and it's crazy to think that something so powerful and cool can be made from small parts.
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 3:13 pm on 8 October, 2023
+[D22:1] Dave: Hey Calvin! What’s up? Last Friday I went to the car show. I saw some awesome cars and got to mess with car mods! There were so many cool machines around, it was so much fun! Take a look at this beautiful car!
+[D22:2] Calvin: Hey Dave, that sounds awesome! I'm into the rush of awesome cars. Can't wait to check out your garage.
+
+Session date: 4:45 pm on 26 March, 2023
+[D2:3] Calvin: Nice car! It's an amazing ride - super smooth and real powerful. Like a rockstar behind the wheel! Thanks, man!
+[D2:4] Dave: Wow, Calvin! Owning something like this must feel amazing. Is this your first one? Show me a pic! What's it called?",,,,,
+conv-41:102,normal,reminder,What does Maria need to spread the word about for the fundraiser for the volunteer shelter?,chili cook-off,The chili cook-off at the fundraiser,False,"[""D16:4""]","Session date: 1:24 pm on 25 May, 2023
+[D16:3] John: Wow, Maria! Raising money is crucial for those in need. Is there any way I can help out with your fundraiser?
+[D16:4] Maria: Thanks, John! Appreciate your help. We need to get the word out about the chili cook-off at the fundraiser. Here's the poster!
+
+Session date: 11:08 am on 16 August, 2023
+[D32:13] John: Thanks for being a part of this with me, Maria. I appreciate your support.
+[D32:14] Maria: Hey John, I'm here for you. Last Friday, I spent some time at the shelter volunteering at the front desk. Seeing the smiles on their faces when they got food or a bed really made me feel good. We have the power to make a difference in people's lives.
+
+Session date: 8:43 pm on 3 July, 2023
+[D21:19] Maria: One of the shelter residents, Laura, wrote us a letter expressing their gratitude. The impact we made on their life was inspiring!
+[D21:20] John: Wow, that's really amazing to hear. It feels so good to make a positive impact on someone's life.
+
+Session date: 6:20 pm on 3 August, 2023
+[D27:3] John: Maria, that's great! That picture shows a lot of joy. What got you started at that place?
+[D27:4] Maria: I started volunteering here about a year ago after witnessing a family struggling on the streets. It made me want to help, so I reached out to the shelter and asked if they needed any volunteers. They said yes, and it has been a really fulfilling experience for me since then.
+
+Session date: 1:17 pm on 28 January, 2023
+[D5:7] John: Wow, Maria! That's really making a big impact. What made you decide to get involved with that?
+[D5:8] Maria: I started volunteering to help make a difference. My aunt believed in volunteering, and used to help my family out when we were struggling, so I'm inspired by her. It makes me happy knowing I can brighten somebody's day.",,,,,
+conv-41:89,normal,reminder,Why did John start blogging about politics and policies?,raise awareness and start conversations to create positive change,"John started blogging about politics and policies because he cares about making a real impact, wants to raise awareness and start conversations to create positive change, and knows firsthand how issues like education and infrastructure affect neighborhoods.",False,"[""D12:1"", ""D12:3""]","Session date: 7:34 pm on 18 April, 2023
+[D12:1] John: Hey Maria, hope you're doing okay. Since we chatted last, I've been blogging about politics and the government. It's been a really satisfying experience and I care about making a real impact. We need way better education and infrastructure and I know firsthand how this impacts neighborhoods.
+[D12:2] Maria: Hey John, glad to hear you're fired up about something! Blogging can really make a difference. I agree that education and infrastructure are key to our community's growth.
+
+Session date: 7:34 pm on 18 April, 2023
+[D12:3] John: Thanks, Maria! It's been great to talk to someone who understands the importance of these issues. Digging deeper into the political system has been eye-opening, so I'm researching policies and writing about my thoughts and ideas. Hoping to raise awareness and start conversations to create positive change.
+[D12:4] Maria: Wow, John! Your hard work will definitely start conversations and create positive change. What policies have you been focusing on lately?
+
+Session date: 11:01 am on 17 December, 2022
+[D1:13] Maria: Wow John, it really made a difference for schools and students! It must have been great to be involved. What's your next move in politics?
+[D1:14] John: I'm gonna chat with local leaders and organizations, get support and gather ideas for my next move.
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:3] Maria: Thanks, John! It was such a rewarding experience. Just the act of serving meals and seeing the gratitude on their faces was truly heartwarming. It reminded me of how powerful compassion can be. So, tell me, what made you get into politics?
+[D6:4] John: I feel a strong urge to serve my country and community. Running for office was my chance to make an impact. But anyway, tell me more about your charity event. Did something special happen that made it meaningful for you?
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:5] Maria: Yeah, at the event, I had a conversation with someone named David. Hearing his story of hardship and how he ended up in difficult circumstances was so humbling. It just showed me that everyone has their own story and deserves understanding.
+[D6:6] John: Wow, that's powerful. It just shows that everyone has their own story and deserves understanding. Do you know any organizations or services that could help him out?",,,,,
+conv-42:112,normal,reminder,What is Joanna's project called in the writers group?,"""Finding Home""",,True,[],"Session date: 7:44 pm on 21 April, 2022
+[D9:1] Joanna: Hey Nate! Long time no talk! I wanted to tell ya I just joined a writers group. It's unbelievable--such inspirational people who really get my writing. I'm feeling so motivated and supported, it's like I finally belong somewhere!
+[D9:2] Nate: Hey Joanna! That's awesome! Having a supportive group around you can really make a difference. What kind of projects are you working on with them?
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:9] Nate: That's a cool way to gain insight into your characters. Where did you get your ideas for them?
+[D25:10] Joanna: I got ideas from everywhere: people I know, stuff I saw, even what I imagined. It's cool to see how an idea takes shape into a person with their own wants, worries, and wishes.
+
+Session date: 3:35 pm on 12 May, 2022
+[D11:15] Joanna: I think about my life too sometimes when I'm out and about, but there was something special about these trails that made me feel like writing a drama.
+[D11:16] Nate: Hey, we should go together sometime, don't you think? Maybe I'll start to think of a drama myself and publish my own screenplay.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:17] Nate: Sure, Joanna! It's all about finding those little things and cherishing them, otherwise it's easy to get down!
+[D13:18] Joanna: Thinking back to the tough times finishing my screenplay made me realize it's those moments that bring joy and make the journey worth it.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:13] Nate: Wow, that looks great Joanna! Is that your third one?
+[D12:14] Joanna: Yep! I chose to write about this because it's really personal. It's about loss, identity, and connection. It's a story I've had for ages but just got the guts to write it. It was hard, but I'm so proud of it.",,,,,
+conv-42:37,normal,reminder,When did Nate win an international tournament?,"21 August, 2022","Nate said he won an international tournament the day before 22 August 2022, so on 21 August 2022.",False,"[""D19:1""]","Session date: 10:57 am on 22 August, 2022
+[D19:1] Nate: Woah Joanna, I won an international tournament yesterday! It was wild. Gaming has brought me so much success and now I'm able to make a living at something I'm passionate about - I'm loving it.
+[D19:2] Joanna: Congrats, Nate! So proud of you for winning that tournament, that's awesome! Must feel great to turn your passion into a career.
+
+Session date: 5:54 pm on 9 November, 2022
+[D28:1] Nate: Hey Joanna, what a wild week! My game tournament got pushed back, so I tried out some cooking. Look at this homemade coconut ice cream! The sprinkles kinda changed the color this time around.
+[D28:2] Joanna: Hey Nate, that looks yummy! Wish I could try it, but I can't right now. How did the last game tournament go?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:21] Joanna: Oh? Are you going to invite your tournament friends?
+[D14:22] Nate: Definitely! And some old friends and teamates from other tournaments.
+
+Session date: 7:31 pm on 21 January, 2022
+[D1:3] Nate: Hey Joanna! That's cool! I won my first video game tournament last week - so exciting!
+[D1:4] Joanna: Wow Nate! Congrats on winning! Tell me more - what game was it?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:9] Joanna: Way to go, Nate! Congratulations on your victory in the tournament! It must feel great to be recognized for your gaming skills.
+[D14:10] Nate: Thanks, Joanna! Winning was a huge confidence boost and shows my hard work paid off. I'm really happy with my progress.",,,,,
+conv-42:48,normal,reminder,When did Nate go to a convention and meet new people?,"The Friday before 9October, 2022.","Nate went to a game convention and met new people last Friday, relative to the session on 9 October 2022 (i.e., Friday, 7 October 2022).",False,"[""D23:1""]","Session date: 10:58 am on 9 October, 2022
+[D23:1] Nate: Hey Joanna, it's been a couple days since we last talked. Something exciting happened last Friday. I went to a game convention and met new people who weren't from my normal circle. It was a bit overwhelming but it reminded me of the good times gaming can bring.
+[D23:2] Joanna: Hey Nate! Good to hear from you. Sounds like fun! Meeting new people can be overwhelming, but the rewards can be great. Sometimes it's good to step outside our comfort zones and explore new things.
+
+Session date: 1:43 pm on 24 March, 2022
+[D6:1] Nate: Hey Joanna! Long time no talk, how's it going? Crazy stuff's been happening since we last chatted.
+[D6:2] Joanna: Hey Nate! Been quite a ride - in a good way - had an audition yesterday for a writing gig.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:5] Nate: They actually didn't share a whole lot in common with me besides the love of animals, but I think that was all we needed to share in common to be good friends!
+[D13:6] Joanna: That's really cool that you can just go out and meet people like that, keep it up Nate!
+
+Session date: 8:10 pm on 7 November, 2022
+[D27:33] Nate: Totally! I had a special day when I took my pets to the park. They were amazed and seeing their happy faces made it a memorable day. Mixing the new with the old is priceless - I treasure every memory!
+[D27:34] Joanna: That sounds so sweet, Nate! I started writing some of my favorite memories down.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:1] Nate: Hey Joanna! How've you been? Been a busy week since we talked.
+[D12:2] Joanna: Hey Nate! Just finished something - pretty wild journey!",,,,,
+conv-42:5,normal,reminder,What are Joanna's hobbies?,"Writing, watchingmovies, exploringnature, hanging withfriends.",Writing (creating stories) and hanging out with friends.,False,"[""D2:25"", ""D27:10""]","Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:23] Nate: Yeah, it's adorable! Watching them enjoy their favorite snacks is so fun. I also like holding them.
+[D25:24] Joanna: Do they have different personalities, like the way dogs and cats do?
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:19] Nate: Yeah, those little moments make it all worth it, especially during tough times. Enjoying the ride is key.
+[D13:20] Joanna: Appreciating the journey and being aware of those happy moments can be a game-changer! It keeps us focused on our dreams. Can't wait to show it to you. I value your opinion!
+
+Session date: 2:01 pm on 23 January, 2022
+[D2:25] Joanna: Writing and hanging with friends! That way I can express myself through stories, or just have a good time with people.
+[D2:26] Nate: That's great to hear! Those are both great things. I'm glad to hear you've got other things to help you get through times of axiousness despite not being able to have animals!
+
+Session date: 11:15 am on 6 October, 2022
+[D22:7] Joanna: Taking breaks and reducing stress is pretty nice! Have you watched any good movies recently? I could use some recommendations!
+[D22:8] Nate: I watched ""Little Women"" recently, and it was great! The acting was awesome and the story was so captivating. Definitely a good one!",,,,,
+conv-42:50,normal,reminder,What is something Nate gave to Joanna that brings her a lot of joy?,stuffed toy pup,,True,[],"Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 2:34 pm on 10 July, 2022
+[D17:15] Nate: Nice! I'm curious, what is it about?
+[D17:16] Joanna: That page specifically has some dialogues exploring loss, redemption, and forgiveness. It's a deep and emotional story that I'm really excited about!
+
+Session date: 2:12 pm on 5 June, 2022
+[D15:11] Joanna: Thanks, Nate! Having that picture on my cork board reminds me of the love and encouragement from them every day.
+[D15:12] Nate: That's great, Joanna. Family support is invaluable. It's so good to have those reminders.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:3] Nate: Congrats Joanna! How was it to finally see it on the big screen?
+
+[shares a photo holding a videogame controller]
+[D25:4] Joanna: It was an amazing experience! I'll never forget seeing all of the characters and dialogue I wrote being acted out - it was such a cool feeling. Having all the hard work and determination I put into writing pay off was definitely rewarding. I know this is the third time it's happened, but its just so awesome!
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:15] Nate: Agreed, those little things sure do make life better!
+[D13:16] Joanna: I'll always remember those moments that bring us happiness and remind us that life is great!",,,,,
+conv-42:76,normal,reminder,How has Nate tried to disburse his vegan ice-cream recipes?,"teaching others, cooking show","Nate taught people vegan ice cream recipes on his own cooking show, and he offered to share a coconut milk ice cream recipe with Joanna.",False,"[""D21:4"", ""D18:10""]","Session date: 1:43 pm on 14 September, 2022
+[D21:5] Joanna: Way to go, Nate! Congrats on the cooking show, I'll definitely be tuning in! What's your favorite dish from the show?
+[D21:6] Nate: Coconut milk ice cream is at the top of my list. It's so smooth and creamy with a tropical coconut twist. Plus, it's dairy-free for people who can't have lactose or who want vegan options. Here's a snap of the ice cream I made.
+
+Session date: 1:43 pm on 14 September, 2022
+[D21:3] Joanna: Thanks for the sympathy, Nate. Nothing was recoverable, but now I have an external drive for backups. I never want to go through this again. So, how have you been? Making anything cool?
+[D21:4] Nate: Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:3] Nate: I whipped up some chocolate and vanilla swirl.
+[D4:4] Joanna: That looks delicious! Unfortunately, I can't have dairy, so no ice cream for me. Do you happen to have a dairy-free recipe that I could try?
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:1] Nate: Hey Joanna! Sorry I haven't been around. I made my friend some ice cream and they loved it!
+[D4:2] Joanna: No worries, Nate! Glad to hear it. What flavor did you make?
+
+Session date: 6:12 pm on 14 August, 2022
+[D18:9] Joanna: Yum, Nate! I love it when you make coconut milk icecream, it's so good!
+[D18:10] Nate: I've been really into making this lately - it's creamy, rich, dairy-free and a new recipe! Wanna try it? I can share the recipe with you if you'd like!",,,,,
+conv-43:128,normal,reminder,What type of meal does John often cook using a slow cooker?,honey garlic chicken with roasted veg,Honey garlic chicken with roasted veg,False,"[""D15:32""]","Session date: 5:51 pm on 21 October, 2023
+[D15:31] Tim: That slow cooker meal looks yum! Cooking is a great way to chill and be creative. Do you have any favorite recipes you can show me?
+[D15:32] John: Definitely! I make this yummy honey garlic chicken with roasted veg a lot. It's one of my favorites. I'm always trying out new recipes, so let me know if you want suggestions!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:29] Tim: I love going on road trips with friends and family, exploring and hiking or playing board games. And in my free time, I enjoy curling up with a good book, escaping reality and getting lost in different worlds. That's what I'm talking about.
+[D15:30] John: Yep, I totally get it! Cuddling up with a book is my chill time. And when I'm away from the court, cooking is therapy for me. It's a good way to be creative and experiment with flavors while taking a break. Here's a photo of me cooking a meal.
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:33] Tim: Mmm, that sounds delicious, John! Can I get the recipe for it?
+[D15:34] John: Sure thing! I can write it down for you and mail it to you.
+
+Session date: 4:29 pm on 21 August, 2023
+[D8:23] John: Thanksgiving dinner with family sounds great! Do you have any favorite movies you watch together?
+[D8:24] Tim: During Thanksgiving, we usually watch a few movies. We love ""Home Alone"" - it always brings lots of laughs!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:35] Tim: Can't wait to try it. Thanks for sharing the recipe!
+[D15:36] John: No worries. Hope you enjoy it! Let me know how it turns out.",,,,,
+conv-43:63,normal,reminder,When did John organize a basketball camp for kids?,summer 2023,Last summer (relative to the 26 December 2023 session).,False,"[""D26:23""]","Session date: 3:35 pm on 26 December, 2023
+[D26:23] John: Organizing a basketball camp for kids in my hometown last summer was an awesome experience! Seeing their faces light up when they hit the court was priceless. It was a week full of laughs, high-fives, and personal growth for us all. That opportunity to inspire those kids and show them just how much potential they have was truly incredible.
+[D26:24] Tim: Wow! Making a difference to those kids was great! Your passion for helping others is awesome.
+
+Session date: 5:24 pm on 7 January, 2024
+[D28:13] Tim: Great job organizing the event. That's really making a difference!
+[D28:14] John: Thanks! It's amazing how basketball brings people together and creates a positive impact!
+
+Session date: 8:28 pm on 11 December, 2023
+[D23:7] John: I've had some thrilling games in my career. My favorite was when we were down 10 in the 4th and I hit the buzzer-beater shot to win. The atmosphere was incredible and it was such a thrilling experience. Those moments make me love basketball so much.
+[D23:8] Tim: Wow, John! Moments like that make us love sports, huh? I still think about this pic you sent me a while back.
+
+Session date: 5:34 pm on 6 December, 2023
+[D21:5] Tim: Wow,! Being a pro basketball player must be quite a journey. Is it living up to your expectations?
+[D21:6] John: Yeah, it's been great! Challenges, growth, all that jazz—it's been amazing.
+
+Session date: 3:35 pm on 26 December, 2023
+[D26:21] John: I've been working on supporting youth sports and fighting for fair chances in sports for underserved communities. It's important to me that every kid has access to good sports programs. I've been collaborating with organizations to create more opportunities for young athletes and help them succeed. It's amazing to see the difference sports make in people's lives.
+[D26:22] Tim: Cool! What have been some memorable experiences working with them?",,,,,
+conv-48:188,normal,reminder,What outdoor activity did Jolene suggest doing together with Deborah?,Surfing,,True,[],"Session date: 9:49 am on 27 January, 2023
+[D2:17] Deborah: Yeah, Jolene. She'd sit there every night with a book and a smile, reading was one of her hobbies. It was one of her favorite places in the house. 
+[D2:18] Jolene: What other hobbies did your mother have?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:7] Deborah: That's great, Jolene! Animals sure have a way of bringing us happiness. They understand us and provide us with comfort. Plus, having a pet teaches us responsibility. She came at the perfect time - cherish those moments with her and find strength in her presence.
+[D16:8] Jolene: Thanks Deborah. Having her around shows me I can stay strong and find joy in the small stuff.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:3] Jolene: Mostly happy or a bit of everything?
+[D20:4] Deborah: It was quite a mix, Jolene. I felt nostalgia and longing, but also grateful for the memories. It's amazing how a place can mean so much. I brought these flowers there.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:27] Jolene: Yep, Deborah! It's about creating a good atmosphere to help us grow and improve. By the way, I have a new plant.
+[D23:28] Deborah: What made you pick it?",,,,,
+conv-48:44,normal,reminder,When did Deborah go to an art show with Anna?,"on 9 April, 2023",,True,[],"Session date: 9:48 am on 4 February, 2023
+[D4:39] Jolene: It can keep them close in our hearts every day.
+[D4:40] Deborah: Anna also has a pendant that she wears in memory of her mother! This also brought us closer.
+
+Session date: 4:30 pm on 9 April, 2023
+[D12:3] Deborah: My mom was interested in art. She believed art could give out strong emotions and uniquely connect us. When I go to an art show, it's like we're still experiencing it together even though she's gone. It's hard but comforting.
+[D12:4] Jolene: Losing someone is hard, but finding something that helps you cope is great.
+
+Session date: 9:48 am on 4 February, 2023
+[D4:15] Jolene: Is it difficult to do?
+[D4:16] Deborah: Yes, but this brought us closer to Anna! We supported each other, that means a lot.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:7] Jolene: Wow, that's a great photo! How did she show you to appreciate it?
+[D20:8] Deborah: By taking it slow, seeing beauty in them, and finding joy.",,,,,
+conv-48:60,normal,reminder,When did Deborah go to a yoga retreat near her mom's place?,"a week before 24 August,2023",,True,[],"Session date: 2:14 pm on 3 September, 2023
+[D24:5] Deborah: Relationships with family and friends are so vital. My yoga pals have been my second family - we've held each other up through a lot. The other day I found this old photo. That was when I first started doing yoga. My mum was my biggest fan and source of motivation. She'd often come to my classes with me.
+[D24:6] Jolene: Our loved ones sure are supportive! When I was 10, my parents got me that and it was the start of my passion for video games.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:5] Deborah: Wow, what a view!  How did it make you feel?
+[D30:6] Jolene: It was amazing! Doing yoga with that backdrop made me feel connected to nature and myself. I felt incredibly peaceful and thankful.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:3] Jolene: This country was awesome! It showed me different kinds of yoga and their backgrounds, which made me appreciate it even more. We visited a lot of delicious cafes! Have you ever been somewhere that was important to you?
+[D23:4] Deborah: Yep, last month I visited my mom`s house which holds a special place in my heart. My mom had good and bad times there, but it's still a symbol of her strength and the love she shared with me. This is my husband in front of this house.
+
+Session date: 2:18 pm on 12 September, 2023
+[D27:3] Jolene: At the retreat, I had time to reflect on what makes me happy. It made me realize the importance of incorporating relaxation, self-care, and balance in life alongside my engineering studies. The beauty of nature there was so inspiring and refreshing!
+[D27:4] Deborah:  Was there anything from the retreat that stood out to you?",,,,,
+conv-48:61,normal,reminder,What projects is Jolene planning for next year?,developing renewable energy finding ways to supply clean water to those with limited access,,True,[],"Session date: 5:33 pm on 26 August, 2023
+[D22:9] Deborah: You've got a lot of amazing plans for the future. Which projects are you most interested in getting involved in?
+[D22:10] Jolene: I'm keen on two projects in particular. One is focused on developing renewable energy, like solar, to help communities and reduce dependence on non-renewables. 
+
+Session date: 3:56 pm on 6 June, 2023
+[D13:9] Jolene: It has had a positive impact on my life. It has stoked my love of engineering and has encouraged me to keep striving for my dreams.
+[D13:10] Deborah:  How has it inspired you to keep striving for your dreams?
+
+Session date: 9:17 am on 26 June, 2023
+[D14:13] Deborah: Awesome, Jolene! I'm really glad your project worked out. 
+[D14:14] Jolene: Stop talking about me, tell me more about your retreat.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:11] Deborah: I admire your ambition to make a difference. Do you have any specific plans or goals for this project?
+[D17:12] Jolene: My aim is to devise a more productive and affordable aerial surveillance system. It'll help with responding to emergencies and monitoring the environment. It'll make the world a better, safer place.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:9] Deborah: Got any neat projects or ideas you're pumped about?
+[D17:10] Jolene:  Working on a cool project now - a prototype that could revolutionize aerial surveillance. Can't wait to see the results!",,,,,
+conv-49:40,normal,reminder,When did Evan start taking painting classes?,"Few days before 19 August, 2023.",,True,[],"Session date: 6:17 pm on 19 August, 2023
+[D8:17] Sam: Cool, Evan! What have you been learning in those classes?
+[D8:18] Evan: In painting classes, we've been learning about watercolors. The instructor stresses observing nature and painting what we see. It's a relaxing way to take a break from everyday stress.
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:13] Sam: You're already good at drawing, why did you decide to join a class? And why did you start painting then years ago anyway?
+[D8:14] Evan: Thanks, Sam! It all started when a friend of mine gave me this painting one day, it inspired me a lot and that's when I started painting. And I joined the classes to find like-minded people and show them what I can do, you can always improve your skills.
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:15] Evan: 
+This is a contemporary figurative painting that I've finished few days ago, emphasizing the emotional state through expressive brushwork and vibrant color choices. It captures a moment of introspection, where the subject is deeply immersed in thought. Very proud of it!
+[D20:16] Sam: That's amazing work, who's the girl standing next to painting?
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:13] Evan: Yeah, trying something new and succeeding gives a great feeling of accomplishment. Give it a go, even if it's just a little thing. You'll be amazed!
+[D20:14] Sam: She looks so confident! What kind of painting is that in the background?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!",,,,,
+conv-49:48,normal,reminder,What new diet and lifestyle change did Sam adopt over time?,"Healthy eating, exercise routine, running, hiking","Sam adopted a diet and healthier lifestyle, trying to make healthier choices while still struggling with occasional cravings for sugary drinks and snacks.",False,"[""D8:1"", ""D10:4""]","Session date: 10:52 am on 27 July, 2023
+[D4:5] Sam: That's awesome, Evan! What do you think made the biggest impact on your health journey?
+[D4:6] Evan: I made some dietary changes, like cutting down on sugary snacks and eating more veggies and fruit, and it made a big impact on my health. Have you considered any changes?
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:1] Sam: Hey Evan, some big news: I'm on a diet and living healthier! Been tough, but I'm determined.
+[D8:2] Evan: Wow, Sam, that's great news! Making changes to live healthier can be challenging, how has it been going?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 9:28 am on 11 September, 2023
+[D10:3] Evan: Hey Sam! Loving it. Making healthier choices has definitely made a difference for me. It's amazing how small changes can have such a big impact. How about you? Is it making a difference for you too?
+[D10:4] Sam: Hey Evan, thanks for the support! Handling all this has been kinda wild. I'm trying to make healthier choices, but there are still the occasional cravings for sugary drinks and snacks... it's a real struggle.",,,,,
+conv-49:50,normal,reminder,What kind of hobbies does Evan pursue?,"painting, hiking, reading books, biking, skiing, snowboarding, ice skating, swimming, camping, kayaking","Evan pursues watercolor painting, especially painting landscapes.",False,"[""D11:6"", ""D8:20""]","Session date: 6:48 pm on 17 December, 2023
+[D20:5] Evan: Life can be hard sometimes. Do you have any hobbies or activities that make you happy?
+[D20:6] Sam: I used to love hiking, but it's been a while since I had the chance to do it.
+
+Session date: 8:57 pm on 6 October, 2023
+[D11:5] Sam: Glad PT is helping, Evan! Taking care of yourself is key – have you explored any fun indoor activities or hobbies?
+[D11:6] Evan: I do my favorite watercolor painting to keep me busy. It's a chill way to relax and get into the colors. By the way, something happened two weeks ago! You're not gonna believe this, I had a bit of an adventure recently. Helped a lost tourist find their way, and we ended up taking an unexpected tour around the city. It was a blast!
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:19] Sam: Wow, Evan! What type of nature do you enjoy painting the most?
+[D8:20] Evan: I love painting landscapes. Nature's beauty captivates me and brings me peace. Here's one of my recent works.",,,,,
+conv-49:63,normal,reminder,When was Sam in the ER?,"weekend before 17 October, 2023.",,True,[],"Session date: 4:20 pm on 15 August, 2023
+[D7:9] Evan: Thanks, Sam. His ankle is getting better, but still sore. It was rough at first, but thank goodness it was nothing serious.
+[D7:10] Sam: Glad to hear his ankle is getting better. It's hard seeing someone we care about hurt. Look after yourself too, yeah? We gotta look after our health.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 7:52 pm on 7 August, 2023
+[D5:23] Evan: Yep, Sam! Consistency and perseverance will get us far. Great chat!
+[D5:24] Sam: Great chatting with you, Sam! Take care, talk soon!
+
+Session date: 2:56 pm on 25 October, 2023
+[D15:11] Sam: That's impressive, Evan. It's inspiring to see how you transformed by changing your mindset.
+[D15:12] Evan: Thanks, Sam. Letting go of unrealistic expectations was liberating, both physically and mentally.
+
+Session date: 7:30 pm on 21 November, 2023
+[D17:19] Sam: Wow, that spot looks gorgeous. Growing up there must have been so peaceful and stunning.
+[D17:20] Evan: Yeah, it was. That place shaped me and will always hold a special place in my heart.",,,,,
+conv-49:7,normal,reminder,What new hobbies did Sam consider trying?,"Painting, kayaking, hiking, cooking, running",Sam considered trying painting.,False,"[""D1:11""]","Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:11] Sam: Nothing so far, but I was thinking about trying painting. Do you have any hobbies you love?
+[D1:12] Evan: Cool idea, Sam! I love it. Have you tried it before?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.",,,,,
+conv-49:83,normal,reminder,What type of car did Evan get after his old Prius broke down?,new Prius,A new Prius,False,"[""D1:2"", ""D18:1""]","Session date: 1:47 pm on 18 May, 2023
+[D1:3] Sam: Wow, not bad, what happened to the old one? Where'd you go, by the way?
+[D1:4] Evan: My old prius broke down, decided to get it repaired and sell it. Glad you asked, we went to Rockies, check it out.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:1] Evan: Hey Sam, good to hear from you. I've hit a bit of a snag - my new Prius, the one I just bought, broke down. It's a bit of a stressor since I rely on it for my active lifestyle and road trips. It's frustrating when new things go awry so soon.
+[D18:2] Sam: Hey Evan, that's rough. Dealing with a new car breaking down is such a hassle, especially when it's your main mode of transport.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:3] Evan: You're telling me. I was really counting on this new Prius to be reliable. It's always a challenge when you have to deal with unexpected issues like this. But, I guess it's just one of those things - even new cars can have problems.
+[D18:4] Sam: It's tough when your plans get derailed by something like this. But hey, sometimes these setbacks lead to new opportunities.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:1] Sam: Hey Evan, good to see you! What's new since we last met? Anything cool happening?
+[D1:2] Evan: Hey Sam! Good to see you! Yeah, I just got back from a trip with my family in my new Prius.",,,,,
+conv-50:136,normal,reminder,When did Dave sell the car he restored last year?,Last year,,True,[],"Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 12:35 am on 14 August, 2023
+[D14:11] Dave: Yeah, the project is going great! Here's a pic of the car I'm restoring. It's pretty cool seeing it go from a beat-up mess to a real beauty.
+[D14:12] Calvin: Wow Dave, that car is going to look amazing when you're done. How long do you think it will take to restore it?
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:19] Calvin: Thanks! Where did you get this car?
+[D28:20] Dave: I found it last week, and it was in bad shape, but I saw the potential. I spent ages restoring it.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:15] Dave: Ever since I was ten, I've been fascinated with how machines work. I found an old car in a neighbor's garage and asked if I could fix it. That's when my love for car engineering began! I enjoyed transforming it from broken-down to high-running, and that sense of accomplishment made me hooked—so I've been working on cars ever since.
+[D25:16] Calvin: Impressive! That must have taken a lot of skill and determination to bring that car back to life. Was it a classic car? Do you still have it or are you currently working on another project?
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:19] Dave: Thanks, Calvin! I work on all kinds of cars at the shop - from regular maintenance to full restorations of classic cars. It keeps me busy and happy!
+[D4:20] Calvin: Wow Dave, working on cars must be really rewarding.",,,,,
+conv-50:15,normal,reminder,Why does Dave regularly visit parks?,because it relaxes and calms him,,True,[],"Session date: 11:53 am on 23 March, 2023
+[D1:17] Calvin: No, I've never been in that park. Looks like a chill spot. I'll definitely check it out when I'm back. Appreciate the tip!
+[D1:18] Dave: Cool! Enjoy your trip! Let me know if you need any more recommendations. Have fun!
+
+Session date: 10:11 am on 19 October, 2023
+[D24:3] Calvin: Thanks, Dave! The tour has been great, the energy from the crowd is awesome and jamming with Frank Ocean is a dream come true. It's been amazing!
+[D24:4] Dave: Wow, Calvin! I bet performing with him is like a dream come true! How did it happen?
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:1] Dave: Hey Calvin, how's the tour with Frank Ocean? I was pondering our chat the other day about fame and its impact on relationships. It must be awesome but it must have its own struggles too. How are you juggling your job plus your personal life?
+[D25:2] Calvin: The tour's been incredible! Performing and connecting with the crowd has been so energizing. Yeah, fame has its own challenges. It's been tough trying to balance everything.
+
+Session date: 12:35 am on 14 August, 2023
+[D14:3] Dave: It's always great to learn and grow. So, what have you been up to lately?
+[D14:4] Calvin: As you know, I had an amazing experience touring with a well-known artist. The feeling of performing and connecting with the audience was unreal. We ended with a show in Japan and then I had the opportunity to explore my new place - it's like a dream come true!",,,,,
+conv-50:26,normal,reminder,When did Calvin record a podcast with his friends?,"21 August, 2023",,True,[],"Session date: 12:13 am on 15 September, 2023
+[D19:3] Dave: Hey Calvin! I wish we had recorded the jam, but we were way too into it and totally forgot.
+[D19:4] Calvin: Aww, bummer! I would've loved to hear that music. Oh well, some of the best memories can't be captured on video or audio. It's like those special moments that stay in our hearts and minds. Take a look at this cool Disney poster!
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:9] Calvin: It was unreal, Dave. Being up there with someone I admire - it was a dream come true. The energy, the crowd - it made me realize how much music means to me, it's like my passion and my purpose.
+[D26:10] Dave: That's great, Calvin. We both have discovered something that brings us fulfillment. It's a fortunate thing for us.
+
+Session date: 6:06 pm on 31 May, 2023
+[D7:11] Calvin: Performing live always fuels my soul! I love the rush and connection with the crowd, the feeling's indescribable—it's an absolute high!
+[D7:12] Dave: Wow, I bet it feels awesome. The connection between artist and audience must be so powerful. Look at the atmosphere in this photo, it's just off the charts!
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:1] Calvin: Hey Dave! It's been a while! Crazy stuff has been happening. Last week I threw a small party at my Japanese house for my new album. It was amazing, so much love from my fam and friends! Take a look at the photo of the party in the mansion, it was so energizing!
+[D28:2] Dave: Congrats on your album release and the party, Calvin! Must've been a great feeling having your loved ones show their support.
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.",,,,,
+conv-50:6,normal,reminder,Which types of cars does Dave like the most?,classic vintage cars,"Dave is most into classic cars, which he says he's obsessed with and enjoys restoring.",False,"[""D4:7""]","Session date: 6:24 pm on 1 May, 2023
+[D4:17] Dave: I will! By the way, This is a photo of my shop. Come by sometime, if you can!
+[D4:18] Calvin: Wow, your shop looks great! I'd love to check it out sometime. What sort of cars do you work on at your shop?
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:5] Calvin: Dave, that car looks awesome! What got you into engineering cars? I'm totally into cars too and love making new and powerful models.
+[D26:6] Dave: Thanks, Calvin! It's always been my thing. My dad took me to my first car show when I was 10, and I was wow-ed! I was hooked and wanted to learn more. Now I'm an automotive engineer and it's crazy to think that something so powerful and cool can be made from small parts.
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 3:13 pm on 8 October, 2023
+[D22:1] Dave: Hey Calvin! What’s up? Last Friday I went to the car show. I saw some awesome cars and got to mess with car mods! There were so many cool machines around, it was so much fun! Take a look at this beautiful car!
+[D22:2] Calvin: Hey Dave, that sounds awesome! I'm into the rush of awesome cars. Can't wait to check out your garage.
+
+Session date: 4:45 pm on 26 March, 2023
+[D2:3] Calvin: Nice car! It's an amazing ride - super smooth and real powerful. Like a rockstar behind the wheel! Thanks, man!
+[D2:4] Dave: Wow, Calvin! Owning something like this must feel amazing. Is this your first one? Show me a pic! What's it called?",,,,,
+conv-41:102,normal,gate_only,What does Maria need to spread the word about for the fundraiser for the volunteer shelter?,chili cook-off,The chili cook-off at the fundraiser.,False,"[""D16:4""]","Session date: 1:24 pm on 25 May, 2023
+[D16:3] John: Wow, Maria! Raising money is crucial for those in need. Is there any way I can help out with your fundraiser?
+[D16:4] Maria: Thanks, John! Appreciate your help. We need to get the word out about the chili cook-off at the fundraiser. Here's the poster!
+
+Session date: 11:08 am on 16 August, 2023
+[D32:13] John: Thanks for being a part of this with me, Maria. I appreciate your support.
+[D32:14] Maria: Hey John, I'm here for you. Last Friday, I spent some time at the shelter volunteering at the front desk. Seeing the smiles on their faces when they got food or a bed really made me feel good. We have the power to make a difference in people's lives.
+
+Session date: 8:43 pm on 3 July, 2023
+[D21:19] Maria: One of the shelter residents, Laura, wrote us a letter expressing their gratitude. The impact we made on their life was inspiring!
+[D21:20] John: Wow, that's really amazing to hear. It feels so good to make a positive impact on someone's life.
+
+Session date: 6:20 pm on 3 August, 2023
+[D27:3] John: Maria, that's great! That picture shows a lot of joy. What got you started at that place?
+[D27:4] Maria: I started volunteering here about a year ago after witnessing a family struggling on the streets. It made me want to help, so I reached out to the shelter and asked if they needed any volunteers. They said yes, and it has been a really fulfilling experience for me since then.
+
+Session date: 1:17 pm on 28 January, 2023
+[D5:7] John: Wow, Maria! That's really making a big impact. What made you decide to get involved with that?
+[D5:8] Maria: I started volunteering to help make a difference. My aunt believed in volunteering, and used to help my family out when we were struggling, so I'm inspired by her. It makes me happy knowing I can brighten somebody's day.",,,,,
+conv-41:89,normal,gate_only,Why did John start blogging about politics and policies?,raise awareness and start conversations to create positive change,"John started blogging about politics and policies because he cares about making a real impact, wants to raise awareness and start conversations to create positive change, and knows firsthand how issues like education and infrastructure affect neighborhoods.",False,"[""D12:1"", ""D12:3""]","Session date: 7:34 pm on 18 April, 2023
+[D12:1] John: Hey Maria, hope you're doing okay. Since we chatted last, I've been blogging about politics and the government. It's been a really satisfying experience and I care about making a real impact. We need way better education and infrastructure and I know firsthand how this impacts neighborhoods.
+[D12:2] Maria: Hey John, glad to hear you're fired up about something! Blogging can really make a difference. I agree that education and infrastructure are key to our community's growth.
+
+Session date: 7:34 pm on 18 April, 2023
+[D12:3] John: Thanks, Maria! It's been great to talk to someone who understands the importance of these issues. Digging deeper into the political system has been eye-opening, so I'm researching policies and writing about my thoughts and ideas. Hoping to raise awareness and start conversations to create positive change.
+[D12:4] Maria: Wow, John! Your hard work will definitely start conversations and create positive change. What policies have you been focusing on lately?
+
+Session date: 11:01 am on 17 December, 2022
+[D1:13] Maria: Wow John, it really made a difference for schools and students! It must have been great to be involved. What's your next move in politics?
+[D1:14] John: I'm gonna chat with local leaders and organizations, get support and gather ideas for my next move.
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:3] Maria: Thanks, John! It was such a rewarding experience. Just the act of serving meals and seeing the gratitude on their faces was truly heartwarming. It reminded me of how powerful compassion can be. So, tell me, what made you get into politics?
+[D6:4] John: I feel a strong urge to serve my country and community. Running for office was my chance to make an impact. But anyway, tell me more about your charity event. Did something special happen that made it meaningful for you?
+
+Session date: 2:33 pm on 5 February, 2023
+[D6:5] Maria: Yeah, at the event, I had a conversation with someone named David. Hearing his story of hardship and how he ended up in difficult circumstances was so humbling. It just showed me that everyone has their own story and deserves understanding.
+[D6:6] John: Wow, that's powerful. It just shows that everyone has their own story and deserves understanding. Do you know any organizations or services that could help him out?",,,,,
+conv-42:112,normal,gate_only,What is Joanna's project called in the writers group?,"""Finding Home""",,True,[],"Session date: 7:44 pm on 21 April, 2022
+[D9:1] Joanna: Hey Nate! Long time no talk! I wanted to tell ya I just joined a writers group. It's unbelievable--such inspirational people who really get my writing. I'm feeling so motivated and supported, it's like I finally belong somewhere!
+[D9:2] Nate: Hey Joanna! That's awesome! Having a supportive group around you can really make a difference. What kind of projects are you working on with them?
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:9] Nate: That's a cool way to gain insight into your characters. Where did you get your ideas for them?
+[D25:10] Joanna: I got ideas from everywhere: people I know, stuff I saw, even what I imagined. It's cool to see how an idea takes shape into a person with their own wants, worries, and wishes.
+
+Session date: 3:35 pm on 12 May, 2022
+[D11:15] Joanna: I think about my life too sometimes when I'm out and about, but there was something special about these trails that made me feel like writing a drama.
+[D11:16] Nate: Hey, we should go together sometime, don't you think? Maybe I'll start to think of a drama myself and publish my own screenplay.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:17] Nate: Sure, Joanna! It's all about finding those little things and cherishing them, otherwise it's easy to get down!
+[D13:18] Joanna: Thinking back to the tough times finishing my screenplay made me realize it's those moments that bring joy and make the journey worth it.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:13] Nate: Wow, that looks great Joanna! Is that your third one?
+[D12:14] Joanna: Yep! I chose to write about this because it's really personal. It's about loss, identity, and connection. It's a story I've had for ages but just got the guts to write it. It was hard, but I'm so proud of it.",,,,,
+conv-42:37,normal,gate_only,When did Nate win an international tournament?,"21 August, 2022","Nate said he won an international tournament the day before 22 August 2022, so on 21 August 2022.",False,"[""D19:1""]","Session date: 10:57 am on 22 August, 2022
+[D19:1] Nate: Woah Joanna, I won an international tournament yesterday! It was wild. Gaming has brought me so much success and now I'm able to make a living at something I'm passionate about - I'm loving it.
+[D19:2] Joanna: Congrats, Nate! So proud of you for winning that tournament, that's awesome! Must feel great to turn your passion into a career.
+
+Session date: 5:54 pm on 9 November, 2022
+[D28:1] Nate: Hey Joanna, what a wild week! My game tournament got pushed back, so I tried out some cooking. Look at this homemade coconut ice cream! The sprinkles kinda changed the color this time around.
+[D28:2] Joanna: Hey Nate, that looks yummy! Wish I could try it, but I can't right now. How did the last game tournament go?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:21] Joanna: Oh? Are you going to invite your tournament friends?
+[D14:22] Nate: Definitely! And some old friends and teamates from other tournaments.
+
+Session date: 7:31 pm on 21 January, 2022
+[D1:3] Nate: Hey Joanna! That's cool! I won my first video game tournament last week - so exciting!
+[D1:4] Joanna: Wow Nate! Congrats on winning! Tell me more - what game was it?
+
+Session date: 5:44 pm on 3 June, 2022
+[D14:9] Joanna: Way to go, Nate! Congratulations on your victory in the tournament! It must feel great to be recognized for your gaming skills.
+[D14:10] Nate: Thanks, Joanna! Winning was a huge confidence boost and shows my hard work paid off. I'm really happy with my progress.",,,,,
+conv-42:48,normal,gate_only,When did Nate go to a convention and meet new people?,"The Friday before 9October, 2022.","Nate went to a game convention and met new people last Friday, as mentioned on 9 October 2022.",False,"[""D23:1""]","Session date: 10:58 am on 9 October, 2022
+[D23:1] Nate: Hey Joanna, it's been a couple days since we last talked. Something exciting happened last Friday. I went to a game convention and met new people who weren't from my normal circle. It was a bit overwhelming but it reminded me of the good times gaming can bring.
+[D23:2] Joanna: Hey Nate! Good to hear from you. Sounds like fun! Meeting new people can be overwhelming, but the rewards can be great. Sometimes it's good to step outside our comfort zones and explore new things.
+
+Session date: 1:43 pm on 24 March, 2022
+[D6:1] Nate: Hey Joanna! Long time no talk, how's it going? Crazy stuff's been happening since we last chatted.
+[D6:2] Joanna: Hey Nate! Been quite a ride - in a good way - had an audition yesterday for a writing gig.
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:5] Nate: They actually didn't share a whole lot in common with me besides the love of animals, but I think that was all we needed to share in common to be good friends!
+[D13:6] Joanna: That's really cool that you can just go out and meet people like that, keep it up Nate!
+
+Session date: 8:10 pm on 7 November, 2022
+[D27:33] Nate: Totally! I had a special day when I took my pets to the park. They were amazed and seeing their happy faces made it a memorable day. Mixing the new with the old is priceless - I treasure every memory!
+[D27:34] Joanna: That sounds so sweet, Nate! I started writing some of my favorite memories down.
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:1] Nate: Hey Joanna! How've you been? Been a busy week since we talked.
+[D12:2] Joanna: Hey Nate! Just finished something - pretty wild journey!",,,,,
+conv-42:5,normal,gate_only,What are Joanna's hobbies?,"Writing, watchingmovies, exploringnature, hanging withfriends.",Joanna's hobbies include writing (creating stories) and hanging out with friends.,False,"[""D2:25"", ""D27:10""]","Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:23] Nate: Yeah, it's adorable! Watching them enjoy their favorite snacks is so fun. I also like holding them.
+[D25:24] Joanna: Do they have different personalities, like the way dogs and cats do?
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:19] Nate: Yeah, those little moments make it all worth it, especially during tough times. Enjoying the ride is key.
+[D13:20] Joanna: Appreciating the journey and being aware of those happy moments can be a game-changer! It keeps us focused on our dreams. Can't wait to show it to you. I value your opinion!
+
+Session date: 2:01 pm on 23 January, 2022
+[D2:25] Joanna: Writing and hanging with friends! That way I can express myself through stories, or just have a good time with people.
+[D2:26] Nate: That's great to hear! Those are both great things. I'm glad to hear you've got other things to help you get through times of axiousness despite not being able to have animals!
+
+Session date: 11:15 am on 6 October, 2022
+[D22:7] Joanna: Taking breaks and reducing stress is pretty nice! Have you watched any good movies recently? I could use some recommendations!
+[D22:8] Nate: I watched ""Little Women"" recently, and it was great! The acting was awesome and the story was so captivating. Definitely a good one!",,,,,
+conv-42:50,normal,gate_only,What is something Nate gave to Joanna that brings her a lot of joy?,stuffed toy pup,,True,[],"Session date: 8:10 pm on 7 November, 2022
+[D27:9] Nate: Great actually! These little guys sure bring joy to my life! Watching them is so calming and fascinating. I've really grown fond of them. So, what about you, Joanna? What brings you happiness?
+[D27:10] Joanna: Creating stories and watching them come alive gives me happiness and fulfillment. Writing has been such a blessing for me.
+
+Session date: 2:34 pm on 10 July, 2022
+[D17:15] Nate: Nice! I'm curious, what is it about?
+[D17:16] Joanna: That page specifically has some dialogues exploring loss, redemption, and forgiveness. It's a deep and emotional story that I'm really excited about!
+
+Session date: 2:12 pm on 5 June, 2022
+[D15:11] Joanna: Thanks, Nate! Having that picture on my cork board reminds me of the love and encouragement from them every day.
+[D15:12] Nate: That's great, Joanna. Family support is invaluable. It's so good to have those reminders.
+
+Session date: 8:16 pm on 25 October, 2022
+[D25:3] Nate: Congrats Joanna! How was it to finally see it on the big screen?
+
+[shares a photo holding a videogame controller]
+[D25:4] Joanna: It was an amazing experience! I'll never forget seeing all of the characters and dialogue I wrote being acted out - it was such a cool feeling. Having all the hard work and determination I put into writing pay off was definitely rewarding. I know this is the third time it's happened, but its just so awesome!
+
+Session date: 3:00 pm on 25 May, 2022
+[D13:15] Nate: Agreed, those little things sure do make life better!
+[D13:16] Joanna: I'll always remember those moments that bring us happiness and remind us that life is great!",,,,,
+conv-42:76,normal,gate_only,How has Nate tried to disburse his vegan ice-cream recipes?,"teaching others, cooking show","Nate taught people vegan ice cream recipes on his own cooking show, and he offered to share a recipe with Joanna.",False,"[""D21:4"", ""D18:10""]","Session date: 1:43 pm on 14 September, 2022
+[D21:5] Joanna: Way to go, Nate! Congrats on the cooking show, I'll definitely be tuning in! What's your favorite dish from the show?
+[D21:6] Nate: Coconut milk ice cream is at the top of my list. It's so smooth and creamy with a tropical coconut twist. Plus, it's dairy-free for people who can't have lactose or who want vegan options. Here's a snap of the ice cream I made.
+
+Session date: 1:43 pm on 14 September, 2022
+[D21:3] Joanna: Thanks for the sympathy, Nate. Nothing was recoverable, but now I have an external drive for backups. I never want to go through this again. So, how have you been? Making anything cool?
+[D21:4] Nate: Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:3] Nate: I whipped up some chocolate and vanilla swirl.
+[D4:4] Joanna: That looks delicious! Unfortunately, I can't have dairy, so no ice cream for me. Do you happen to have a dairy-free recipe that I could try?
+
+Session date: 1:07 pm on 25 February, 2022
+[D4:1] Nate: Hey Joanna! Sorry I haven't been around. I made my friend some ice cream and they loved it!
+[D4:2] Joanna: No worries, Nate! Glad to hear it. What flavor did you make?
+
+Session date: 6:12 pm on 14 August, 2022
+[D18:9] Joanna: Yum, Nate! I love it when you make coconut milk icecream, it's so good!
+[D18:10] Nate: I've been really into making this lately - it's creamy, rich, dairy-free and a new recipe! Wanna try it? I can share the recipe with you if you'd like!",,,,,
+conv-43:128,normal,gate_only,What type of meal does John often cook using a slow cooker?,honey garlic chicken with roasted veg,Honey garlic chicken with roasted veg,False,"[""D15:32""]","Session date: 5:51 pm on 21 October, 2023
+[D15:31] Tim: That slow cooker meal looks yum! Cooking is a great way to chill and be creative. Do you have any favorite recipes you can show me?
+[D15:32] John: Definitely! I make this yummy honey garlic chicken with roasted veg a lot. It's one of my favorites. I'm always trying out new recipes, so let me know if you want suggestions!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:29] Tim: I love going on road trips with friends and family, exploring and hiking or playing board games. And in my free time, I enjoy curling up with a good book, escaping reality and getting lost in different worlds. That's what I'm talking about.
+[D15:30] John: Yep, I totally get it! Cuddling up with a book is my chill time. And when I'm away from the court, cooking is therapy for me. It's a good way to be creative and experiment with flavors while taking a break. Here's a photo of me cooking a meal.
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:33] Tim: Mmm, that sounds delicious, John! Can I get the recipe for it?
+[D15:34] John: Sure thing! I can write it down for you and mail it to you.
+
+Session date: 4:29 pm on 21 August, 2023
+[D8:23] John: Thanksgiving dinner with family sounds great! Do you have any favorite movies you watch together?
+[D8:24] Tim: During Thanksgiving, we usually watch a few movies. We love ""Home Alone"" - it always brings lots of laughs!
+
+Session date: 5:51 pm on 21 October, 2023
+[D15:35] Tim: Can't wait to try it. Thanks for sharing the recipe!
+[D15:36] John: No worries. Hope you enjoy it! Let me know how it turns out.",,,,,
+conv-43:63,normal,gate_only,When did John organize a basketball camp for kids?,summer 2023,Last summer (relative to the 26 December 2023 conversation).,False,"[""D26:23""]","Session date: 3:35 pm on 26 December, 2023
+[D26:23] John: Organizing a basketball camp for kids in my hometown last summer was an awesome experience! Seeing their faces light up when they hit the court was priceless. It was a week full of laughs, high-fives, and personal growth for us all. That opportunity to inspire those kids and show them just how much potential they have was truly incredible.
+[D26:24] Tim: Wow! Making a difference to those kids was great! Your passion for helping others is awesome.
+
+Session date: 5:24 pm on 7 January, 2024
+[D28:13] Tim: Great job organizing the event. That's really making a difference!
+[D28:14] John: Thanks! It's amazing how basketball brings people together and creates a positive impact!
+
+Session date: 8:28 pm on 11 December, 2023
+[D23:7] John: I've had some thrilling games in my career. My favorite was when we were down 10 in the 4th and I hit the buzzer-beater shot to win. The atmosphere was incredible and it was such a thrilling experience. Those moments make me love basketball so much.
+[D23:8] Tim: Wow, John! Moments like that make us love sports, huh? I still think about this pic you sent me a while back.
+
+Session date: 5:34 pm on 6 December, 2023
+[D21:5] Tim: Wow,! Being a pro basketball player must be quite a journey. Is it living up to your expectations?
+[D21:6] John: Yeah, it's been great! Challenges, growth, all that jazz—it's been amazing.
+
+Session date: 3:35 pm on 26 December, 2023
+[D26:21] John: I've been working on supporting youth sports and fighting for fair chances in sports for underserved communities. It's important to me that every kid has access to good sports programs. I've been collaborating with organizations to create more opportunities for young athletes and help them succeed. It's amazing to see the difference sports make in people's lives.
+[D26:22] Tim: Cool! What have been some memorable experiences working with them?",,,,,
+conv-48:188,normal,gate_only,What outdoor activity did Jolene suggest doing together with Deborah?,Surfing,,True,[],"Session date: 9:49 am on 27 January, 2023
+[D2:17] Deborah: Yeah, Jolene. She'd sit there every night with a book and a smile, reading was one of her hobbies. It was one of her favorite places in the house. 
+[D2:18] Jolene: What other hobbies did your mother have?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:7] Deborah: That's great, Jolene! Animals sure have a way of bringing us happiness. They understand us and provide us with comfort. Plus, having a pet teaches us responsibility. She came at the perfect time - cherish those moments with her and find strength in her presence.
+[D16:8] Jolene: Thanks Deborah. Having her around shows me I can stay strong and find joy in the small stuff.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:3] Jolene: Mostly happy or a bit of everything?
+[D20:4] Deborah: It was quite a mix, Jolene. I felt nostalgia and longing, but also grateful for the memories. It's amazing how a place can mean so much. I brought these flowers there.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:27] Jolene: Yep, Deborah! It's about creating a good atmosphere to help us grow and improve. By the way, I have a new plant.
+[D23:28] Deborah: What made you pick it?",,,,,
+conv-48:44,normal,gate_only,When did Deborah go to an art show with Anna?,"on 9 April, 2023",,True,[],"Session date: 9:48 am on 4 February, 2023
+[D4:39] Jolene: It can keep them close in our hearts every day.
+[D4:40] Deborah: Anna also has a pendant that she wears in memory of her mother! This also brought us closer.
+
+Session date: 4:30 pm on 9 April, 2023
+[D12:3] Deborah: My mom was interested in art. She believed art could give out strong emotions and uniquely connect us. When I go to an art show, it's like we're still experiencing it together even though she's gone. It's hard but comforting.
+[D12:4] Jolene: Losing someone is hard, but finding something that helps you cope is great.
+
+Session date: 9:48 am on 4 February, 2023
+[D4:15] Jolene: Is it difficult to do?
+[D4:16] Deborah: Yes, but this brought us closer to Anna! We supported each other, that means a lot.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:7] Jolene: Wow, that's a great photo! How did she show you to appreciate it?
+[D20:8] Deborah: By taking it slow, seeing beauty in them, and finding joy.",,,,,
+conv-48:60,normal,gate_only,When did Deborah go to a yoga retreat near her mom's place?,"a week before 24 August,2023",,True,[],"Session date: 2:14 pm on 3 September, 2023
+[D24:5] Deborah: Relationships with family and friends are so vital. My yoga pals have been my second family - we've held each other up through a lot. The other day I found this old photo. That was when I first started doing yoga. My mum was my biggest fan and source of motivation. She'd often come to my classes with me.
+[D24:6] Jolene: Our loved ones sure are supportive! When I was 10, my parents got me that and it was the start of my passion for video games.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.
+
+Session date: 10:17 am on 20 September, 2023
+[D30:5] Deborah: Wow, what a view!  How did it make you feel?
+[D30:6] Jolene: It was amazing! Doing yoga with that backdrop made me feel connected to nature and myself. I felt incredibly peaceful and thankful.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:3] Jolene: This country was awesome! It showed me different kinds of yoga and their backgrounds, which made me appreciate it even more. We visited a lot of delicious cafes! Have you ever been somewhere that was important to you?
+[D23:4] Deborah: Yep, last month I visited my mom`s house which holds a special place in my heart. My mom had good and bad times there, but it's still a symbol of her strength and the love she shared with me. This is my husband in front of this house.
+
+Session date: 2:18 pm on 12 September, 2023
+[D27:3] Jolene: At the retreat, I had time to reflect on what makes me happy. It made me realize the importance of incorporating relaxation, self-care, and balance in life alongside my engineering studies. The beauty of nature there was so inspiring and refreshing!
+[D27:4] Deborah:  Was there anything from the retreat that stood out to you?",,,,,
+conv-48:61,normal,gate_only,What projects is Jolene planning for next year?,developing renewable energy finding ways to supply clean water to those with limited access,,True,[],"Session date: 5:33 pm on 26 August, 2023
+[D22:9] Deborah: You've got a lot of amazing plans for the future. Which projects are you most interested in getting involved in?
+[D22:10] Jolene: I'm keen on two projects in particular. One is focused on developing renewable energy, like solar, to help communities and reduce dependence on non-renewables. 
+
+Session date: 3:56 pm on 6 June, 2023
+[D13:9] Jolene: It has had a positive impact on my life. It has stoked my love of engineering and has encouraged me to keep striving for my dreams.
+[D13:10] Deborah:  How has it inspired you to keep striving for your dreams?
+
+Session date: 9:17 am on 26 June, 2023
+[D14:13] Deborah: Awesome, Jolene! I'm really glad your project worked out. 
+[D14:14] Jolene: Stop talking about me, tell me more about your retreat.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:11] Deborah: I admire your ambition to make a difference. Do you have any specific plans or goals for this project?
+[D17:12] Jolene: My aim is to devise a more productive and affordable aerial surveillance system. It'll help with responding to emergencies and monitoring the environment. It'll make the world a better, safer place.
+
+Session date: 8:50 pm on 12 August, 2023
+[D17:9] Deborah: Got any neat projects or ideas you're pumped about?
+[D17:10] Jolene:  Working on a cool project now - a prototype that could revolutionize aerial surveillance. Can't wait to see the results!",,,,,
+conv-49:40,normal,gate_only,When did Evan start taking painting classes?,"Few days before 19 August, 2023.",,True,[],"Session date: 6:17 pm on 19 August, 2023
+[D8:17] Sam: Cool, Evan! What have you been learning in those classes?
+[D8:18] Evan: In painting classes, we've been learning about watercolors. The instructor stresses observing nature and painting what we see. It's a relaxing way to take a break from everyday stress.
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:13] Sam: You're already good at drawing, why did you decide to join a class? And why did you start painting then years ago anyway?
+[D8:14] Evan: Thanks, Sam! It all started when a friend of mine gave me this painting one day, it inspired me a lot and that's when I started painting. And I joined the classes to find like-minded people and show them what I can do, you can always improve your skills.
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:15] Evan: 
+This is a contemporary figurative painting that I've finished few days ago, emphasizing the emotional state through expressive brushwork and vibrant color choices. It captures a moment of introspection, where the subject is deeply immersed in thought. Very proud of it!
+[D20:16] Sam: That's amazing work, who's the girl standing next to painting?
+
+Session date: 6:48 pm on 17 December, 2023
+[D20:13] Evan: Yeah, trying something new and succeeding gives a great feeling of accomplishment. Give it a go, even if it's just a little thing. You'll be amazed!
+[D20:14] Sam: She looks so confident! What kind of painting is that in the background?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!",,,,,
+conv-49:48,normal,gate_only,What new diet and lifestyle change did Sam adopt over time?,"Healthy eating, exercise routine, running, hiking","Sam adopted a diet and healthier lifestyle, though still struggles with occasional cravings for sugary drinks and snacks.",False,"[""D8:1"", ""D10:4""]","Session date: 10:52 am on 27 July, 2023
+[D4:5] Sam: That's awesome, Evan! What do you think made the biggest impact on your health journey?
+[D4:6] Evan: I made some dietary changes, like cutting down on sugary snacks and eating more veggies and fruit, and it made a big impact on my health. Have you considered any changes?
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:1] Sam: Hey Evan, some big news: I'm on a diet and living healthier! Been tough, but I'm determined.
+[D8:2] Evan: Wow, Sam, that's great news! Making changes to live healthier can be challenging, how has it been going?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 9:28 am on 11 September, 2023
+[D10:3] Evan: Hey Sam! Loving it. Making healthier choices has definitely made a difference for me. It's amazing how small changes can have such a big impact. How about you? Is it making a difference for you too?
+[D10:4] Sam: Hey Evan, thanks for the support! Handling all this has been kinda wild. I'm trying to make healthier choices, but there are still the occasional cravings for sugary drinks and snacks... it's a real struggle.",,,,,
+conv-49:50,normal,gate_only,What kind of hobbies does Evan pursue?,"painting, hiking, reading books, biking, skiing, snowboarding, ice skating, swimming, camping, kayaking","Evan pursues watercolor painting, especially painting landscapes.",False,"[""D11:6"", ""D8:20""]","Session date: 6:48 pm on 17 December, 2023
+[D20:5] Evan: Life can be hard sometimes. Do you have any hobbies or activities that make you happy?
+[D20:6] Sam: I used to love hiking, but it's been a while since I had the chance to do it.
+
+Session date: 8:57 pm on 6 October, 2023
+[D11:5] Sam: Glad PT is helping, Evan! Taking care of yourself is key – have you explored any fun indoor activities or hobbies?
+[D11:6] Evan: I do my favorite watercolor painting to keep me busy. It's a chill way to relax and get into the colors. By the way, something happened two weeks ago! You're not gonna believe this, I had a bit of an adventure recently. Helped a lost tourist find their way, and we ended up taking an unexpected tour around the city. It was a blast!
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 4:25 pm on 26 December, 2023
+[D21:13] Sam: Wow, Evan! Art is really amazing at expressing emotions - it's truly fascinating.
+[D21:14] Evan: It's amazing how art can express emotions so well. It really helps me recognize and handle my own feelings. This painting is giving me a massive rush of joy!
+
+Session date: 6:17 pm on 19 August, 2023
+[D8:19] Sam: Wow, Evan! What type of nature do you enjoy painting the most?
+[D8:20] Evan: I love painting landscapes. Nature's beauty captivates me and brings me peace. Here's one of my recent works.",,,,,
+conv-49:63,normal,gate_only,When was Sam in the ER?,"weekend before 17 October, 2023.",,True,[],"Session date: 4:20 pm on 15 August, 2023
+[D7:9] Evan: Thanks, Sam. His ankle is getting better, but still sore. It was rough at first, but thank goodness it was nothing serious.
+[D7:10] Sam: Glad to hear his ankle is getting better. It's hard seeing someone we care about hurt. Look after yourself too, yeah? We gotta look after our health.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 7:52 pm on 7 August, 2023
+[D5:23] Evan: Yep, Sam! Consistency and perseverance will get us far. Great chat!
+[D5:24] Sam: Great chatting with you, Sam! Take care, talk soon!
+
+Session date: 2:56 pm on 25 October, 2023
+[D15:11] Sam: That's impressive, Evan. It's inspiring to see how you transformed by changing your mindset.
+[D15:12] Evan: Thanks, Sam. Letting go of unrealistic expectations was liberating, both physically and mentally.
+
+Session date: 7:30 pm on 21 November, 2023
+[D17:19] Sam: Wow, that spot looks gorgeous. Growing up there must have been so peaceful and stunning.
+[D17:20] Evan: Yeah, it was. That place shaped me and will always hold a special place in my heart.",,,,,
+conv-49:7,normal,gate_only,What new hobbies did Sam consider trying?,"Painting, kayaking, hiking, cooking, running",Sam considered trying painting.,False,"[""D1:11""]","Session date: 1:47 pm on 18 May, 2023
+[D1:9] Sam: We hiked a good distance - quite a feat for me back then. It's definitely a great memory.
+[D1:10] Evan: What other hobbies have you found for yourself?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:9] Sam: Nature can make everything else seem small and help us find peace inside. It reminds us of the bigger picture, you know?
+[D22:10] Evan: For sure, and nature has been a great healer. Speaking of which, I’ve got to share some of these new healthy snacks I’ve been trying.
+
+Session date: 7:11 pm on 24 May, 2023
+[D2:7] Evan: That must have been a challenging experience, Sam. It's tough when we have to confront our own health challenges. Remember, it's never too late to make positive changes for a healthier lifestyle. Is there anything I can do to support you in this journey?
+[D2:8] Sam: Thanks, Evan. Breaking old habits isn't easy. Do you have any tips for starting the process?
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:11] Sam: Nothing so far, but I was thinking about trying painting. Do you have any hobbies you love?
+[D1:12] Evan: Cool idea, Sam! I love it. Have you tried it before?
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.",,,,,
+conv-49:83,normal,gate_only,What type of car did Evan get after his old Prius broke down?,new Prius,A new Prius,False,"[""D1:2"", ""D18:1""]","Session date: 1:47 pm on 18 May, 2023
+[D1:3] Sam: Wow, not bad, what happened to the old one? Where'd you go, by the way?
+[D1:4] Evan: My old prius broke down, decided to get it repaired and sell it. Glad you asked, we went to Rockies, check it out.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:1] Evan: Hey Sam, good to hear from you. I've hit a bit of a snag - my new Prius, the one I just bought, broke down. It's a bit of a stressor since I rely on it for my active lifestyle and road trips. It's frustrating when new things go awry so soon.
+[D18:2] Sam: Hey Evan, that's rough. Dealing with a new car breaking down is such a hassle, especially when it's your main mode of transport.
+
+Session date: 8:16 pm on 5 December, 2023
+[D18:3] Evan: You're telling me. I was really counting on this new Prius to be reliable. It's always a challenge when you have to deal with unexpected issues like this. But, I guess it's just one of those things - even new cars can have problems.
+[D18:4] Sam: It's tough when your plans get derailed by something like this. But hey, sometimes these setbacks lead to new opportunities.
+
+Session date: 11:00 am on 31 December, 2023
+[D22:1] Sam: Hey Evan! I’m really getting into this healthier lifestyle—just took my friends on an epic hiking trip last Friday!
+[D22:2] Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back.
+
+Session date: 1:47 pm on 18 May, 2023
+[D1:1] Sam: Hey Evan, good to see you! What's new since we last met? Anything cool happening?
+[D1:2] Evan: Hey Sam! Good to see you! Yeah, I just got back from a trip with my family in my new Prius.",,,,,
+conv-50:136,normal,gate_only,When did Dave sell the car he restored last year?,Last year,,True,[],"Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 12:35 am on 14 August, 2023
+[D14:11] Dave: Yeah, the project is going great! Here's a pic of the car I'm restoring. It's pretty cool seeing it go from a beat-up mess to a real beauty.
+[D14:12] Calvin: Wow Dave, that car is going to look amazing when you're done. How long do you think it will take to restore it?
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:19] Calvin: Thanks! Where did you get this car?
+[D28:20] Dave: I found it last week, and it was in bad shape, but I saw the potential. I spent ages restoring it.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:15] Dave: Ever since I was ten, I've been fascinated with how machines work. I found an old car in a neighbor's garage and asked if I could fix it. That's when my love for car engineering began! I enjoyed transforming it from broken-down to high-running, and that sense of accomplishment made me hooked—so I've been working on cars ever since.
+[D25:16] Calvin: Impressive! That must have taken a lot of skill and determination to bring that car back to life. Was it a classic car? Do you still have it or are you currently working on another project?
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:19] Dave: Thanks, Calvin! I work on all kinds of cars at the shop - from regular maintenance to full restorations of classic cars. It keeps me busy and happy!
+[D4:20] Calvin: Wow Dave, working on cars must be really rewarding.",,,,,
+conv-50:15,normal,gate_only,Why does Dave regularly visit parks?,because it relaxes and calms him,,True,[],"Session date: 11:53 am on 23 March, 2023
+[D1:17] Calvin: No, I've never been in that park. Looks like a chill spot. I'll definitely check it out when I'm back. Appreciate the tip!
+[D1:18] Dave: Cool! Enjoy your trip! Let me know if you need any more recommendations. Have fun!
+
+Session date: 10:11 am on 19 October, 2023
+[D24:3] Calvin: Thanks, Dave! The tour has been great, the energy from the crowd is awesome and jamming with Frank Ocean is a dream come true. It's been amazing!
+[D24:4] Dave: Wow, Calvin! I bet performing with him is like a dream come true! How did it happen?
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.
+
+Session date: 2:17 pm on 23 October, 2023
+[D25:1] Dave: Hey Calvin, how's the tour with Frank Ocean? I was pondering our chat the other day about fame and its impact on relationships. It must be awesome but it must have its own struggles too. How are you juggling your job plus your personal life?
+[D25:2] Calvin: The tour's been incredible! Performing and connecting with the crowd has been so energizing. Yeah, fame has its own challenges. It's been tough trying to balance everything.
+
+Session date: 12:35 am on 14 August, 2023
+[D14:3] Dave: It's always great to learn and grow. So, what have you been up to lately?
+[D14:4] Calvin: As you know, I had an amazing experience touring with a well-known artist. The feeling of performing and connecting with the audience was unreal. We ended with a show in Japan and then I had the opportunity to explore my new place - it's like a dream come true!",,,,,
+conv-50:26,normal,gate_only,When did Calvin record a podcast with his friends?,"21 August, 2023",,True,[],"Session date: 12:13 am on 15 September, 2023
+[D19:3] Dave: Hey Calvin! I wish we had recorded the jam, but we were way too into it and totally forgot.
+[D19:4] Calvin: Aww, bummer! I would've loved to hear that music. Oh well, some of the best memories can't be captured on video or audio. It's like those special moments that stay in our hearts and minds. Take a look at this cool Disney poster!
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:9] Calvin: It was unreal, Dave. Being up there with someone I admire - it was a dream come true. The energy, the crowd - it made me realize how much music means to me, it's like my passion and my purpose.
+[D26:10] Dave: That's great, Calvin. We both have discovered something that brings us fulfillment. It's a fortunate thing for us.
+
+Session date: 6:06 pm on 31 May, 2023
+[D7:11] Calvin: Performing live always fuels my soul! I love the rush and connection with the crowd, the feeling's indescribable—it's an absolute high!
+[D7:12] Dave: Wow, I bet it feels awesome. The connection between artist and audience must be so powerful. Look at the atmosphere in this photo, it's just off the charts!
+
+Session date: 5:46 pm on 2 November, 2023
+[D28:1] Calvin: Hey Dave! It's been a while! Crazy stuff has been happening. Last week I threw a small party at my Japanese house for my new album. It was amazing, so much love from my fam and friends! Take a look at the photo of the party in the mansion, it was so energizing!
+[D28:2] Dave: Congrats on your album release and the party, Calvin! Must've been a great feeling having your loved ones show their support.
+
+Session date: 9:15 pm on 13 November, 2023
+[D29:1] Calvin: Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!
+[D29:2] Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us.",,,,,
+conv-50:6,normal,gate_only,Which types of cars does Dave like the most?,classic vintage cars,"Dave is most into classic cars, which he says he's obsessed with and enjoys restoring.",False,"[""D4:7""]","Session date: 6:24 pm on 1 May, 2023
+[D4:17] Dave: I will! By the way, This is a photo of my shop. Come by sometime, if you can!
+[D4:18] Calvin: Wow, your shop looks great! I'd love to check it out sometime. What sort of cars do you work on at your shop?
+
+Session date: 8:25 pm on 25 October, 2023
+[D26:5] Calvin: Dave, that car looks awesome! What got you into engineering cars? I'm totally into cars too and love making new and powerful models.
+[D26:6] Dave: Thanks, Calvin! It's always been my thing. My dad took me to my first car show when I was 10, and I was wow-ed! I was hooked and wanted to learn more. Now I'm an automotive engineer and it's crazy to think that something so powerful and cool can be made from small parts.
+
+Session date: 6:24 pm on 1 May, 2023
+[D4:7] Dave: I'm obsessed with classic cars. They have a unique charm. I was so thrilled to restore one last year—nothing like bringing it back to life! Take a look at the engine of the restored car.
+[D4:8] Calvin: Wow, Dave! That looks awesome!
+
+Session date: 3:13 pm on 8 October, 2023
+[D22:1] Dave: Hey Calvin! What’s up? Last Friday I went to the car show. I saw some awesome cars and got to mess with car mods! There were so many cool machines around, it was so much fun! Take a look at this beautiful car!
+[D22:2] Calvin: Hey Dave, that sounds awesome! I'm into the rush of awesome cars. Can't wait to check out your garage.
+
+Session date: 4:45 pm on 26 March, 2023
+[D2:3] Calvin: Nice car! It's an amazing ride - super smooth and real powerful. Like a rockstar behind the wheel! Thanks, man!
+[D2:4] Dave: Wow, Calvin! Owning something like this must feel amazing. Is this your first one? Show me a pic! What's it called?",,,,,

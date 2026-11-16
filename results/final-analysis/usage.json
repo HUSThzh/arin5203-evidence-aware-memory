@@ -1,0 +1,16 @@
+{
+  "api_attempts": 943,
+  "recorded_error_attempts": 0,
+  "conservative_cny": 2.04606,
+  "prompt_tokens": 861742,
+  "completion_tokens": 40322,
+  "prompt_cache_hit_tokens": 324863,
+  "prompt_cache_miss_tokens": 536879,
+  "usage_unknown_attempts": 0,
+  "observed_models": [
+    "deepseek-flash"
+  ],
+  "started_utc": "2026-11-16T08:33:21.021417+00:00",
+  "finished_utc": "2026-11-16T08:48:58.641738+00:00",
+  "estimated_peak_cny_with_provider_cache": 1.40932852
+}

@@ -1,0 +1,78 @@
+{
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "token_estimate_source": "https://api-docs.deepseek.com/quick_start/token_usage/",
+  "price_date": "2026-11-16",
+  "plan_id": "7a8db9a2e5a518c7aef379bea4e4398ec66b49bae1206377bb799e697533c638",
+  "calibration": {
+    "source": "results/pilot (historical direct-provider run)",
+    "stage_samples": 171,
+    "mean_output_tokens": 44.35,
+    "observed_check_pass_rate": 0.375,
+    "mean_prompt_tokens_per_character": 0.268,
+    "estimated_prompt_tokens_per_character": 0.322
+  },
+  "rows": [
+    {
+      "run": "final-main",
+      "planned_outputs": 576,
+      "expected_calls": 684,
+      "all_checks_pass_calls": 864,
+      "estimated_input_tokens": 727193,
+      "estimated_output_tokens": 30336,
+      "peak_expected_cny": 1.697,
+      "peak_expected_plus_25pct_cny": 2.121,
+      "peak_all_checks_pass_max_output_cny": 7.507
+    },
+    {
+      "run": "final-controls",
+      "planned_outputs": 96,
+      "expected_calls": 114,
+      "all_checks_pass_calls": 144,
+      "estimated_input_tokens": 105887,
+      "estimated_output_tokens": 5056,
+      "peak_expected_cny": 0.252,
+      "peak_expected_plus_25pct_cny": 0.315,
+      "peak_all_checks_pass_max_output_cny": 1.18
+    },
+    {
+      "run": "final-retrieval",
+      "planned_outputs": 96,
+      "expected_calls": 114,
+      "all_checks_pass_calls": 144,
+      "estimated_input_tokens": 123866,
+      "estimated_output_tokens": 5056,
+      "peak_expected_cny": 0.288,
+      "peak_expected_plus_25pct_cny": 0.36,
+      "peak_all_checks_pass_max_output_cny": 1.258
+    },
+    {
+      "run": "final-noise",
+      "planned_outputs": 144,
+      "expected_calls": 171,
+      "all_checks_pass_calls": 216,
+      "estimated_input_tokens": 256038,
+      "estimated_output_tokens": 7584,
+      "peak_expected_cny": 0.573,
+      "peak_expected_plus_25pct_cny": 0.716,
+      "peak_all_checks_pass_max_output_cny": 2.064
+    }
+  ],
+  "totals": {
+    "planned_outputs": 912,
+    "expected_calls": 1083,
+    "all_checks_pass_calls": 1368,
+    "estimated_input_tokens": 1212984,
+    "estimated_output_tokens": 48032,
+    "peak_expected_cny": 2.81,
+    "peak_expected_plus_25pct_cny": 3.512,
+    "peak_all_checks_pass_max_output_cny": 12.009
+  },
+  "limitations": [
+    "Prospective estimate, not a guarantee; API generation was not invoked.",
+    "Full input price and no local cache reuse assumed, including repeated controls.",
+    "All-checks-pass/max-output case is a stress estimate, not a hard tokenization bound.",
+    "Three-attempt stress case costs up to three times the single-attempt stress estimate.",
+    "No paid external judge is included; independent human review is manual.",
+    "Off-peak token rates halve these price estimates; no scheduling is automatic."
+  ]
+}

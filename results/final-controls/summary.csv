@@ -1,0 +1,3 @@
+condition,method,n_paired,n_expected,em_all,custom_token_f1_all,coverage,abstention_rate,em_answered,annotated_evidence_recall,all_annotated_evidence_present,successful_stage_calls,cached_stage_calls,api_responses_this_run,prompt_tokens,completion_tokens,n_uncached_outputs,mean_uncached_generation_seconds
+normal,baseline,24,24,0.08333333333333333,0.21197728116587766,0.5833333333333334,0.41666666666666663,0.14285714285714285,0.37916666666666665,0.2916666666666667,24,24,0,0,0,0,
+normal,evidence_aware,24,24,0.08333333333333333,0.21497241227198385,0.5416666666666666,0.45833333333333337,0.15384615384615385,0.37916666666666665,0.2916666666666667,37,37,0,0,0,0,

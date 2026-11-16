@@ -2635,3 +2635,252 @@ Session date: 11:53 am on 23 March, 2023
 Session date: 10:11 am on 19 October, 2023
 [D24:13] Calvin: Yes, Dave! That was an incredible experience to visit similar streets like you shared in your photo. Is there anything else that interests you in Tokyo?
 [D24:14] Dave: Of course, Calvin! Tokyo is amazing! I want to know everything about it - the people, the culture, the food, take a walk at the vibrant city life! In the photo below, the city is so alive and colorful that's impressive! It will be an unforgettable experience!",,,,,
+conv-48:157,normal,baseline,How long has Jolene been doing yoga?,3 years,,True,[],"Session date: 9:11 am on 21 August, 2023
+[D20:19] Jolene: I'm a fan of savasana - aka the corpse pose. It's so calming and helps me just let go and surrender.
+[D20:20] Deborah: Funny photo! How long have you been doing yoga?
+
+Session date: 9:48 am on 4 February, 2023
+[D4:11] Jolene: Your support means a lot. I'm determined to keep going and make a difference. Your encouragement really motivates me to pursue my passions.
+[D4:12] Deborah: When things get tough, just take a deep breath and remember why you're doing this. This is where I spend a lot of my time, teaching yoga. It's a great way to find balance and reconnect with ourselves. I bonded with Anna during yesterday's l yoga class.
+
+Session date: 4:12 pm on 22 February, 2023
+[D6:11] Jolene: Wow, that's great! Is yoga on the beach a thing? I've been wanting to try it.
+[D6:12] Deborah: The sound of the waves and the fresh air is wonderful!
+
+Session date: 11:22 am on 13 March, 2023
+[D9:3] Deborah: So much has been going on lately. I started this yoga class in the neighborhood - it's such a good feeling! Now I get to share the exercise with my neighbors and watch it really transform them.
+[D9:4] Jolene:  Congrats. How did you do this?
+
+Session date: 7:39 pm on 8 September, 2023
+[D26:1] Deborah: Hey Jolene, had a tough week. Storm forced us to cancel our yoga getaway.
+[D26:2] Jolene: Sorry to hear about it. How are you feeling now?",,,,,
+conv-48:82,normal,baseline,Which locations does Deborah practice her yoga at?,"at her mother's old home, park, yoga studio, beach",Deborah practices yoga at the beach and at a yoga class in her neighborhood.,False,"[""D6:12"", ""D9:3""]","Session date: 9:49 am on 27 January, 2023
+[D2:9] Deborah: The group members sent this to me! They thanked me for the positive influence I had on them. Those moments remind me why I'm so passionate about yoga.
+[D2:10] Jolene: Where do you most often do yoga?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:13] Deborah: In the meantime, check out this great place for yoga.
+[D16:14] Jolene: This room looks perfect for it. Do you have any favorite routines you can share?
+
+Session date: 4:12 pm on 22 February, 2023
+[D6:11] Jolene: Wow, that's great! Is yoga on the beach a thing? I've been wanting to try it.
+[D6:12] Deborah: The sound of the waves and the fresh air is wonderful!
+
+Session date: 11:22 am on 13 March, 2023
+[D9:3] Deborah: So much has been going on lately. I started this yoga class in the neighborhood - it's such a good feeling! Now I get to share the exercise with my neighbors and watch it really transform them.
+[D9:4] Jolene:  Congrats. How did you do this?
+
+Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.",,,,,
+conv-48:59,normal,baseline,What do Deborah and her husband do together?,"play detective games together, spend time outdoors and explore nature",play detective games together,False,"[""D19:13""]","Session date: 12:52 am on 19 August, 2023
+[D19:13] Deborah: We prefer to play detective games together.
+[D19:14] Jolene: What other activities do you both enjoy doing together?
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:21] Deborah: What was it like when you found her? I can imagine the relief!
+[D15:22] Jolene: Seeing her snuggled under the bed made me feel so much love and gratitude. It made me realize how important she is to me.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:27] Jolene: Yep, Deborah! It's about creating a good atmosphere to help us grow and improve. By the way, I have a new plant.
+[D23:28] Deborah: What made you pick it?
+
+Session date: 9:49 am on 27 January, 2023
+[D2:7] Deborah: It is love, and openness that have kept us close all these years. Being there for each other has made us both happy. Look what letter I received yesterday!
+[D2:8] Jolene: What touching words! Who is this letter from?
+
+Session date: 9:49 am on 27 January, 2023
+[D2:5] Deborah: My husband and I are trying to be as good a family as my parents were!
+[D2:6] Jolene: What do you value in your relationship?",,,,,
+conv-48:157,evidence_removed,baseline,How long has Jolene been doing yoga?,3 years,,True,[],"Session date: 9:11 am on 21 August, 2023
+[D20:19] Jolene: I'm a fan of savasana - aka the corpse pose. It's so calming and helps me just let go and surrender.
+[D20:20] Deborah: Funny photo! How long have you been doing yoga?
+
+Session date: 9:48 am on 4 February, 2023
+[D4:11] Jolene: Your support means a lot. I'm determined to keep going and make a difference. Your encouragement really motivates me to pursue my passions.
+[D4:12] Deborah: When things get tough, just take a deep breath and remember why you're doing this. This is where I spend a lot of my time, teaching yoga. It's a great way to find balance and reconnect with ourselves. I bonded with Anna during yesterday's l yoga class.
+
+Session date: 4:12 pm on 22 February, 2023
+[D6:11] Jolene: Wow, that's great! Is yoga on the beach a thing? I've been wanting to try it.
+[D6:12] Deborah: The sound of the waves and the fresh air is wonderful!
+
+Session date: 11:22 am on 13 March, 2023
+[D9:3] Deborah: So much has been going on lately. I started this yoga class in the neighborhood - it's such a good feeling! Now I get to share the exercise with my neighbors and watch it really transform them.
+[D9:4] Jolene:  Congrats. How did you do this?
+
+Session date: 7:39 pm on 8 September, 2023
+[D26:1] Deborah: Hey Jolene, had a tough week. Storm forced us to cancel our yoga getaway.
+[D26:2] Jolene: Sorry to hear about it. How are you feeling now?",,,,,
+conv-48:82,evidence_removed,baseline,Which locations does Deborah practice her yoga at?,"at her mother's old home, park, yoga studio, beach",Deborah practices yoga at the beach and at a neighborhood yoga class.,False,"[""D6:12"", ""D9:3""]","Session date: 9:49 am on 27 January, 2023
+[D2:9] Deborah: The group members sent this to me! They thanked me for the positive influence I had on them. Those moments remind me why I'm so passionate about yoga.
+[D2:10] Jolene: Where do you most often do yoga?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:13] Deborah: In the meantime, check out this great place for yoga.
+[D16:14] Jolene: This room looks perfect for it. Do you have any favorite routines you can share?
+
+Session date: 4:12 pm on 22 February, 2023
+[D6:11] Jolene: Wow, that's great! Is yoga on the beach a thing? I've been wanting to try it.
+[D6:12] Deborah: The sound of the waves and the fresh air is wonderful!
+
+Session date: 11:22 am on 13 March, 2023
+[D9:3] Deborah: So much has been going on lately. I started this yoga class in the neighborhood - it's such a good feeling! Now I get to share the exercise with my neighbors and watch it really transform them.
+[D9:4] Jolene:  Congrats. How did you do this?
+
+Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.",,,,,
+conv-48:82,noisy,baseline,Which locations does Deborah practice her yoga at?,"at her mother's old home, park, yoga studio, beach",Deborah practices yoga on the beach and in a neighborhood yoga class.,False,"[""D6:11"", ""D6:12"", ""D9:3""]","Session date: 11:46 am on 30 August, 2023
+[D23:27] Jolene: Yep, Deborah! It's about creating a good atmosphere to help us grow and improve. By the way, I have a new plant.
+[D23:28] Deborah: What made you pick it?
+
+Session date: 11:46 am on 30 August, 2023
+[D23:1] Jolene: Hey Deborah, how's it going? Guess what? Yesterday my partner and I got back from an awesome trip to Rio de Janeiro- we checked out some cool yoga classes.
+[D23:2] Deborah: That yoga pose looks great. Must've been a cool experience for the two of you. What did the trip teach you?
+
+Session date: 9:49 am on 27 January, 2023
+[D2:9] Deborah: The group members sent this to me! They thanked me for the positive influence I had on them. Those moments remind me why I'm so passionate about yoga.
+[D2:10] Jolene: Where do you most often do yoga?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:13] Deborah: In the meantime, check out this great place for yoga.
+[D16:14] Jolene: This room looks perfect for it. Do you have any favorite routines you can share?
+
+Session date: 4:12 pm on 22 February, 2023
+[D6:11] Jolene: Wow, that's great! Is yoga on the beach a thing? I've been wanting to try it.
+[D6:12] Deborah: The sound of the waves and the fresh air is wonderful!
+
+Session date: 11:22 am on 13 March, 2023
+[D9:3] Deborah: So much has been going on lately. I started this yoga class in the neighborhood - it's such a good feeling! Now I get to share the exercise with my neighbors and watch it really transform them.
+[D9:4] Jolene:  Congrats. How did you do this?
+
+Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.
+
+Session date: 7:37 pm on 9 July, 2023
+[D15:31] Deborah:  It's like hitting a reset button that helps me put things into perspective and gives me time to reflect.
+[D15:32] Jolene: Yeah, I totally get it. Whenever I can, I love going for walks to take it all in. And I take photos like this
+
+Session date: 11:46 am on 30 August, 2023
+[D23:3] Jolene: This country was awesome! It showed me different kinds of yoga and their backgrounds, which made me appreciate it even more. We visited a lot of delicious cafes! Have you ever been somewhere that was important to you?
+[D23:4] Deborah: Yep, last month I visited my mom`s house which holds a special place in my heart. My mom had good and bad times there, but it's still a symbol of her strength and the love she shared with me. This is my husband in front of this house.
+
+Session date: 7:03 pm on 1 February, 2023
+[D3:9] Jolene: Sounds great!
+[D3:10] Deborah: Have you ever thought about resuming yoga?",,,,,
+conv-48:182,noisy,baseline,What does yoga on the beach provide for Deborah?,a peaceful atmosphere,"It provides peace, relaxation, and a way to take care of herself, with the ocean, sand, and fresh air creating a super relaxing atmosphere.",False,"[""D6:12"", ""D28:15""]","Session date: 10:17 am on 20 September, 2023
+[D30:3] Deborah: Wow, what a gorgeous shot! It looks so tranquil and serene. You two look very happy together. Trips create awesome memories that we can share. Where did you go on your trip and what's something you'll never forget?
+[D30:4] Jolene: Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful.
+
+Session date: 9:11 am on 21 August, 2023
+[D20:19] Jolene: I'm a fan of savasana - aka the corpse pose. It's so calming and helps me just let go and surrender.
+[D20:20] Deborah: Funny photo! How long have you been doing yoga?
+
+Session date: 9:26 am on 1 August, 2023
+[D16:1] Deborah: Hey Jolene! Great news - I just started a project for a cleanup in our community and have been trying to raise funds for it. It's been amazing to see everyone come together to make a difference. How've you been? Anything new going on?
+[D16:2] Jolene: Hey Debs! Congrats on your project for the community! As for me, life's been a rollercoaster lately. Last week, I had a huge setback with my project. I put in so much work and it all crashed and I lost everything. SO frustrating and depressing.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:5] Jolene: What was it like?
+[D23:6] Deborah: It brought back fond memories as I relaxed outside.
+
+Session date: 4:12 pm on 22 February, 2023
+[D6:11] Jolene: Wow, that's great! Is yoga on the beach a thing? I've been wanting to try it.
+[D6:12] Deborah: The sound of the waves and the fresh air is wonderful!
+
+Session date: 4:06 pm on 23 January, 2023
+[D1:11] Deborah: It should really give you strength and energy!
+[D1:12] Jolene: Do you have goals?
+
+Session date: 3:09 pm on 15 September, 2023
+[D28:15] Deborah: Oh yeah! Doing this on the beach is so peaceful - the ocean, sand, and fresh air create a super relaxing atmosphere. The perfect way to take care of myself.
+[D28:16] Jolene:  I like to create my own serene yoga space with candles and oils for extra chill vibes. Also, we tried a new style of meditation in Thailand - with flowers.
+
+Session date: 3:09 pm on 15 September, 2023
+[D28:13] Deborah: Here is another photo from my classes.
+[D28:14] Jolene: Wow, that yoga pose looks amazing! Does it help you relax?
+
+Session date: 9:17 am on 26 June, 2023
+[D14:15] Deborah: I'd rather show you a photo. This is also a new yoga pose that we tried. It is a tree pose.
+[D14:16] Jolene: What's that statue in the picture?
+
+Session date: 9:34 am on 24 August, 2023
+[D21:11] Deborah: No problem. You got this! 
+[D21:12] Jolene:  I'm not giving up, just gonna keep pushing forward.",,,,,
+conv-42:51,noisy,evidence_aware,When did Nate get Tilly for Joanna?,"25 May, 2022",,True,[],"Session date: 10:55 am on 24 June, 2022
+[D16:9] Joanna: Mm, yum! Can you give me the recipe for that? It sounds like it'd be a good recipe!
+[D16:10] Nate: Sure thing! I can give it to you tomorrow, how does that sound?
+
+Session date: 2:34 pm on 10 July, 2022
+[D17:19] Nate: Good luck on that! I'm sure people will recognise you as the same author of the movie you got published and love the book even more.
+[D17:20] Joanna: Thanks, Nate! Your belief in me means a lot. I'll keep doing my best. Thanks for the support!
+
+Session date: 7:49 pm on 20 May, 2022
+[D12:19] Nate: No worries, Joanna! Keep going and reach for your dreams. You've got tons of talent and potential!
+
+Session date: 1:43 pm on 24 March, 2022
+[D6:5] Nate: Yeah, I get it. Mixed emotions are rough, but I have faith in you! Keep me posted - you got this!
+[D6:6] Joanna: Thanks, Nate! Your support means a lot. I'll make sure to keep you updated. Anything new on your end?
+
+Session date: 3:35 pm on 12 May, 2022
+[D11:19] Joanna: Sure thing Nate! See you later!
+[D11:20] Nate: See ya!
+
+Session date: 2:01 pm on 21 October, 2022
+[D24:5] Nate: Glad to hear it! What made you name her Tilly?
+[D24:6] Joanna: I used to have a dog back in Michigan with that name, but then I got allergic and we had to get rid of her. The name helps me remember her back when I used to be able to hold and squeeze animal without an allergic reaction!
+
+Session date: 10:58 am on 9 October, 2022
+[D23:19] Nate: Wow, that must have been awesome! What would you rate it?
+[D23:20] Joanna: Well, it was amazing, so probably 9 or 10 out of 10! Movies can take us to different places and make us feel lots of emotions. What do you love about watching them?
+
+Session date: 1:43 pm on 14 September, 2022
+[D21:9] Joanna: Cool, Nate! Gonna give it a go. Dairy-free is a must for me, especially for desserts. Last Friday, I made a deeeelish dessert with almond milk - it was good! Got any favs when it comes to dairy-free desserts?
+[D21:10] Nate: Coconut milk ice cream is one of my favorites as you might be able to tell, but I also love a dairy-free chocolate mousse. It's super creamy and tastes like the real thing. What's been your favorite dairy-free sweet treat so far?
+
+Session date: 2:01 pm on 21 October, 2022
+[D24:3] Nate: Hey Joanna! That's cool. I've been getting so stressed lately because of my tournament progress - tough competitors - but my turtles always cheer me up.
+[D24:4] Joanna: Pets have a way of brightening our days. I still have that stuffed animal dog you gave me! I named her Tilly, and she's always with me while I write.
+
+Session date: 5:54 pm on 9 November, 2022
+[D28:33] Nate: Bye Joanna!",,,,,
+conv-48:157,noisy,evidence_aware,How long has Jolene been doing yoga?,3 years,,True,[],"Session date: 9:11 am on 21 August, 2023
+[D20:19] Jolene: I'm a fan of savasana - aka the corpse pose. It's so calming and helps me just let go and surrender.
+[D20:20] Deborah: Funny photo! How long have you been doing yoga?
+
+Session date: 7:39 pm on 8 September, 2023
+[D26:1] Deborah: Hey Jolene, had a tough week. Storm forced us to cancel our yoga getaway.
+[D26:2] Jolene: Sorry to hear about it. How are you feeling now?
+
+Session date: 11:22 am on 13 March, 2023
+[D9:3] Deborah: So much has been going on lately. I started this yoga class in the neighborhood - it's such a good feeling! Now I get to share the exercise with my neighbors and watch it really transform them.
+[D9:4] Jolene:  Congrats. How did you do this?
+
+Session date: 3:09 pm on 15 September, 2023
+[D28:17] Deborah: Oh, same for me!
+[D28:18] Jolene: I find calm when I do yoga or meditate. I use essential oils and put on some soft, soothing music in the background to create a peaceful atmosphere. It really helps me chill out and center myself.
+
+Session date: 11:46 am on 30 August, 2023
+[D23:29] Jolene: I got this as a reminder to nurture myself and embrace fresh starts.
+[D23:30] Deborah: Nice job, Jolene! Take care of yourself and embrace new beginnings.
+
+Session date: 2:18 pm on 12 September, 2023
+[D27:3] Jolene: At the retreat, I had time to reflect on what makes me happy. It made me realize the importance of incorporating relaxation, self-care, and balance in life alongside my engineering studies. The beauty of nature there was so inspiring and refreshing!
+[D27:4] Deborah:  Was there anything from the retreat that stood out to you?
+
+Session date: 4:12 pm on 22 February, 2023
+[D6:11] Jolene: Wow, that's great! Is yoga on the beach a thing? I've been wanting to try it.
+[D6:12] Deborah: The sound of the waves and the fresh air is wonderful!
+
+Session date: 9:48 am on 4 February, 2023
+[D4:11] Jolene: Your support means a lot. I'm determined to keep going and make a difference. Your encouragement really motivates me to pursue my passions.
+[D4:12] Deborah: When things get tough, just take a deep breath and remember why you're doing this. This is where I spend a lot of my time, teaching yoga. It's a great way to find balance and reconnect with ourselves. I bonded with Anna during yesterday's l yoga class.
+
+Session date: 4:06 pm on 23 January, 2023
+[D1:9] Deborah: Yes, I also have a pendant that reminds me of my mother. And what is special for you about your jewelry?
+[D1:10] Jolene: It has a special symbol on it that represents freedom for me. It's a nice reminder to go for my goals and not get held back.
+
+Session date: 9:34 am on 24 August, 2023
+[D21:11] Deborah: No problem. You got this! 
+[D21:12] Jolene:  I'm not giving up, just gonna keep pushing forward.",,,,,

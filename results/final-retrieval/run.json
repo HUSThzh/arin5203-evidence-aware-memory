@@ -1,0 +1,30 @@
+{
+  "config": {
+    "manifest_id": "82a1d1cb4bae5ffc2279ce4aa0c2eb2c5231a4d4fed1f73c587fef0a9cfa4f76",
+    "provider": "deepseek",
+    "requested_model": "deepseek-flash",
+    "base_url": "https://api.deepseek.com",
+    "request_parameters": {
+      "temperature": 0,
+      "max_tokens": 768,
+      "response_format": {
+        "type": "json_object"
+      },
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "conditions": [
+      "k3",
+      "k10"
+    ],
+    "methods": [
+      "baseline",
+      "evidence_aware"
+    ],
+    "prompt_sha256": "3fd11dc725028af7a9d70de0941fd6d6ed78c190ca14a8a0ae683f8182a49d07"
+  },
+  "created_at": "2026-11-16T08:43:59.476672+00:00",
+  "git_revision": null,
+  "source_sha256": "872fe02abbd733671886d9097a9915afead6257be431845df1e03c38362fc08e"
+}

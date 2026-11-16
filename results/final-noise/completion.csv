@@ -1,0 +1,7 @@
+condition,method,n_expected,n_success,n_missing_or_failed
+noise2,baseline,24,24,0
+noise2,evidence_aware,24,24,0
+noise5,baseline,24,24,0
+noise5,evidence_aware,24,24,0
+noise10,baseline,24,24,0
+noise10,evidence_aware,24,24,0

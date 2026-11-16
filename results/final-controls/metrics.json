@@ -1,0 +1,57 @@
+{
+  "aggregation": "paired successful outputs only; abstentions score zero on answerable QA",
+  "f1_definition": "custom normalized token F1 without stemming; NOT the official LoCoMo scorer",
+  "limitations": [
+    "Small balanced subset, not the full benchmark",
+    "Evidence IDs are not exhaustive semantic sufficiency labels",
+    "No human-reviewed hallucination rate until review.csv is completed",
+    "Token totals exclude local cache replay; include recorded successful stages and their retry responses, not unrecoverable network failures",
+    "Latency averages include only outputs whose stages were all uncached; report n_uncached_outputs"
+  ],
+  "model_responses": [
+    "deepseek-flash"
+  ],
+  "errors": [],
+  "rows": [
+    {
+      "condition": "normal",
+      "method": "baseline",
+      "n_paired": 24,
+      "n_expected": 24,
+      "em_all": 0.08333333333333333,
+      "custom_token_f1_all": 0.21197728116587766,
+      "coverage": 0.5833333333333334,
+      "abstention_rate": 0.41666666666666663,
+      "em_answered": 0.14285714285714285,
+      "annotated_evidence_recall": 0.37916666666666665,
+      "all_annotated_evidence_present": 0.2916666666666667,
+      "successful_stage_calls": 24,
+      "cached_stage_calls": 24,
+      "api_responses_this_run": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "n_uncached_outputs": 0,
+      "mean_uncached_generation_seconds": null
+    },
+    {
+      "condition": "normal",
+      "method": "evidence_aware",
+      "n_paired": 24,
+      "n_expected": 24,
+      "em_all": 0.08333333333333333,
+      "custom_token_f1_all": 0.21497241227198385,
+      "coverage": 0.5416666666666666,
+      "abstention_rate": 0.45833333333333337,
+      "em_answered": 0.15384615384615385,
+      "annotated_evidence_recall": 0.37916666666666665,
+      "all_annotated_evidence_present": 0.2916666666666667,
+      "successful_stage_calls": 37,
+      "cached_stage_calls": 37,
+      "api_responses_this_run": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "n_uncached_outputs": 0,
+      "mean_uncached_generation_seconds": null
+    }
+  ]
+}

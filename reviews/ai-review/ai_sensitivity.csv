@@ -1,0 +1,7 @@
+selection,method,n_outputs,n_answered_known,unsupported_among_answers,n_sufficient,false_abstention_on_sufficient
+all,baseline,36,19,0.21052631578947367,17,0.11764705882352941
+all,evidence_aware,36,14,0.07142857142857142,17,0.23529411764705882
+exclude_reference_discrepancy,baseline,33,16,0.25,14,0.14285714285714285
+exclude_reference_discrepancy,evidence_aware,33,11,0.09090909090909091,14,0.2857142857142857
+exclude_date_count_and_alignment_edge_cases,baseline,21,11,0.09090909090909091,10,0.0
+exclude_date_count_and_alignment_edge_cases,evidence_aware,21,9,0.0,10,0.1

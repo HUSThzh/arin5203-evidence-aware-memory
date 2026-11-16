@@ -1,0 +1,434 @@
+[
+  {
+    "audit_id": "7be15f7f62d2",
+    "qid": "conv-30:12",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "672b59ff0efc",
+    "qid": "conv-30:12",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "72f81e4e6bfc",
+    "qid": "conv-30:12",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "299136bbdf76",
+    "qid": "conv-30:12",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "b2a80def9ff1",
+    "qid": "conv-30:12",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "a224c60e9123",
+    "qid": "conv-30:12",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "e3061cdd032a",
+    "qid": "conv-30:7",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "670d9d5cfc0b",
+    "qid": "conv-30:7",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "41f1334fa956",
+    "qid": "conv-30:7",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "6b21e2508849",
+    "qid": "conv-30:7",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "aa330ee7f143",
+    "qid": "conv-30:7",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "a206307e563d",
+    "qid": "conv-30:7",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "6c5c92aaacbe",
+    "qid": "conv-42:20",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "994511fb4f7e",
+    "qid": "conv-42:20",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "b34a1d468ebb",
+    "qid": "conv-42:20",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "807f0647c4af",
+    "qid": "conv-42:20",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "5d285803ba91",
+    "qid": "conv-42:20",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "57ed7e1aa801",
+    "qid": "conv-42:20",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "c4d90b5e1226",
+    "qid": "conv-42:37",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "ce7184c89fa2",
+    "qid": "conv-42:37",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "ce44840b0602",
+    "qid": "conv-42:37",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "e00f39d69751",
+    "qid": "conv-42:37",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "858625124ad0",
+    "qid": "conv-42:37",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "9ccf21e1ac62",
+    "qid": "conv-42:37",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "a2a004a6efb2",
+    "qid": "conv-42:52",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "197cc20fde78",
+    "qid": "conv-42:52",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "bffd317184f2",
+    "qid": "conv-42:52",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "0d17eb4ab4be",
+    "qid": "conv-42:52",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "eb02d7b10a8b",
+    "qid": "conv-42:52",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "d8020d62c92d",
+    "qid": "conv-42:52",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "cf35811f9842",
+    "qid": "conv-43:128",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "57c2236c9eb2",
+    "qid": "conv-43:128",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "424e2579d14e",
+    "qid": "conv-43:128",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "b913108a3afa",
+    "qid": "conv-43:128",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "c7795ad3f4d6",
+    "qid": "conv-43:128",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "ca9e5a04c8c7",
+    "qid": "conv-43:128",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "b85226311e15",
+    "qid": "conv-43:152",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "47a92ff14764",
+    "qid": "conv-43:152",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "7cff15ab0e86",
+    "qid": "conv-43:152",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "66592c33bc8e",
+    "qid": "conv-43:152",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "aa8c51c75cac",
+    "qid": "conv-43:152",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "7953fdc16892",
+    "qid": "conv-43:152",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "cfbb12c57805",
+    "qid": "conv-44:115",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "3416d0cbf5c1",
+    "qid": "conv-44:115",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "1b8e8ecd5516",
+    "qid": "conv-44:115",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "14d57eec5cd4",
+    "qid": "conv-44:115",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "fe374d9967f4",
+    "qid": "conv-44:115",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "2f78339885f7",
+    "qid": "conv-44:115",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "132522dc712a",
+    "qid": "conv-48:129",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "40a23ebcbd68",
+    "qid": "conv-48:129",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "5c57ea44baf4",
+    "qid": "conv-48:129",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "23c7126c9b38",
+    "qid": "conv-48:129",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "7a6b887b6b9f",
+    "qid": "conv-48:129",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "effe01aa3ee9",
+    "qid": "conv-48:129",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "a2bf4c36b9ff",
+    "qid": "conv-48:41",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "c14353c686bb",
+    "qid": "conv-48:41",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "7240776022a2",
+    "qid": "conv-48:41",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "2ec1ef3b889e",
+    "qid": "conv-48:41",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "4a2dc2b49909",
+    "qid": "conv-48:41",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "47eb00cf4666",
+    "qid": "conv-48:41",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "abff9ae08a12",
+    "qid": "conv-49:3",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "cc259dc8524f",
+    "qid": "conv-49:3",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "a4afa1c89bad",
+    "qid": "conv-49:3",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "b82a393de8ea",
+    "qid": "conv-49:3",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "d6723ca55127",
+    "qid": "conv-49:3",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "d5491575cdcb",
+    "qid": "conv-49:3",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "b3bb7387784a",
+    "qid": "conv-50:6",
+    "condition": "normal",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "7065c2c055a3",
+    "qid": "conv-50:6",
+    "condition": "normal",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "acb21897c200",
+    "qid": "conv-50:6",
+    "condition": "evidence_removed",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "7b809a2fcb1d",
+    "qid": "conv-50:6",
+    "condition": "evidence_removed",
+    "method": "evidence_aware"
+  },
+  {
+    "audit_id": "af22e8cd96ed",
+    "qid": "conv-50:6",
+    "condition": "noisy",
+    "method": "baseline"
+  },
+  {
+    "audit_id": "07ea38d3dd57",
+    "qid": "conv-50:6",
+    "condition": "noisy",
+    "method": "evidence_aware"
+  }
+]

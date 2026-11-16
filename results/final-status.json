@@ -1,0 +1,10 @@
+{
+  "plan_id": "7a8db9a2e5a518c7aef379bea4e4398ec66b49bae1206377bb799e697533c638",
+  "status": "experiments_complete",
+  "human_review": "pending_independent_team_review",
+  "final_report": "pending",
+  "ai_evidence_review": "complete",
+  "ai_reviewed_outputs": 72,
+  "completed_outputs": 912,
+  "failed_outputs": 0
+}
