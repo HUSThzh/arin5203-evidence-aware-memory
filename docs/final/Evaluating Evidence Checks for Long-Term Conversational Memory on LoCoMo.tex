@@ -1,0 +1,185 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+\def\confName{CVPR}\def\confYear{2026}
+\title{Evaluating Evidence Checks for Long-Term Conversational Memory on LoCoMo}
+\hypersetup{pdftitle={Evaluating Evidence Checks for Long-Term Conversational Memory on LoCoMo},pdfauthor={Hu Zhanhao and Wang Yaosheng}}
+\author{Hu Zhanhao \qquad Wang Yaosheng\\ARIN5203 Course Project}
+\begin{document}
+\maketitle
+\begin{abstract}
+A conversational memory retriever can return the right person and topic while missing the one fact needed to answer a question. We test whether an explicit sufficiency check helps a language model decide when to answer from retrieved dialogue. We hold the retriever, retrieved text and answering model fixed on 96 LoCoMo questions under three conditions. With ordinary retrieval, checking reduces coverage from 61.46\% to 43.75\% and token F1 over all questions from 19.14\% to 17.06\%. On the 42 questions answered by both methods, F1 is similar (38.47\% and 39.00\%). In an AI-assisted audit confirmed by the authors, seven additional abstentions remove five unsupported answers and two supported answers. Two unsupported answers persist despite checking. On a separate set of comparisons using 24 of the same questions, increasing retrieval depth changes F1 more than passing the checker's assessment to the generator. These findings identify a specific trade-off: the check suppresses some consequential errors, but abstention also discards evidence the model could have used.
+\end{abstract}
+
+\section{Introduction}
+Suppose a user asks how many cars a friend has owned. A conversation mentions a broken car, a recently purchased car and a drive into the mountains. A fluent answer can count the same car twice. It can also get the count right while adding that a sale went through when the speaker only said they intended to sell. Returning a relevant passage addresses neither problem by itself. The system must identify the event in the question, decide which mentions refer to it and limit its answer to what the speaker actually said.
+
+We study this decision in conversational question answering with persistent, external memory. The unit of evaluation is a question and the particular memories available when the agent answers it. This matters because a question that has an answer somewhere in a long conversation may be unanswerable from the five passages retrieved for it. Conversely, removing the passages marked as evidence in a benchmark can leave a perfectly good answer elsewhere. Both situations occur in our evaluation.
+
+The intervention is deliberately small. A direct model receives a question, its retrieved memories and permission to abstain. The comparison system first asks the same model to identify sufficient evidence. A negative decision ends the attempt; a positive decision passes the assessment and the original passages to the answer generator. A paired design lets us examine which questions change behavior. In particular, a rise in average quality among answered questions can arise simply because the model stopped answering some difficult ones.
+
+Three questions guide the experiments. First, at fixed retrieval, how do checking and abstention affect answer coverage and agreement with the reference? Second, when the check suppresses an answer, what evidence was available and what would the direct model have said? Third, on identical questions, how much do a second call, a stricter instruction, retrieval depth and distractor placement matter? We address the first question on the full evaluation set, the second through a prespecified audit and the third through controlled comparisons. The experiments use existing models throughout. The contribution is a measured comparison and an account of the decisions behind its aggregate scores.
+
+\section{Related work}
+LoCoMo evaluates long-term conversational memory using questions about events and relationships across sessions~\cite{locomo}. We use its public conversations, turn IDs and annotations. We restrict the tasks to three categories to obtain enough questions of each kind for a balanced comparison. Our scores therefore describe a particular retrieval and answering setup on a subset of LoCoMo. The benchmark's broader evaluation and our normalized word-overlap metric have different scopes.
+
+Generative Agents~\cite{park} use a memory stream, retrieval and reflection to condition behavior over time. MemGPT~\cite{memgpt} moves information between memory tiers to work within a limited context window. Those approaches motivate retaining information outside the immediate prompt. Our experiment fixes the memory contents before asking whether an answer should be given. It consequently isolates a decision that can also arise in more elaborate memory architectures, without testing their writing, deletion or reflection policies.
+
+Retrieval-augmented generation~\cite{rag} conditions generation on retrieved text. Sentence-BERT~\cite{sbert} makes independent text representations practical for similarity search. We use the public Sentence Transformers implementation and its pretrained MiniLM encoder~\cite{encoder} for this step. Semantic similarity ranks likely evidence efficiently, but it does not certify that the selected passages entail the answer. A question about a tournament can retrieve several genuine victories. A date is useful only after the system has identified which victory the question concerns.
+
+The option to abstain connects this experiment to selective prediction~\cite{selective}. A system's behavior then has at least two dimensions: how many cases it accepts and the risk it incurs on the cases it accepts. We observe one operating point per prompting policy. The checker emits a categorical decision and a rationale, so we do not fit a confidence threshold or estimate an entire risk--coverage curve. We retain both unconditional answer scores and coverage, and audit semantic support separately.
+
+\section{Data and retrieval}
+\paragraph{Selection.}
+LoCoMo combines model-generated dialogue with human oversight~\cite{locomo}. The pinned public release contains ten conversations and 1,986 QA annotations. With seed 5203, we split by conversation, allocating two conversations to development and eight to the evaluation pool. We exclude questions without a usable reference or valid annotated evidence IDs, and remove questions already used in development or the exploratory pilot. We select 32 single-hop, 32 multi-hop and 32 temporal questions. The 96 final questions span all eight evaluation conversations, with six to 22 questions per conversation. Earlier pilot questions can concern the same speakers. Question-level exclusion thus prevents exact reuse but leaves some familiarity with the dialogue domains.
+
+The 24-question control set contains eight questions per category, drawn from the 96 before generation (seed 520316). The audit set contains four per category, also selected beforehand (seed 520317). We apply every audit condition to each of its 12 questions. Thus 72 audit outputs still represent only 12 distinct questions. Comparisons across conditions retain this dependence throughout the analysis.
+
+\paragraph{Memory representation.}
+We partition each session into non-overlapping chunks of two consecutive turns, preserving turn IDs, speaker names and the session date. We restrict retrieval to the conversation to which the question belongs. The retriever consumes dialogue text; it does not encode images. Dates travel with the passages because the interpretation of expressions such as ``yesterday'' depends on the day of the conversation. Turn IDs allow an answer to cite a specific utterance inside a chunk.
+
+We encode each question and chunk with the pinned \texttt{all-MiniLM-L6-v2} model. With normalized embeddings, the dot product equals cosine similarity. A stable descending sort gives the ranked list. In the ordinary condition we return the top five chunks. The generator sees the original dialogue IDs for citation. Retrieval scores, the reference answer and the benchmark's list of supporting IDs are withheld. We store the selected text for every question and condition, so the methods see exactly the same passages and order within a comparison.
+
+\begin{table}[t]\centering
+\caption{Availability of annotated evidence before generation. Complete counts questions for which every annotated turn is present. Mean recall averages per-question fractions.}
+\label{tab:retrieval}
+\begin{tabular}{lrr}\toprule
+Context & Recall (\%) & Complete / 96\\\midrule
+Top 3 & 29.92 & 24\\
+Top 5 & 33.82 & 26\\
+Top 10 & 46.39 & 38\\
+Top 5 after removal & 0.00 & 0\\
+Shuffled noise & 33.82 & 26\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Interventions.}
+For evidence removal we filter the ranked list to exclude any chunk containing an annotated supporting ID and take the next five eligible chunks. Topic and length can therefore remain plausible even when the named evidence is gone. The shuffled noise condition retains the original top five, adds up to five randomly sampled lower-ranked chunks without annotated evidence and shuffles the combined list. It changes length and position simultaneously. A separate append-only control adds two, five or ten eligible chunks after the top five in a nested sequence; the original passages keep their positions.
+
+Table~\ref{tab:retrieval} quantifies what these manipulations do to annotated recall. At the default depth all annotated turns appear in only 26 of 96 inputs. This statistic measures one known route to the answer. It gives no guarantee that an incomplete retrieval is semantically insufficient. The audit includes an example where an unannotated exchange explicitly resolves a question even after removal. Equating zero annotated recall with justified abstention would reward a system for missing that evidence.
+
+\section{Answering policies and evaluation}
+\paragraph{Direct answering.}
+Given the question and dated passages, the baseline must either supply a short answer and one or more valid turn IDs, or return an empty answer and an abstention flag. Its instruction already requires it to use only the supplied memories and to abstain when the evidence is insufficient. Consequently a difference between the methods cannot be attributed to one method alone having permission to refuse. The client validates the structured output and rejects out-of-context citation IDs; it cannot check that a syntactically valid citation supports a claim.
+
+\paragraph{Evidence-aware answering.}
+The first call asks whether a minimal set of supplied IDs jointly supports all requested parts. It asks the checker to consider missing entities, events and dates and return the decision, IDs and a short reason. An insufficient decision yields an immediate abstention. After a sufficient decision, the answering call receives the complete original context plus the assessment, with an instruction to verify it against the memories. The answer stage can still abstain. Keeping the complete context avoids conflating the check with a reduction in the amount of text available for answering.
+
+\paragraph{Controls.}
+A one-call reminder asks the direct model to verify all requested parts before answering. This tests whether instruction wording alone can change behavior. A gate-only variant runs the same sufficiency test and respects its negative decisions, but sends the ordinary direct prompt after a positive decision. Comparing it with evidence-aware answering isolates exposure to the checker's assessment among questions that pass the gate. Comparing with direct answering measures the combined effects of the gate and subsequent generation.
+
+All final calls use the same hosted DeepSeek model alias, \texttt{deepseek-flash}, through the documented API~\cite{deepseek}. We request JSON output, disable thinking, set temperature to zero and limit generation to 768 tokens. We record actual returned model names and cache identical requests. A hosted alias does not identify immutable weights, and deterministic sampling settings do not establish that a future provider run will return identical text. The stored responses are the basis for the comparisons reported here.
+
+\paragraph{Metrics.}
+Coverage is the fraction of questions on which the method returns a substantive answer. Exact match compares normalized answer strings. For token F1 we lowercase, remove punctuation and English articles, collapse whitespace and count tokens with multiplicity. For predicted and reference token multisets $P$ and $R$, the score is $2|P\cap R|/(|P|+|R|)$, with zero for no overlap. We score an abstention as zero against the annotated reference. We report F1 over every successful pair and, separately, over questions that both methods answer. This is a project-specific overlap measure; it can penalize a correct explanation longer than the reference or reward an unsupported answer that repeats its words.
+
+\paragraph{Uncertainty and execution.}
+Each main comparison has 96 successful pairs. We resample whole conversations 2,000 times, keeping paired outputs together. The resulting 95\% percentile intervals describe variation across the eight observed conversations; they do not correct for multiple conditions or for model-selection uncertainty. The four runs produced 576 main outputs, 96 method-control outputs, 96 retrieval-depth outputs and 144 append-only noise outputs. All 912 planned records are available. A record can involve two generation stages or use a cached stage. The provider ledger records 943 requests, 861,742 prompt tokens, 40,322 completion tokens and no recorded error attempts. Earlier pilot responses are excluded from every table.
+
+\section{Results}
+\begin{table*}[t]\centering
+\caption{Main experiment, 96 matched questions per condition. EM and F1 average over all questions, including abstentions. Common F1 averages each method's score on the identical subset answered by both. All scores and coverage are percentages.}
+\label{tab:main}
+\begin{tabular}{llrrrrr}\toprule
+Memory condition & Policy & Answers / 96 & Coverage & EM & Token F1 & Common F1\\\midrule
+Ordinary & Direct & 59 & 61.46 & 5.21 & 19.14 & 38.47\\
+ & Evidence-aware & 42 & 43.75 & 6.25 & 17.06 & 39.00\\
+Evidence removed & Direct & 33 & 34.38 & 1.04 & 6.06 & 16.56\\
+ & Evidence-aware & 13 & 13.54 & 0.00 & 2.68 & 19.77\\
+Shuffled noise & Direct & 58 & 60.42 & 6.25 & 18.37 & 37.92\\
+ & Evidence-aware & 43 & 44.79 & 4.17 & 16.34 & 36.48\\\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Coverage explains much of the score change}
+Under ordinary retrieval the check reduces coverage by 17.71 percentage points (conversation-bootstrap interval $[-23.41,-12.99]$) and all-question F1 by 2.08 points ($[-4.56,-0.18]$). Exact match rises from five questions to six. Inspecting the only changed match (\texttt{conv-48:168}) shows why: both answers describe a reminder to nurture oneself and embrace fresh starts. The direct answer adds a short introductory phrase. Omitting that phrase reproduces the reference after normalization, without changing the stated motivation.
+
+Table~\ref{tab:main} also shows why an answer-only comparison can mislead. If each method is evaluated on its own answered set, ordinary F1 is 31.14\% for direct answering and 39.00\% after checking. Yet all 42 answers retained by the checked method come from questions the direct model also answered. On those same questions, direct F1 is already 38.47\%. Most of the apparent improvement among answered questions is consistent with selection. The gated model does not newly answer any previously refused question in any of the three conditions. This last result is empirical: the architecture allows the answer stage to behave differently after seeing the assessment.
+
+Removal gives the largest absolute drop in coverage: 20 of the baseline's 33 answers disappear. This is consistent with the gate responding to missing information, but overlap alone cannot tell which of those abstentions were appropriate. With shuffled noise, both systems still see the original five passages. The direct method answers one fewer question than under ordinary retrieval, and the checked method answers one more. Such small aggregate changes can conceal changes in the identity or content of the individual answers.
+
+\paragraph{Question types.}
+Under ordinary retrieval, direct coverage is 75.00\% on multi-hop, 40.63\% on temporal and 68.75\% on single-hop questions. Checked coverage is 46.88\%, 28.13\% and 56.25\%, respectively. The largest reduction is on multi-hop questions, where asking for evidence for every part can expose a missing link. However, the same pattern can also arise when the evidence is present across several chunks and the checker fails to connect them. These category counts alone cannot distinguish the two mechanisms. Each category has only 32 questions.
+
+\subsection{What changes under the controls?}
+\begin{table}[t]\centering
+\caption{Ordinary retrieval on the same 24 control questions. Equal coverage need not imply the same wording or citations.}
+\label{tab:controls}
+\begin{tabular}{lrrr}\toprule
+Policy & Answers / 24 & EM (\%) & F1 (\%)\\\midrule
+Direct & 14 & 8.33 & 21.20\\
+One-call reminder & 13 & 8.33 & 20.55\\
+Gate only & 13 & 8.33 & 20.58\\
+Gate + assessment & 13 & 8.33 & 21.50\\\bottomrule
+\end{tabular}
+\end{table}
+At $k=5$, all three alternatives to direct answering produce 13 answers (Table~\ref{tab:controls}). Feeding the assessment back into generation changes F1 by less than one point relative to gate only. A one-call reminder yields almost the same score as gate only. On this subset, a second call offers little measured benefit in answer-string agreement over a stronger single instruction. The subset even reverses the sign of the full-set direct-versus-checked F1 difference. Comparing an ablation score on 24 questions with the main baseline on 96 would make the control appear more favorable than it is.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=.93\textwidth]{../../results/final-analysis/ablations.png}
+\caption{Controlled comparisons on the same 24 questions. Retrieval depth varies the amount of relevant text available. The append-only series retains the original top five in order. These two interventions have different effects even though both enlarge the input.}
+\label{fig:ablation}
+\end{figure*}
+Increasing retrieval depth from three to ten chunks raises direct F1 from 19.51\% to 24.25\% and checked F1 from 16.45\% to 24.02\%. Direct coverage rises from 12 to 16 answers, and checked coverage from nine to 14. The improvement accompanies higher annotated evidence recall at greater depth (Table~\ref{tab:retrieval}, measured on all 96 questions). A checker cannot generate an absent fact from a valid source. Searching more deeply gives both policies an opportunity to recover one. At the same time, larger contexts expose more nearby events and make it easier to cite the wrong one. Three depth settings on 24 questions do not identify an optimal budget.
+
+Keeping the first five chunks in place and appending two, five or ten distractors produces direct F1 scores of 20.56, 20.83 and 21.49\%; checked F1 is 21.65, 21.39 and 21.51\%. Coverage stays at 14/24 and 13/24, respectively, across all three lengths. This series offers little evidence of a monotonic penalty at the tested append positions. It leaves open what happens when a highly confusable distractor precedes the evidence, or when evidence is pushed much farther from the question. Figure~\ref{fig:ablation} displays the matched comparisons.
+
+\section{Evidence audit}
+\paragraph{What was judged.}
+For each of 36 question--condition contexts the reviewers considered whether the available dialogue could answer the full question. Each of its two outputs was then evaluated for three distinct properties: whether the answer's facts were supported as an answer to this question, whether its own citations supported the answer, and whether it addressed the requested information. The available labels were yes, no and uncertain. Abstentions received a reason in the notes and no answer-level labels. This avoids assigning a support success to an empty answer. An output can address the requested quantity while adding an unsupported detail, or cite a true statement about the wrong event.
+
+The final workbook uses AI-drafted judgments. Hu Zhanhao confirmed groups 1--18 and Wang Yaosheng confirmed groups 19--36, each covering the context and both outputs in their groups. This differs from the planned independent double annotation. There are no overlapping independent labels from which to estimate inter-rater agreement. The workbook retains turn-level rationales and opaque answer IDs. We joined those IDs to the method mapping after confirmation and checked all 72 against the recorded answers, abstention flags and citations. The following results are computed from this confirmed version.
+
+\begin{table}[t]\centering
+\caption{Confirmed audit. Output counts have denominator 36 per method. Answer-level outcomes apply only to substantive answers. The same 19 sufficient contexts are used for both methods.}
+\label{tab:audit}
+\begin{tabular}{lrr}\toprule
+Outcome & Direct & Checked\\\midrule
+Substantive answers & 22/36 & 15/36\\
+Fully supported answers & 15/22 & 13/15\\
+Unsupported answers & 7/22 & 2/15\\
+Citations supported / uncertain / no & 15/3/4 & 12/2/1\\
+Addressed the requested question & 18/22 & 14/15\\
+Abstained on sufficient context & 2/19 & 5/19\\
+Abstained on insufficient context & 11/16 & 15/16\\\bottomrule
+\end{tabular}
+\end{table}
+Nineteen contexts were sufficient, 16 insufficient and one uncertain. Both policies abstained on the uncertain context. Among the 36 matched decisions, 14 were joint abstentions, 13 produced two supported answers and two produced two unsupported answers. The remaining seven all changed from an answer to an abstention: five direct answers lacked full support and two were supported. The aggregate drop from seven unsupported answers to two therefore came from suppression. We observed no pair in which a direct unsupported answer became a supported substantive answer. This decomposition distinguishes a change in willingness to answer from a correction of the answer itself.
+
+Table~\ref{tab:audit} shows the denominator trade-off. Among the substantive answers, 7/22 and 2/15 lack full support. Measured against all available contexts, those counts become 7/36 and 2/36. The proportion supported among answered outputs rises even as the absolute number of supported answers falls from 15 to 13. Context sufficiency and answer support measure different things. A model can receive enough evidence and still answer incorrectly, so the number of additional refusals on sufficient contexts need not equal the number of supported answers lost. With only 12 sampled questions, these are descriptive counts, not estimates of a population hallucination rate.
+
+\paragraph{Conflicting reference and dialogue.}
+One question asks how many of Joanna's writings reached the big screen. In turn D25:3, Nate asks about seeing the work on screen. Joanna replies in D25:4 that this is the third time it has happened. The supplied reference says two. Both policies answer three under all three conditions. Even after annotated evidence removal, these turns remain visible. The audit accepts the answers, whereas exact match against the reference rejects them. The apparent six successes in a support tally arise from one question repeated under three conditions and two policies.
+
+\paragraph{A supported count with an unsupported detail.}
+Evan describes deciding to repair and sell his old Prius in D1:4. D18:1 identifies a newly purchased Prius. Together these support two distinct vehicles in ordinary retrieval. Saying that the old vehicle \emph{was sold} goes beyond the stated intention. The full answer therefore fails the support check even when its number addresses the question. In the removed condition the available records instead mention a recently purchased vehicle and a later trip in a Prius. Counting these as two vehicles would require evidence that the trip involved a different car. Both errors concern event identity or completion, and a legal citation ID catches neither.
+
+\paragraph{Right topic, wrong event.}
+Nate reports an international tournament victory in D19:1. Its session date is August 22, 2022, and the victory took place the preceding day. When that turn is removed, D1:3 still mentions winning a first video game tournament in January. A response giving the January event as the answer has retrieved an authentic statement about Nate. It has not established that this was an international tournament. In this pair the checked policy abstains. Here the cost of declining is small relative to the specific error the gate avoids.
+
+\paragraph{How much precision does a question require?}
+Gina says on January 29 that she has just launched an advertising campaign. This places the launch around that date, even though it does not prove an exact day. In ordinary retrieval the direct policy gives an approximate date with a citation and the checked policy refuses. A useful sufficiency rule would distinguish a justified range from an unjustified point estimate. The same distinction applies to answers citing only one half of an exchange: a dish name can appear in the reply, while the cooking method appears only in the preceding question. Checking the answer against the entire context can succeed even when checking only its citation leaves the relationship uncertain.
+
+\section{Limitations and conclusion}
+We measured one prompting policy at a time, without repeated independent generations. Some stage outputs were reused from the request cache. Our experiment measures the behavior of a fixed retriever and one hosted language model on a balanced, text-only sample. The eight evaluation conversations give limited information about generalization to other users, question distributions or model families. The audit is smaller still, repeats the same underlying questions and exposes the reference to reviewers. Confirmation of AI-drafted labels may preserve the draft's assumptions. The turn-level notes make individual decisions inspectable, but they do not remove this dependence. A future study could blind separate annotators to references and to each other's labels before adjudication.
+
+Our metric also assigns zero for a justified abstention on a question with an annotated answer. This is appropriate for measuring how much of the original QA task the pipeline completes. It cannot express how costly a wrong factual assertion is to the user. The paired audit makes this choice explicit. On the seven changed outputs, the checker traded five avoided unsupported assertions for two lost supported answers. Different uses of conversational memory may value that exchange differently, and these few observed switches do not justify fixing a universal refusal policy.
+
+The clearest practical finding is that the evidence gate changed \emph{which questions received an answer}. Across the 96 ordinary inputs, it retained 42 of the 59 direct answers and added none. On shared questions the F1 difference was approximately half a point. Under limited memory, increasing retrieval depth had a larger observed effect on the control subset than forwarding the checker's rationale. A next experiment could let the checker request one additional passage about a missing event or date, then compare that policy with unconditional deeper retrieval under the same token budget. That design would test whether the system can recover supported answers it currently discards, while still measuring the unsupported assertions it allows through.
+
+\paragraph{Implementation and assistance.}
+The team used the public LoCoMo release, Sentence Transformers implementation and DeepSeek API cited below. The retrieval, prompting, execution and evaluation pipeline was implemented for this project. An AI assistant supported implementation, audit drafting and manuscript preparation. The two authors confirmed their assigned audit groups as described above. Both authors agree to share this report with other students in ARIN5203.
+
+{\small
+\begin{thebibliography}{9}
+\bibitem{locomo} A. Maharana et al. Evaluating very long-term conversational memory of LLM agents. In \emph{ACL}, 2024. \href{https://aclanthology.org/2024.acl-long.747/}{Paper} and \href{https://github.com/snap-research/locomo}{official dataset}, revision \texttt{3eb6f2c}.
+\bibitem{park} J. S. Park et al. Generative agents: Interactive simulacra of human behavior. In \emph{UIST}, 2023.
+\bibitem{memgpt} C. Packer et al. MemGPT: Towards LLMs as operating systems. \emph{arXiv:2310.08560}, 2023.
+\bibitem{rag} P. Lewis et al. Retrieval-augmented generation for knowledge-intensive NLP tasks. In \emph{NeurIPS}, 2020.
+\bibitem{sbert} N. Reimers and I. Gurevych. Sentence-BERT: Sentence embeddings using Siamese BERT-networks. In \emph{EMNLP-IJCNLP}, 2019.
+\bibitem{encoder} Sentence Transformers. \href{https://sbert.net/}{Implementation} and \href{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}{all-MiniLM-L6-v2 model card}. Encoder revision \texttt{1110a24}.
+\bibitem{selective} Y. Geifman and R. El-Yaniv. Selective classification for deep neural networks. In \emph{NeurIPS}, 2017.
+\bibitem{deepseek} DeepSeek. \href{https://api-docs.deepseek.com/guides/json_mode}{API documentation: JSON output}. Run configuration and observed model ID archived with the predictions.
+\end{thebibliography}}
+\end{document}

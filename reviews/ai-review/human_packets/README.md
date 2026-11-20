@@ -1,4 +1,6 @@
-# 组员独立复核（尚未填写）
+# 历史盲审模板
+
+当前使用 [确认版](aligned/reviewer_A_confirmed.xlsx)。下文为原始空白表的设计说明。
 
 A、B 各自只看自己的两张表，先填 `reviewer_*_contexts.csv`，后填 `reviewer_*_answers.csv`。输出的方法名被隐藏；不要先打开上级目录的 AI 标签或映射，以减少提示影响。表里可见参考答案，但参考答案与上下文可能不一致。
 

@@ -72,21 +72,23 @@ Evidence-aware 在该子集的 F1 是 21.50%，单次提醒为 20.55%，gate-onl
 
 ![同题消融结果](../results/final-analysis/ablations.png)
 
-## 证据审核
+## 确认版证据审核（2026-11-20）
 
-对预选 12 题、36 上下文、72 输出进行了逐条 AI 审核。先判断上下文，再隐藏方法名称核查输出，最后合并方法映射；checker 自己的充分性判断未作为真值。
+预选 12 题 × 3 个上下文条件 × 2 种方法。Hu Zhanhao 确认第 1–18 组，Wang Yaosheng 确认第 19–36 组。每组有一位组员核对 AI 初评，不能据此估计独立标注者一致率。表中 19 组证据充分、16 组不足、1 组不确定。
 
-| AI 审核指标 | baseline | evidence-aware |
+| 指标 | baseline | evidence-aware |
 |---|---:|---:|
-| 输出数 | 36 | 36 |
-| 实质回答 | 22 | 15 |
-| 明确缺乏完整支持 | 4 | 1 |
-| 支持性不确定 | 3 | 1 |
-| 充分上下文中拒答 | 2/17 | 4/17 |
+| 回答数 / 36 | 22 | 15 |
+| 完全有依据 / 已答 | 15/22 | 13/15 |
+| 缺乏完整支持 / 已答 | 7/22 | 2/15 |
+| 引用足够 / 不确定 / 不足 | 15 / 3 / 4 | 12 / 2 / 1 |
+| 回应了所问问题 / 已答 | 18/22 | 14/15 |
+| 证据充分时拒答 | 2/19 | 5/19 |
+| 证据不足时拒答 | 11/16 | 15/16 |
 
-这些计数不能称为独立人工审核结果，也不能据此宣称总体幻觉率显著下降。特别是“引用合法”和“引用支持答案”不同；“准确核心答案”和“整个回答无额外无依据事实”也不同。具体案例包括把计划出售写成已出售、把不同比赛混为一谈、引用漏掉运动种类，以及参考答案 two 与实际上下文 third 的冲突。
+按相同问题与条件配对：双方都拒答 14 组，双方都答且都有依据 13 组，双方都答且均缺乏完整支持 2 组。余下 7 组都是 baseline 回答、evidence-aware 拒答，其中 5 条 baseline 回答缺乏依据、2 条有依据。不同条件重复使用同一问题，因此这些是描述性计数。
 
-完整过程、逐条依据、不确定值分母和敏感性分析见 [AI 证据审核](../reviews/ai-review/REVIEW_SUMMARY_ZH.md)。组员独立人工复核尚未完成，空白盲审表在 `reviews/ai-review/human_packets/`，原 `results/*/review.csv` 未填任何 AI 标签。
+[确认表](../reviews/ai-review/human_packets/aligned/reviewer_A_confirmed.xlsx) · [72 条逐项结果与依据](../reviews/confirmed/review.csv) · [汇总](../reviews/confirmed/summary.csv)。历史初评及其旧分母另见 [11 月 16 日记录](../reviews/ai-review/REVIEW_SUMMARY_ZH.md)。
 
 ## 用量与费用
 
@@ -107,4 +109,4 @@ Evidence-aware 在该子集的 F1 是 21.50%，单次提醒为 20.55%，gate-onl
 - `reviews/ai-review/`：72 条 AI 审核及保留原始判断的材料；清晰区分 AI 和人类。
 - `scripts/analyze_experiments.py`：从原始输出重算汇总，不调用 API。
 
-第一步正式实验已完成；第二步已完成 AI 辅助证据核查，独立人工部分仍需组员复核。6–8 页最终 PDF、指定 CVPR 模板核验和最终提交尚未在本阶段完成。运行成功不等于项目已经可以提交。
+[英文最终报告](final/Evaluating%20Evidence%20Checks%20for%20Long-Term%20Conversational%20Memory%20on%20LoCoMo.pdf)采用确认版统计。

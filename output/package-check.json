@@ -1,7 +1,7 @@
 {
-  "stage": "experiments_and_ai_review_complete",
-  "files": 157,
-  "zip_bytes": 3328873,
+  "stage": "final",
+  "files": 78,
+  "zip_bytes": 1735245,
   "credential_scan": "passed",
   "excludes": [
     "raw dataset",
@@ -11,5 +11,5 @@
     "credentials",
     ".env"
   ],
-  "note": "This is not a finished final submission; independent human review and final report are pending."
+  "note": "Submit report PDF separately."
 }

@@ -1,22 +1,16 @@
 # Evidence-Aware Long-Term Memory
 
-ARIN5203 course project · Hu Zhanhao / Wang YaoSheng
+ARIN5203 course project · Hu Zhanhao / Wang Yaosheng
 
 研究问题：固定长期对话检索后，额外检查证据是否充分，能否减少无依据回答，同时保留有用回答？
 
-## 当前状态：正式实验与 AI 证据审核已完成
+## 最终报告与证据
 
-2026-11-16 完成冻结的四轮正式实验：**912/912 个输出成功，943 次实际 API 请求，0 次错误**。96 题主实验和 24 题消融子集的原始输出、逐题统计、区间、成本记录与图表均已保存。
+- [英文论文 PDF](docs/final/Evaluating%20Evidence%20Checks%20for%20Long-Term%20Conversational%20Memory%20on%20LoCoMo.pdf) · [LaTeX 源文件](docs/final/Evaluating%20Evidence%20Checks%20for%20Long-Term%20Conversational%20Memory%20on%20LoCoMo.tex)。在 `docs/final/` 运行 `tectonic "Evaluating Evidence Checks for Long-Term Conversational Memory on LoCoMo.tex"` 即可编译。
+- [确认版工作表](reviews/ai-review/human_packets/aligned/reviewer_A_confirmed.xlsx) · [逐条结果](reviews/confirmed/review.csv) · [分方法、分条件统计](reviews/confirmed/summary.csv)。复算：`uv run --with openpyxl python scripts/summarize_confirmed.py`。
+- [主实验、消融及案例分析](docs/EXPERIMENT_RESULTS_ZH.md) · [冻结的实验方案](docs/FINAL_PROTOCOL.md) · [历史 AI 审核](reviews/ai-review/REVIEW_SUMMARY_ZH.md)。
 
-- [正式实验结果与分析](docs/EXPERIMENT_RESULTS_ZH.md)：主实验、方法/检索/噪声消融和实际用量。
-- [72 条 AI 证据审核](reviews/ai-review/REVIEW_SUMMARY_ZH.md)：先审上下文、隐藏方法名审输出，保留逐条依据与不确定标签。
-- [组员独立复核表](reviews/ai-review/human_packets/README.md)：空白、隐藏方法名，不含 AI 答案标签。
-- [预运行实验方案](docs/FINAL_PROTOCOL.md)：保留冻结前的设计和估算，不冒充已测结果。
-- `output/experiment-evidence-bundle.zip`：本阶段实验与审核材料包，尚不是最终课程提交。
-
-正常检索下，evidence-aware 的覆盖率从 baseline 的 61.46% 降到 43.75%，全体题目 token F1 从 19.14% 降到 17.06%。AI 审核子集中，明确无支持回答较少（4 条对 1 条），但充分上下文上的拒答较多（2/17 对 4/17）。这是谨慎性与覆盖率的取舍，不能概括为全面提升。
-
-**独立人工审核尚待组员完成；最终 6–8 页 PDF 和提交仍未完成。** AI 标签仅存于独立审核目录，没有填进原人工 `review.csv`。目前 37 项本地测试通过；图表和数值另经过完整性与来源校验。
+四轮实验完成 912/912 个预定输出，涉及 96 个不同问题。正常检索下，检查使覆盖率由 61.46% 降到 43.75%，全体问题 F1 由 19.14% 降到 17.06%。在预选的 36 组上下文中，相对直接回答多出的 7 次拒答包含 5 条缺乏支持和 2 条有支持的原回答。两位作者分工核对并确认 AI 初评，每组有一位确认人。
 
 ## 最短使用路径
 

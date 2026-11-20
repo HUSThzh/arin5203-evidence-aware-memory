@@ -7,7 +7,7 @@
 - DeepSeek API: https://api-docs.deepseek.com/ and https://api-docs.deepseek.com/guides/json_mode . API model IDs checked on 2026-11-04 and 2026-11-16. The final direct-provider run returned `deepseek-flash`; this hosted alias is not an immutable model checkpoint.
 - HKUST GenAI API (historical school-provider pilot): https://itso.hkust.edu.hk/services/general-it-services/generative-ai-tools/hkust-genai-api-service/integration-ai-tools . Authenticated model-list and JSON-generation checks on 2026-11-04 confirmed `deepseek/deepseek-v4-flash` at the school's gateway; historical direct-provider results are retained separately.
 - Course requirements: https://cqf.io/ARIN5203/project.html . Check Canvas for the current cohort's dates.
-- Report style: official CVPR author kit, https://github.com/cvpr-org/author-kit/blob/main/cvpr.sty , downloaded 2026-11-04. The historical milestone uses this style without layout modifications. Its header identifies CVPR2027; the final report must still be checked against the course-linked CVPR2022 template.
+- Final report style: the [course-linked Overleaf template](https://www.overleaf.com/latex/templates/cvpr2022-official-latex-template/bphmxkmtqzjh) displays “CVPR 2026 Submission Template”. The final uses the [2026 official author-kit style](https://github.com/cvpr-org/author-kit/blob/caa4202bcda91949a3dedb803a0d79f8008d4d70/cvpr.sty), unmodified, in its numbered author-visible mode. The historical milestone used a different release.
 
 The pipeline code is newly implemented for this course project. Its normalized token F1 is deliberately labeled **custom**, not a reproduction of LoCoMo's category-specific stemmed F1 scorer. Category mapping is 1 multi-hop, 2 temporal, 3 open-domain, 4 single-hop, 5 adversarial; do not infer IDs from their order in the paper.
 
@@ -15,4 +15,4 @@ Proposal background reading (not reproduced implementations):
 - Park et al., Generative Agents: https://arxiv.org/abs/2304.03442
 - Packer et al., MemGPT: https://arxiv.org/abs/2310.08560
 
-Development assistance: the implementation, experiment orchestration, documentation and explicitly labeled AI evidence audit were prepared with an AI coding assistant. The 72-output AI audit is not independent human evaluation; human review remains pending. The team should inspect the code, independently review the evidence labels, and follow its course's disclosure rules.
+Development assistance: an AI coding assistant contributed to implementation, experiment orchestration, documentation, initial evidence judgments and manuscript preparation. The authors confirmed separate halves of the aligned audit. The final analysis uses those confirmed judgments; the earlier model-only audit is archived separately.
