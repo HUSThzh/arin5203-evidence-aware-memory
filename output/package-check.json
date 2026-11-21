@@ -1,7 +1,7 @@
 {
   "stage": "final",
   "files": 78,
-  "zip_bytes": 1735245,
+  "zip_bytes": 1735548,
   "credential_scan": "passed",
   "excludes": [
     "raw dataset",
